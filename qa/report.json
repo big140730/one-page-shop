@@ -1,0 +1,212 @@
+{
+  "tool": "hanjang-qa",
+  "pages": [
+    {
+      "page": "demo/salon/index.html",
+      "size_kb": 15.9,
+      "external_requests": 0,
+      "checks": [
+        {
+          "item": "파일 하나로 열림 (외부 요청 0개)",
+          "pass": true,
+          "measured": "외부 요청 0개 · 15.9KB"
+        },
+        {
+          "item": "모바일 뷰포트 선언",
+          "pass": true,
+          "measured": "width=device-width, initial-scale=1"
+        },
+        {
+          "item": "문서 언어 한국어",
+          "pass": true,
+          "measured": "<html lang=\"ko\">"
+        },
+        {
+          "item": "제목 길이 적정",
+          "pass": true,
+          "measured": "26자"
+        },
+        {
+          "item": "설명(meta description)",
+          "pass": true,
+          "measured": "73자"
+        },
+        {
+          "item": "제목(h1) 하나",
+          "pass": true,
+          "measured": "h1 1개 · 섹션 5개"
+        },
+        {
+          "item": "이미지 대체텍스트",
+          "pass": true,
+          "measured": "0/0"
+        },
+        {
+          "item": "전화 걸기 링크",
+          "pass": true,
+          "measured": "tel:"
+        },
+        {
+          "item": "지도 링크",
+          "pass": true,
+          "measured": "지도 연결"
+        },
+        {
+          "item": "구조화 데이터(JSON-LD)",
+          "pass": true,
+          "measured": "schema.org"
+        },
+        {
+          "item": "공유 미리보기(OG)",
+          "pass": true,
+          "measured": "5종"
+        },
+        {
+          "item": "버튼 최소 높이 44px",
+          "pass": true,
+          "measured": "52px"
+        }
+      ],
+      "passed": 12,
+      "total": 12
+    },
+    {
+      "page": "demo/pilates/index.html",
+      "size_kb": 16.6,
+      "external_requests": 0,
+      "checks": [
+        {
+          "item": "파일 하나로 열림 (외부 요청 0개)",
+          "pass": true,
+          "measured": "외부 요청 0개 · 16.6KB"
+        },
+        {
+          "item": "모바일 뷰포트 선언",
+          "pass": true,
+          "measured": "width=device-width, initial-scale=1"
+        },
+        {
+          "item": "문서 언어 한국어",
+          "pass": true,
+          "measured": "<html lang=\"ko\">"
+        },
+        {
+          "item": "제목 길이 적정",
+          "pass": true,
+          "measured": "31자"
+        },
+        {
+          "item": "설명(meta description)",
+          "pass": true,
+          "measured": "75자"
+        },
+        {
+          "item": "제목(h1) 하나",
+          "pass": true,
+          "measured": "h1 1개 · 섹션 5개"
+        },
+        {
+          "item": "이미지 대체텍스트",
+          "pass": true,
+          "measured": "0/0"
+        },
+        {
+          "item": "전화 걸기 링크",
+          "pass": true,
+          "measured": "tel:"
+        },
+        {
+          "item": "지도 링크",
+          "pass": true,
+          "measured": "지도 연결"
+        },
+        {
+          "item": "구조화 데이터(JSON-LD)",
+          "pass": true,
+          "measured": "schema.org"
+        },
+        {
+          "item": "공유 미리보기(OG)",
+          "pass": true,
+          "measured": "5종"
+        },
+        {
+          "item": "버튼 최소 높이 44px",
+          "pass": true,
+          "measured": "54px"
+        }
+      ],
+      "passed": 12,
+      "total": 12
+    },
+    {
+      "page": "demo/cafe/index.html",
+      "size_kb": 13.8,
+      "external_requests": 0,
+      "checks": [
+        {
+          "item": "파일 하나로 열림 (외부 요청 0개)",
+          "pass": true,
+          "measured": "외부 요청 0개 · 13.8KB"
+        },
+        {
+          "item": "모바일 뷰포트 선언",
+          "pass": true,
+          "measured": "width=device-width, initial-scale=1"
+        },
+        {
+          "item": "문서 언어 한국어",
+          "pass": true,
+          "measured": "<html lang=\"ko\">"
+        },
+        {
+          "item": "제목 길이 적정",
+          "pass": true,
+          "measured": "25자"
+        },
+        {
+          "item": "설명(meta description)",
+          "pass": true,
+          "measured": "74자"
+        },
+        {
+          "item": "제목(h1) 하나",
+          "pass": true,
+          "measured": "h1 1개 · 섹션 3개"
+        },
+        {
+          "item": "이미지 대체텍스트",
+          "pass": true,
+          "measured": "0/0"
+        },
+        {
+          "item": "전화 걸기 링크",
+          "pass": true,
+          "measured": "tel:"
+        },
+        {
+          "item": "지도 링크",
+          "pass": true,
+          "measured": "지도 연결"
+        },
+        {
+          "item": "구조화 데이터(JSON-LD)",
+          "pass": true,
+          "measured": "schema.org"
+        },
+        {
+          "item": "공유 미리보기(OG)",
+          "pass": true,
+          "measured": "5종"
+        },
+        {
+          "item": "버튼 최소 높이 44px",
+          "pass": true,
+          "measured": "52px"
+        }
+      ],
+      "passed": 12,
+      "total": 12
+    }
+  ]
+}
