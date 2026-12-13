@@ -198,6 +198,8 @@ footer .fine{margin-top:14px;font-size:12px;line-height:1.7}
 [data-reveal]{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
 [data-reveal].in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){[data-reveal]{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+.guide-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:820px){.guide-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -324,7 +326,7 @@ footer .fine{margin-top:14px;font-size:12px;line-height:1.7}
         <h2>직접 하실 때 막히는 곳만 적었습니다</h2>
         <p>돈을 쓰지 않고 사장님이 직접 할 수 있는 일을, 화면 경로와 확인 방법까지 정리했습니다. 읽고 직접 하셔도 되고, 손이 안 가면 저에게 맡기셔도 됩니다.</p>
       </div>
-      <div class="grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:14px" data-reveal>
+      <div class="guide-grid" data-reveal>
         <a class="item" href="guide/naver-place-homepage-link/" style="padding:22px 22px 24px">
           <span class="tag">네이버 플레이스</span>
           <h3 style="margin:10px 0 8px;font-family:var(--serif);font-weight:500;font-size:19px;line-height:1.4">홈페이지 링크 넣는 법</h3>
