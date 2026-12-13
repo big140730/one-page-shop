@@ -3,28 +3,28 @@
 동네 가게(미용실·필라테스·카페 등)를 위한 한 장짜리 홈페이지 제작 서비스의 판매 페이지와 제작 예시입니다.
 
 - 판매 페이지: https://big140730.github.io/one-page-shop/
-- 예시: [미용실](demo/salon/) · [필라테스](demo/pilates/) · [카페](demo/cafe/)
-- 납품 전 자동 검사: `qa/check.py` → 결과 `qa/report.json`
+- 예시: [미용실](salon.html) · [필라테스](pilates.html) · [카페](cafe.html)
+- 납품 전 자동 검사: `check.py` → 결과 [report.json](report.json)
 
 ## 구성
 
 | 경로 | 내용 |
 |---|---|
 | `index.html` | 판매 페이지 (가격·예시·진행 과정·FAQ·신청 폼 연결) |
-| `demo/salon/` | 미용실 예시 — 시술 가격표, 예약 안내, 오시는 길 |
-| `demo/pilates/` | 필라테스 예시 — 주간 시간표, 체험 신청, 강사 소개 |
-| `demo/cafe/` | 카페 예시 — 메뉴 카드, 영업시간, 단체석 |
-| `qa/check.py` | 12개 항목 자동 검사 스크립트 (외부 라이브러리 없음) |
-| `qa/report.json` | 예시 3종 검사 결과 |
-| `assets/` | 썸네일·OG 이미지 |
+| `salon.html` | 미용실 예시 — 시술 가격표, 예약 안내, 오시는 길 |
+| `pilates.html` | 필라테스 예시 — 주간 시간표, 체험 신청, 강사 소개 |
+| `cafe.html` | 카페 예시 — 메뉴 카드, 영업시간, 단체석 |
+| `check.py` | 12개 항목 자동 검사 스크립트 (외부 라이브러리 없음) |
+| `report.json` | 예시 3종 검사 결과 |
+| `*.jpg`, `*.png` | 썸네일·OG 이미지 |
 
 ## 검사 실행
 
 ```bash
-python3 qa/check.py
+python3 check.py
 ```
 
-예시 3종 모두 12/12 통과해야 종료 코드 0을 반환합니다.
+예시 3종 모두 12/12 통과해야 종료 코드 0을 반환합니다. (검사 대상 경로는 `check.py` 안의 `PAGES`에서 지정)
 
 ## 원칙
 

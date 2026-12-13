@@ -3,13 +3,13 @@
   "pages": [
     {
       "page": "demo/salon/index.html",
-      "size_kb": 15.9,
+      "size_kb": 16.0,
       "external_requests": 0,
       "checks": [
         {
           "item": "파일 하나로 열림 (외부 요청 0개)",
           "pass": true,
-          "measured": "외부 요청 0개 · 15.9KB"
+          "measured": "외부 요청 0개 · 16.0KB"
         },
         {
           "item": "모바일 뷰포트 선언",
@@ -72,13 +72,13 @@
     },
     {
       "page": "demo/pilates/index.html",
-      "size_kb": 16.6,
+      "size_kb": 16.7,
       "external_requests": 0,
       "checks": [
         {
           "item": "파일 하나로 열림 (외부 요청 0개)",
           "pass": true,
-          "measured": "외부 요청 0개 · 16.6KB"
+          "measured": "외부 요청 0개 · 16.7KB"
         },
         {
           "item": "모바일 뷰포트 선언",
@@ -141,13 +141,13 @@
     },
     {
       "page": "demo/cafe/index.html",
-      "size_kb": 13.8,
+      "size_kb": 13.9,
       "external_requests": 0,
       "checks": [
         {
           "item": "파일 하나로 열림 (외부 요청 0개)",
           "pass": true,
-          "measured": "외부 요청 0개 · 13.8KB"
+          "measured": "외부 요청 0개 · 13.9KB"
         },
         {
           "item": "모바일 뷰포트 선언",
