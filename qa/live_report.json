@@ -14,7 +14,7 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/documents/hanjang_20261213/renewal/landing_mobile.png"
+      "screenshot": "/workspace/documents/hanjang_20261213/preview_renewal_shots/landing_mobile.png"
     },
     {
       "name": "landing",
@@ -28,7 +28,7 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/documents/hanjang_20261213/renewal/landing_desktop.png"
+      "screenshot": "/workspace/documents/hanjang_20261213/preview_renewal_shots/landing_desktop.png"
     },
     {
       "name": "salon",
@@ -42,7 +42,7 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/documents/hanjang_20261213/renewal/salon_mobile.png"
+      "screenshot": "/workspace/documents/hanjang_20261213/preview_renewal_shots/salon_mobile.png"
     },
     {
       "name": "salon",
@@ -56,7 +56,7 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/documents/hanjang_20261213/renewal/salon_desktop.png"
+      "screenshot": "/workspace/documents/hanjang_20261213/preview_renewal_shots/salon_desktop.png"
     },
     {
       "name": "pilates",
@@ -70,7 +70,7 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/documents/hanjang_20261213/renewal/pilates_mobile.png"
+      "screenshot": "/workspace/documents/hanjang_20261213/preview_renewal_shots/pilates_mobile.png"
     },
     {
       "name": "pilates",
@@ -84,7 +84,7 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/documents/hanjang_20261213/renewal/pilates_desktop.png"
+      "screenshot": "/workspace/documents/hanjang_20261213/preview_renewal_shots/pilates_desktop.png"
     },
     {
       "name": "cafe",
@@ -98,7 +98,7 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/documents/hanjang_20261213/renewal/cafe_mobile.png"
+      "screenshot": "/workspace/documents/hanjang_20261213/preview_renewal_shots/cafe_mobile.png"
     },
     {
       "name": "cafe",
@@ -112,7 +112,7 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/documents/hanjang_20261213/renewal/cafe_desktop.png"
+      "screenshot": "/workspace/documents/hanjang_20261213/preview_renewal_shots/cafe_desktop.png"
     },
     {
       "name": "guide",
@@ -126,7 +126,7 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/documents/hanjang_20261213/renewal/guide_mobile.png"
+      "screenshot": "/workspace/documents/hanjang_20261213/preview_renewal_shots/guide_mobile.png"
     },
     {
       "name": "guide",
@@ -140,10 +140,10 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/documents/hanjang_20261213/renewal/guide_desktop.png"
+      "screenshot": "/workspace/documents/hanjang_20261213/preview_renewal_shots/guide_desktop.png"
     },
     {
-      "name": "preview",
+      "name": "pv-soricha",
       "url": "https://big140730.github.io/one-page-shop/preview/soricha/",
       "status": 200,
       "viewport": 390,
@@ -154,10 +154,10 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/documents/hanjang_20261213/renewal/preview_mobile.png"
+      "screenshot": "/workspace/documents/hanjang_20261213/preview_renewal_shots/pv-soricha_mobile.png"
     },
     {
-      "name": "preview",
+      "name": "pv-soricha",
       "url": "https://big140730.github.io/one-page-shop/preview/soricha/",
       "status": 200,
       "viewport": 1280,
@@ -168,7 +168,147 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/documents/hanjang_20261213/renewal/preview_desktop.png"
+      "screenshot": "/workspace/documents/hanjang_20261213/preview_renewal_shots/pv-soricha_desktop.png"
+    },
+    {
+      "name": "pv-obong",
+      "url": "https://big140730.github.io/one-page-shop/preview/obong/",
+      "status": 200,
+      "viewport": 390,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "horizontalScroll": false,
+      "h1": 1,
+      "brokenImages": [],
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "/workspace/documents/hanjang_20261213/preview_renewal_shots/pv-obong_mobile.png"
+    },
+    {
+      "name": "pv-obong",
+      "url": "https://big140730.github.io/one-page-shop/preview/obong/",
+      "status": 200,
+      "viewport": 1280,
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "horizontalScroll": false,
+      "h1": 1,
+      "brokenImages": [],
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "/workspace/documents/hanjang_20261213/preview_renewal_shots/pv-obong_desktop.png"
+    },
+    {
+      "name": "pv-hairkwang",
+      "url": "https://big140730.github.io/one-page-shop/preview/hairkwang/",
+      "status": 200,
+      "viewport": 390,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "horizontalScroll": false,
+      "h1": 1,
+      "brokenImages": [],
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "/workspace/documents/hanjang_20261213/preview_renewal_shots/pv-hairkwang_mobile.png"
+    },
+    {
+      "name": "pv-hairkwang",
+      "url": "https://big140730.github.io/one-page-shop/preview/hairkwang/",
+      "status": 200,
+      "viewport": 1280,
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "horizontalScroll": false,
+      "h1": 1,
+      "brokenImages": [],
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "/workspace/documents/hanjang_20261213/preview_renewal_shots/pv-hairkwang_desktop.png"
+    },
+    {
+      "name": "pv-muet",
+      "url": "https://big140730.github.io/one-page-shop/preview/muet/",
+      "status": 200,
+      "viewport": 390,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "horizontalScroll": false,
+      "h1": 1,
+      "brokenImages": [],
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "/workspace/documents/hanjang_20261213/preview_renewal_shots/pv-muet_mobile.png"
+    },
+    {
+      "name": "pv-muet",
+      "url": "https://big140730.github.io/one-page-shop/preview/muet/",
+      "status": 200,
+      "viewport": 1280,
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "horizontalScroll": false,
+      "h1": 1,
+      "brokenImages": [],
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "/workspace/documents/hanjang_20261213/preview_renewal_shots/pv-muet_desktop.png"
+    },
+    {
+      "name": "pv-jasanamu",
+      "url": "https://big140730.github.io/one-page-shop/preview/jasanamu/",
+      "status": 200,
+      "viewport": 390,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "horizontalScroll": false,
+      "h1": 1,
+      "brokenImages": [],
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "/workspace/documents/hanjang_20261213/preview_renewal_shots/pv-jasanamu_mobile.png"
+    },
+    {
+      "name": "pv-jasanamu",
+      "url": "https://big140730.github.io/one-page-shop/preview/jasanamu/",
+      "status": 200,
+      "viewport": 1280,
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "horizontalScroll": false,
+      "h1": 1,
+      "brokenImages": [],
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "/workspace/documents/hanjang_20261213/preview_renewal_shots/pv-jasanamu_desktop.png"
+    },
+    {
+      "name": "pv-dasal",
+      "url": "https://big140730.github.io/one-page-shop/preview/dasal/",
+      "status": 200,
+      "viewport": 390,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "horizontalScroll": false,
+      "h1": 1,
+      "brokenImages": [],
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "/workspace/documents/hanjang_20261213/preview_renewal_shots/pv-dasal_mobile.png"
+    },
+    {
+      "name": "pv-dasal",
+      "url": "https://big140730.github.io/one-page-shop/preview/dasal/",
+      "status": 200,
+      "viewport": 1280,
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "horizontalScroll": false,
+      "h1": 1,
+      "brokenImages": [],
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "/workspace/documents/hanjang_20261213/preview_renewal_shots/pv-dasal_desktop.png"
     }
   ],
   "assets": [
@@ -221,6 +361,66 @@
       "url": "https://big140730.github.io/one-page-shop/pilates.html",
       "status": 200,
       "ok": true
+    },
+    {
+      "url": "https://big140730.github.io/one-page-shop/assets/img/pv-soricha-800.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://big140730.github.io/one-page-shop/assets/img/pv-obong-800.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://big140730.github.io/one-page-shop/assets/img/pv-hairkwang-800.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://big140730.github.io/one-page-shop/assets/img/pv-muet-800.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://big140730.github.io/one-page-shop/assets/img/pv-jasanamu-800.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://big140730.github.io/one-page-shop/assets/img/pv-dasal-800.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://big140730.github.io/one-page-shop/assets/img/pv-soricha-detail-900.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://big140730.github.io/one-page-shop/assets/img/pv-obong-detail-900.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://big140730.github.io/one-page-shop/assets/img/pv-hairkwang-detail-900.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://big140730.github.io/one-page-shop/assets/img/pv-muet-detail-900.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://big140730.github.io/one-page-shop/assets/img/pv-jasanamu-detail-900.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://big140730.github.io/one-page-shop/assets/img/pv-dasal-detail-900.webp",
+      "status": 200,
+      "ok": true
     }
   ],
   "interactions": [
@@ -268,11 +468,86 @@
       "check": "카페: 인원 조절·단체석 시트",
       "pass": true,
       "detail": "ppl=5명 sheet=True"
+    },
+    {
+      "check": "시안 soricha: 문의 바텀시트",
+      "pass": true,
+      "detail": "sheet=True sms=Y msg=[소리차 방문 문의]"
+    },
+    {
+      "check": "시안 soricha: 분류 필터",
+      "pass": true,
+      "detail": "['tea', 'tea', 'tea']"
+    },
+    {
+      "check": "시안 soricha: 주소 복사",
+      "pass": true,
+      "detail": "주소를 복사했습니다"
+    },
+    {
+      "check": "시안 obong: 문의 바텀시트",
+      "pass": true,
+      "detail": "sheet=True sms=N msg=[오봉살롱 방문 문의]"
+    },
+    {
+      "check": "시안 obong: 주소 복사",
+      "pass": true,
+      "detail": "주소를 복사했습니다"
+    },
+    {
+      "check": "시안 hairkwang: 문의 바텀시트",
+      "pass": true,
+      "detail": "sheet=True sms=N msg=[헤어광 예약 문의]"
+    },
+    {
+      "check": "시안 hairkwang: 분류 필터",
+      "pass": true,
+      "detail": "['cut', 'cut']"
+    },
+    {
+      "check": "시안 hairkwang: 주소 복사",
+      "pass": true,
+      "detail": "주소를 복사했습니다"
+    },
+    {
+      "check": "시안 muet: 문의 바텀시트",
+      "pass": true,
+      "detail": "sheet=True sms=Y msg=[뮈에 MUET 수업 문의]"
+    },
+    {
+      "check": "시안 muet: 주소 복사",
+      "pass": true,
+      "detail": "주소를 복사했습니다"
+    },
+    {
+      "check": "시안 jasanamu: 문의 바텀시트",
+      "pass": true,
+      "detail": "sheet=True sms=Y msg=[자작나무공방 창원명곡점 수업 문의]"
+    },
+    {
+      "check": "시안 jasanamu: 주소 복사",
+      "pass": true,
+      "detail": "주소를 복사했습니다"
+    },
+    {
+      "check": "시안 dasal: 문의 바텀시트",
+      "pass": true,
+      "detail": "sheet=True sms=Y msg=[도자기공방 DASAL 체험 예약 문의]"
+    },
+    {
+      "check": "시안 dasal: 분류 필터",
+      "pass": true,
+      "detail": "['day', 'day', 'day']"
+    },
+    {
+      "check": "시안 dasal: 주소 복사",
+      "pass": true,
+      "detail": "주소를 복사했습니다"
     }
   ],
   "summary": {
-    "pages": 12,
-    "interactions": 9,
+    "pages": 22,
+    "interactions": 24,
     "failed": 0,
     "pass": true
   }
