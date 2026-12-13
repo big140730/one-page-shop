@@ -5,275 +5,944 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>도자기공방 DASAL | 부산 동래 도예 · 원데이·정규 클래스</title>
 <meta name="description" content="부산 동래 금강로 도자기공방 DASAL. 성인·어린이 원데이와 정규 클래스, 핸드빌딩·물레체험·핸드페인팅·머그전사. 체험 안내와 오시는 길을 한 페이지에 정리했습니다. (한장 무료 시안)">
-<meta name="robots" content="noindex,follow">
+<meta name="robots" content="noindex,nofollow">
 <link rel="canonical" href="https://big140730.github.io/one-page-shop/preview/dasal/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="도자기공방 DASAL | 부산 동래 도예">
 <meta property="og:description" content="핸드빌딩, 물레체험, 머그전사. 하루 체험부터 정규반까지.">
 <meta property="og:url" content="https://big140730.github.io/one-page-shop/preview/dasal/">
+<meta property="og:image" content="https://big140730.github.io/one-page-shop/assets/img/pv-dasal-800.webp">
 <meta name="theme-color" content="#f7f3ec">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"LocalBusiness","name":"도자기공방 DASAL","description":"부산 동래의 도자기공방. 성인·어린이 원데이와 정규 클래스, 핸드빌딩·물레체험·핸드페인팅·머그전사·주문제작.","address":{"@type":"PostalAddress","streetAddress":"금강로61번길 78","addressLocality":"동래구","addressRegion":"부산광역시","addressCountry":"KR"},"telephone":"+82-10-2051-5700","email":"salledayo@naver.com","priceRange":"15,000원~"}
 </script>
 <style>
-:root{--bg:#f7f3ec;--bg2:#f1ebe0;--ink:#2b2724;--ink2:#6f6862;--clay:#a5604a;--clay2:#8a4c39;--line:rgba(43,39,36,.14);--white:#fffdf9}
+
+:root{
+  --bg:#f6f1e8; --bg2:#efe7da; --card:#fffdf8; --ink:#241f1a; --ink2:#463b32; --muted:#7b6c5d;
+  --line:rgba(36,31,26,.14); --line2:rgba(36,31,26,.08);
+  --accent:#3f6152; --accent2:#a2864e; --on-accent:#fffdf8;
+  --deep:#1b221d; --on-deep:#f4efe6; --deep-muted:rgba(244,239,230,.72); --deep-line:rgba(244,239,230,.16);
+  --radius:10px; --radius-lg:18px; --radius-pill:999px;
+  --head:var(--serif);
+  --serif:"Noto Serif KR","Noto Serif CJK KR","Nanum Myeongjo",Georgia,serif;
+  --sans:"Pretendard Variable","Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR","Malgun Gothic",system-ui,sans-serif;
+}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",-apple-system,system-ui,sans-serif;line-height:1.8;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.72;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
 a{color:inherit}
-h1,h2,h3{font-family:"Nanum Myeongjo","Noto Serif KR",Georgia,serif;font-weight:400;margin:0;line-height:1.36;letter-spacing:-.01em}
-h2{font-size:clamp(23px,3.1vw,30px)}
-h3{font-size:18px}
+button{font:inherit;color:inherit}
+h1,h2,h3{margin:0;font-family:var(--head);font-weight:500;letter-spacing:-.02em;line-height:1.26}
 p{margin:0}
-.wrap{width:min(980px,calc(100% - 36px));margin:0 auto}
-.eyebrow{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--clay);font-weight:700}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;border-radius:2px;text-decoration:none;font-weight:600;font-size:15px;border:1px solid transparent;text-align:center}
-.btn-p{background:var(--ink);color:var(--white)}
-.btn-g{border-color:var(--line);color:var(--ink)}
-.sim{background:#efe9de;color:#7d746a;font-size:12.5px;padding:10px 0;line-height:1.6;border-bottom:1px solid var(--line)}
-.sim .wrap{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;text-align:center}
-.sim b{color:var(--clay2)}
-header{border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20;background:rgba(247,243,236,.95);backdrop-filter:blur(8px)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:66px}
-.brand{font-family:"Nanum Myeongjo",serif;font-size:22px;letter-spacing:.06em;text-decoration:none}
-.brand i{font-style:normal;font-family:inherit;font-size:11.5px;letter-spacing:.2em;color:var(--ink2);margin-left:9px}
-.nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:13.5px}
-.nav ul a{text-decoration:none;color:var(--ink2)}
-.nav .tel{font-size:13.5px;text-decoration:none;color:var(--clay2);font-weight:600;white-space:nowrap}
-@media(max-width:820px){.nav ul{display:none}}
-.hero{padding:clamp(52px,8vw,96px) 0 clamp(40px,6vw,68px);text-align:center}
-.hero .inner{max-width:620px;margin:0 auto}
-.hero h1{font-size:clamp(30px,5.4vw,52px);line-height:1.34;margin:18px 0 20px;letter-spacing:-.02em}
-.hero h1 em{font-style:normal;color:var(--clay)}
-.hero p.lead{color:var(--ink2);font-size:clamp(15px,2vw,16.5px)}
-.actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:28px}
-.facts{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px;margin-top:30px;font-size:13px;color:var(--ink2)}
-.facts b{color:var(--ink)}
-section{padding:clamp(44px,6vw,76px) 0;border-top:1px solid var(--line)}
-.shead{max-width:40em;margin-bottom:26px}
-.shead h2{margin:10px 0 8px}
-.shead p{color:var(--ink2);font-size:14.5px}
-.classes{display:grid;gap:0;border-top:1px solid var(--ink)}
-.crow{display:grid;grid-template-columns:1.2fr auto;gap:6px 18px;align-items:baseline;padding:20px 0;border-bottom:1px solid var(--line)}
-.crow .name{font-family:"Nanum Myeongjo",serif;font-size:19px;line-height:1.4}
-.crow .desc{grid-column:1;font-size:13.5px;color:var(--ink2);margin-top:-2px;max-width:34em}
-.crow .price{grid-column:2;grid-row:1;font-family:"Nanum Myeongjo",serif;font-size:17px;white-space:nowrap;color:var(--clay2)}
-.crow .price small{font-family:inherit;font-size:11.5px;color:var(--ink2)}
-.crow .price .ph{font-family:"Apple SD Gothic Neo",sans-serif;font-size:12px;color:#8d8579;border:1px dashed var(--line);padding:2px 9px;border-radius:999px}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-@media(max-width:820px){.grid3{grid-template-columns:1fr}}
-.box{background:var(--white);border:1px solid var(--line);padding:22px}
-.box h3{margin-bottom:8px;font-size:17px}
-.box p{font-size:13.5px;color:var(--ink2)}
-.ph{border:1px dashed rgba(43,39,36,.25);display:flex;align-items:center;justify-content:center;text-align:center;color:#8d8579;font-size:12.5px;line-height:1.6;padding:14px;min-height:130px;background:var(--bg2)}
-.ph.tall{min-height:280px;margin-bottom:16px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,48px);align-items:start}
-@media(max-width:820px){.two{grid-template-columns:1fr}}
-.info{border-top:1px solid var(--ink)}
-.info div{display:grid;grid-template-columns:86px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}
-.info dt,.info .k{color:var(--ink2);font-size:12.5px;letter-spacing:.04em}
-.info .v{margin:0}
-.note{font-size:12.5px;color:#8d8579;margin-top:16px;line-height:1.8}
-.note b{color:var(--ink2)}
-.pull{font-family:"Nanum Myeongjo",serif;font-size:clamp(18px,2.6vw,24px);line-height:1.65;text-align:center;max-width:24em;margin:0 auto;color:var(--ink)}
-.pull span{color:var(--clay)}
-.channels{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-.channels a{border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:13px;text-decoration:none;background:var(--white)}
-.hj{background:var(--ink);color:#efe9de;padding:clamp(34px,5vw,56px) 0}
-.hj h2{font-size:clamp(19px,2.6vw,24px);line-height:1.5;max-width:26em;color:#fdf9f2}
-.hj p{color:#c9c0b4;font-size:14px;margin-top:10px;max-width:52em}
-.hj p b{color:#fdf9f2}
-.hj .fine{font-size:12.5px;color:#9c9285}
-.hj .box2{display:grid;gap:20px}
-.hj .acts{display:flex;flex-wrap:wrap;gap:10px}
-.hj .btn-p{background:#e2b39c;color:#241d19;border-color:#e2b39c}
-.hj .btn-g{border-color:rgba(239,233,222,.3);color:#efe9de}
-footer{padding:26px 0 34px;color:var(--ink2);font-size:13px;background:var(--bg2)}
-footer .fname{font-family:"Nanum Myeongjo",serif;color:var(--ink);font-size:16px}
-.simtag{display:inline-block;margin-top:10px;font-size:11.5px;color:#8d8579;border:1px solid var(--line);border-radius:999px;padding:4px 12px;background:var(--white)}
+ul,ol{margin:0;padding:0;list-style:none}
+.wrap{width:min(1100px,calc(100% - 40px));margin:0 auto;min-width:0}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:var(--sans);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.eyebrow::before{content:"";width:18px;height:1px;background:currentColor;opacity:.7}
+.eyebrow.center::after{content:"";width:18px;height:1px;background:currentColor;opacity:.7}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 24px;border-radius:var(--radius-pill);text-decoration:none;font-family:var(--sans);font-weight:700;font-size:15px;border:1px solid transparent;cursor:pointer;transition:transform .18s ease,background .18s ease,border-color .18s ease,color .18s ease;text-align:center}
+.btn:active{transform:scale(.985)}
+.btn-primary{background:var(--accent);color:var(--on-accent)}
+.btn-primary:hover{filter:brightness(1.08)}
+.btn-ghost{border-color:var(--line);color:var(--ink);background:transparent}
+.btn-ghost:hover{border-color:var(--ink2)}
+.btn-soft{background:var(--bg2);border-color:var(--line);color:var(--ink2)}
+.btn-sm{min-height:46px;padding:0 18px;font-size:14px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--bg);padding:10px 14px;border-radius:8px;z-index:120}
+.skip:focus{left:8px}
+.note{font-size:12.5px;color:var(--muted);line-height:1.75;margin-top:14px}
+.note b{color:var(--ink2);font-weight:700}
+.ph-tag{display:inline-block;border:1px dashed var(--line);border-radius:var(--radius-pill);padding:3px 10px;font-size:12px;color:var(--muted);background:transparent;white-space:nowrap}
+/* 상단 시안 안내 */
+.draftbar{background:var(--deep);color:var(--on-deep);font-size:12.5px;line-height:1.6;padding:9px 0}
+.draftbar .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:center;text-align:center}
+.draftbar b{color:var(--accent2);font-weight:800}
+/* 진행 바 */
+.progress{position:fixed;top:0;left:0;height:2px;background:var(--accent);width:0;z-index:110;transition:width .1s linear}
+/* 헤더 */
+header{position:sticky;top:0;z-index:60;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(150%) blur(12px);-webkit-backdrop-filter:saturate(150%) blur(12px);border-bottom:1px solid var(--line2)}
+@supports not (background:color-mix(in srgb,red,blue)){header{background:var(--bg)}}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px;min-width:0}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.b-mark{width:32px;height:32px;border-radius:50%;border:1px solid var(--accent);color:var(--accent);display:grid;place-items:center;font-family:var(--head);font-size:14px;flex:none}
+.b-txt{font-family:var(--head);font-size:20px;line-height:1.12;letter-spacing:.01em;white-space:nowrap}
+.b-txt small{display:block;font-family:var(--sans);font-size:9px;letter-spacing:.24em;color:var(--muted);margin-top:3px;font-weight:600}
+.nav-links{display:flex;gap:22px;font-size:13.5px;color:var(--muted);font-weight:600}
+.nav-links a{text-decoration:none;position:relative;padding:5px 0;white-space:nowrap}
+.nav-links a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:1px;background:var(--accent);transition:right .2s}
+.nav-links a:hover{color:var(--ink)}
+.nav-links a:hover::after{right:0}
+.nav-side{display:flex;align-items:center;gap:14px;flex:none}
+.nav-tel{font-size:13.5px;text-decoration:none;color:var(--ink);border-bottom:1px solid color-mix(in srgb,var(--ink) 35%,transparent);padding-bottom:2px;font-variant-numeric:tabular-nums;white-space:nowrap}
+@media(max-width:900px){.nav-links{display:none}.nav-tel{display:none}}
+@media(max-width:520px){.nav .btn-sm{min-height:42px;padding:0 14px;font-size:13px}}
+/* 히어로 */
+.hero{position:relative;overflow:hidden;padding:clamp(34px,4.6vw,64px) 0 clamp(38px,5vw,72px)}
+.hero::before{content:"";position:absolute;right:-14%;top:-34%;width:min(680px,90vw);height:min(680px,90vw);border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--accent) 16%,transparent),transparent 68%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.03fr .97fr;gap:clamp(24px,4vw,54px);align-items:center;position:relative;z-index:2;min-width:0}
+.hero-copy{min-width:0}
+.status{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.01em;background:color-mix(in srgb,var(--card) 82%,transparent);border:1px solid var(--line);border-radius:var(--radius-pill);padding:7px 13px;color:var(--ink2);white-space:nowrap}
+.status i{width:7px;height:7px;border-radius:50%;background:#3f8f5e;box-shadow:0 0 0 4px rgba(63,143,94,.15);flex:none}
+.status.closed i{background:#b0743c;box-shadow:0 0 0 4px rgba(176,116,60,.16)}
+.status.neutral i{background:var(--accent);box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 18%,transparent)}
+.hero h1{font-size:clamp(32px,5.1vw,58px);line-height:1.2;margin:18px 0 18px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero .lead{color:var(--muted);font-size:clamp(15px,1.7vw,16.5px);max-width:32em;line-height:1.78}
+.hero .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:28px;padding-top:18px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+.facts span{display:inline-flex;gap:7px;align-items:baseline;flex-wrap:wrap}
+.facts b{color:var(--ink);font-weight:700;font-size:13px}
+.hero-visual{position:relative;min-width:0}
+.hero-shot{position:relative;margin:0;border-radius:var(--radius-lg);overflow:hidden;box-shadow:0 44px 70px -48px rgba(20,16,13,.8);background:var(--bg2)}
+.hero-shot img{width:100%;height:100%;object-fit:cover;aspect-ratio:var(--hero-aspect,4/3)}
+.hero-shot::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px rgba(255,255,255,.16);border-radius:inherit;pointer-events:none}
+.vis-note{position:absolute;left:12px;bottom:12px;background:rgba(20,16,13,.62);color:#fff;backdrop-filter:blur(6px);border-radius:var(--radius-pill);padding:5px 11px;font-size:10.5px;letter-spacing:.01em;font-weight:600;margin:0}
+.hero-card{position:absolute;right:-12px;bottom:26px;background:color-mix(in srgb,var(--card) 95%,transparent);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:16px;padding:15px 17px;box-shadow:0 22px 40px -30px rgba(20,16,13,.7);max-width:228px}
+.hero-card b{font-family:var(--head);font-size:16.5px;display:block;line-height:1.42}
+.hero-card span{font-size:11.5px;color:var(--muted);display:block;margin-top:5px;line-height:1.6}
+.hero-card .line{height:1px;background:var(--line);margin:10px 0}
+.photo{position:relative;margin:0;border-radius:var(--radius-lg);overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo figcaption{position:absolute;left:12px;bottom:12px;background:rgba(20,16,13,.6);color:#fff;backdrop-filter:blur(6px);border-radius:var(--radius-pill);padding:5px 11px;font-size:10.5px;font-weight:600;margin:0}
+.hero-mini{position:absolute;left:-14px;top:26px;width:104px;border-radius:14px;overflow:hidden;border:4px solid var(--bg);box-shadow:0 24px 40px -28px rgba(20,16,13,.8)}
+.hero-mini img{aspect-ratio:4/5;object-fit:cover;width:100%}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.hero-visual{margin-top:16px}.hero-card{right:8px;bottom:14px;padding:12px 14px;max-width:200px}.hero-mini{display:none}}
+@media(max-width:640px){.hero-card{display:none}}
+/* 흐르는 띠 */
+.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg2);overflow:hidden}
+.strip-track{display:flex;width:max-content;white-space:nowrap;animation:slide 42s linear infinite}
+.strip span{display:inline-flex;align-items:center;gap:16px;padding:13px 16px;font-family:var(--head);font-size:14.5px;color:var(--ink2)}
+.strip span::after{content:"·";color:var(--accent)}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+/* 섹션 */
+.sec{padding:clamp(52px,6.6vw,92px) 0}
+.sec.tight{padding:clamp(36px,4.4vw,60px) 0}
+.sec.paper{background:var(--bg2)}
+.sec.deep{background:var(--deep);color:var(--on-deep)}
+.sec.deep h2,.sec.deep h3{color:var(--on-deep)}
+.sec.deep .eyebrow{color:var(--accent2)}
+.sec.deep p{color:var(--deep-muted)}
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px 24px;margin-bottom:30px;min-width:0}
+.sec-head > div{min-width:0}
+.sec-head h2{font-size:clamp(24px,3.2vw,36px);margin-top:10px}
+.sec-head p{color:var(--muted);font-size:14px;max-width:34em}
+.sec.deep .sec-head p{color:var(--deep-muted)}
+/* 카드 */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;min-width:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px 22px;min-width:0}
+.card .num{font-family:var(--head);font-size:12px;letter-spacing:.16em;color:var(--accent2);font-weight:700}
+.card h3{margin:9px 0 8px;font-family:var(--sans);font-size:16px;font-weight:800;letter-spacing:-.01em}
+.card p{font-size:13.5px;color:var(--muted);line-height:1.72}
+@media(max-width:860px){.cards{grid-template-columns:1fr}}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);align-items:start;min-width:0}
+.split > *{min-width:0}
+@media(max-width:860px){.split{grid-template-columns:1fr}}
+.quote{font-family:var(--head);font-size:clamp(18px,2.5vw,26px);line-height:1.62;letter-spacing:-.02em;margin:16px 0 0}
+.quote .accent{color:var(--accent)}
+.dl{margin:22px 0 0;display:grid;grid-template-columns:auto 1fr;gap:10px 20px;font-size:13.5px;border-top:1px solid var(--line);padding-top:18px}
+.dl dt{color:var(--muted);white-space:nowrap}
+.dl dd{margin:0;color:var(--ink2)}
+.sig{margin-top:20px;display:flex;align-items:center;gap:10px;font-family:var(--head);font-size:15px;color:var(--ink2)}
+.sig::before{content:"";width:34px;height:1px;background:var(--accent)}
+.plain{display:grid;gap:9px;font-size:14px;color:var(--ink2)}
+.plain li{padding-left:15px;position:relative;line-height:1.72}
+.plain li::before{content:"";position:absolute;left:0;top:.72em;width:5px;height:5px;border-radius:1px;background:var(--accent);opacity:.85}
+.plain b{color:var(--ink);font-weight:700}
+/* 가격·메뉴 원장 */
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.tab{appearance:none;border:1px solid var(--line);background:transparent;border-radius:var(--radius-pill);padding:10px 17px;min-height:44px;font-size:13.5px;font-weight:700;color:var(--muted);cursor:pointer;transition:.2s ease;display:inline-flex;align-items:center;gap:7px}
+.tab span{font-size:11px;color:var(--muted);opacity:.85;font-weight:700}
+.tab:hover{border-color:var(--ink2);color:var(--ink)}
+.tab[aria-selected="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.tab[aria-selected="true"] span{color:var(--bg);opacity:.62}
+.ledger{border-top:1px solid var(--ink)}
+.ledger.grid2{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(28px,5vw,64px);border-top:0}
+.lrow{display:grid;grid-template-columns:1fr auto;gap:4px 20px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line);transition:opacity .25s ease,transform .25s ease}
+.lrow.hide{display:none}
+.lrow.enter{opacity:0;transform:translateY(6px)}
+.lrow .n{font-size:16px;font-weight:700;letter-spacing:-.015em;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.lrow .tag{font-family:var(--sans);font-size:10px;font-weight:800;letter-spacing:.06em;color:var(--accent);border:1px solid color-mix(in srgb,var(--accent) 32%,transparent);background:color-mix(in srgb,var(--accent) 7%,transparent);border-radius:var(--radius-pill);padding:2px 7px;white-space:nowrap}
+.lrow .d{grid-column:1;font-size:13px;color:var(--muted);line-height:1.62;margin-top:2px;max-width:30em}
+.lrow .p{grid-column:2;grid-row:1;font-family:var(--head);font-size:18px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.lrow .p small{font-family:var(--sans);font-size:11px;color:var(--muted);margin-left:2px}
+.ledger-note{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between;margin-top:22px;font-size:12.5px;color:var(--muted)}
+@media(max-width:760px){.ledger.grid2{grid-template-columns:1fr}}
+/* 예약 패널 */
+.panel-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:clamp(24px,4vw,52px);align-items:start;min-width:0}
+.panel-grid > *{min-width:0}
+.panel .steps{margin-top:24px}
+.panel .steps li{display:grid;grid-template-columns:26px 1fr;gap:12px;padding:12px 0;border-top:1px solid var(--deep-line);font-size:13.5px;color:var(--deep-muted)}
+.panel .steps li b{color:var(--on-deep);display:block;font-weight:700;font-size:14px;margin-bottom:2px}
+.panel .steps .num{font-family:var(--head);color:var(--accent2);font-size:13px;padding-top:1px}
+.booker{background:color-mix(in srgb,var(--on-deep) 6%,transparent);border:1px solid var(--deep-line);border-radius:var(--radius-lg);padding:22px;backdrop-filter:blur(6px)}
+.booker h3{font-family:var(--sans);font-size:13px;font-weight:800;letter-spacing:.04em;color:var(--accent2);margin-bottom:12px}
+.field{margin-bottom:16px;min-width:0}
+.field label,.field .flabel{display:block;font-size:12px;font-weight:700;color:var(--deep-muted);margin-bottom:8px;letter-spacing:.02em}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{appearance:none;border:1px solid var(--deep-line);background:transparent;color:var(--on-deep);border-radius:10px;padding:9px 12px;min-height:42px;font-size:13px;font-weight:600;cursor:pointer;transition:.18s ease;font-variant-numeric:tabular-nums}
+.chip:hover{border-color:color-mix(in srgb,var(--on-deep) 50%,transparent)}
+.chip[aria-pressed="true"]{background:var(--on-deep);color:var(--deep);border-color:var(--on-deep);font-weight:800}
+.chip:disabled{opacity:.32;cursor:not-allowed;text-decoration:line-through}
+.select{width:100%;appearance:none;border:1px solid var(--deep-line);background:color-mix(in srgb,var(--on-deep) 5%,transparent);color:var(--on-deep);border-radius:10px;padding:11px 34px 11px 12px;font:inherit;font-size:13.5px;min-height:46px;background-image:linear-gradient(45deg,transparent 50%,var(--accent2) 50%),linear-gradient(135deg,var(--accent2) 50%,transparent 50%);background-position:calc(100% - 20px) 21px,calc(100% - 14px) 21px;background-size:6px 6px,6px 6px;background-repeat:no-repeat}
+.select option{color:#241f1a;background:#fffdf8}
+.summary-line{display:flex;flex-wrap:wrap;gap:5px 9px;align-items:center;font-size:12.5px;color:var(--deep-muted);margin:2px 0 14px;min-height:20px}
+.summary-line b{color:var(--on-deep)}
+.booker .btn{width:100%}
+.booker .hint{font-size:11.5px;color:color-mix(in srgb,var(--on-deep) 52%,transparent);margin-top:9px;line-height:1.6;text-align:center}
+@media(max-width:880px){.panel-grid{grid-template-columns:1fr}}
+/* 오시는 길 */
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);align-items:start;min-width:0}
+.visit-grid > *{min-width:0}
+.addr{font-family:var(--head);font-size:19px;line-height:1.56;margin:14px 0 6px}
+.addr-sub{font-size:13.5px;color:var(--muted);line-height:1.7}
+.visit-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.hours-table{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:14px}
+.hours-table th,.hours-table td{text-align:left;padding:11px 0;border-bottom:1px solid var(--line);font-weight:400;color:var(--muted);vertical-align:top}
+.hours-table th{color:var(--ink2);font-weight:700;width:42%}
+.hours-table tr.today td,.hours-table tr.today th{color:var(--ink);font-weight:800}
+.hours-table tr.today th::before{content:"오늘";font-size:10px;font-weight:800;letter-spacing:.04em;color:var(--on-accent);background:var(--accent);border-radius:var(--radius-pill);padding:2px 7px;margin-right:8px;vertical-align:2px}
+.map-card{margin-top:20px;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card)}
+.map-draw{position:relative;height:158px;background:
+  linear-gradient(90deg,transparent 0 18%,color-mix(in srgb,var(--ink) 9%,transparent) 18% 19%,transparent 19% 62%,color-mix(in srgb,var(--ink) 9%,transparent) 62% 63%,transparent 63%),
+  linear-gradient(0deg,transparent 0 34%,color-mix(in srgb,var(--ink) 9%,transparent) 34% 35%,transparent 35% 72%,color-mix(in srgb,var(--ink) 9%,transparent) 72% 73%,transparent 73%),
+  linear-gradient(140deg,var(--bg2),color-mix(in srgb,var(--accent) 12%,var(--bg2)))}
+.map-draw::before{content:"";position:absolute;left:43%;top:36%;width:38px;height:38px;background:var(--accent);border-radius:50% 50% 50% 0;transform:rotate(-45deg);box-shadow:0 8px 16px -6px color-mix(in srgb,var(--accent) 80%,transparent)}
+.map-draw::after{content:"";position:absolute;left:calc(43% + 13px);top:calc(36% + 13px);width:12px;height:12px;background:var(--card);border-radius:50%}
+.map-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 14px;font-size:11.5px;color:var(--muted)}
+.map-foot b{color:var(--ink2);font-weight:700}
+@media(max-width:860px){.visit-grid{grid-template-columns:1fr}}
+/* 표 */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--card)}
+table.sched{width:100%;border-collapse:collapse;font-size:14px;min-width:420px}
+table.sched th,table.sched td{text-align:left;padding:13px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+table.sched th{background:color-mix(in srgb,var(--bg2) 70%,transparent);font-size:12.5px;color:var(--muted);font-weight:700;letter-spacing:.02em}
+table.sched tr:last-child td{border-bottom:0}
+table.sched tr.today td{background:color-mix(in srgb,var(--accent) 8%,transparent);font-weight:700}
+table.sched .t{white-space:nowrap;color:var(--accent);font-weight:700;font-variant-numeric:tabular-nums}
+/* FAQ */
+.faq details{border-bottom:1px solid var(--line);padding:18px 0}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:18px;align-items:center;font-size:15.5px;font-weight:700;min-height:26px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";width:9px;height:9px;border-right:1.5px solid var(--accent);border-bottom:1.5px solid var(--accent);transform:rotate(45deg);transition:transform .2s;flex:none;margin-right:4px}
+.faq details[open] summary::after{transform:rotate(-135deg)}
+.faq p{margin-top:9px;color:var(--muted);font-size:14px;line-height:1.75}
+/* 한장 배너 */
+.hj{background:var(--bg2);border-top:1px solid var(--line);padding:clamp(40px,5vw,62px) 0}
+.hj .box{border:1px solid var(--line);border-radius:var(--radius-lg);padding:clamp(22px,3.4vw,34px);background:var(--card);display:grid;grid-template-columns:1.32fr .68fr;gap:24px;align-items:center}
+.hj h2{font-family:var(--sans);font-size:clamp(19px,2.5vw,25px);font-weight:800;letter-spacing:-.02em;line-height:1.46}
+.hj p{margin-top:10px;font-size:13.5px;color:var(--muted);line-height:1.75}
+.hj .fine{margin-top:9px;font-size:11.5px;color:var(--muted);line-height:1.65}
+.hj .acts{display:flex;flex-direction:column;gap:8px}
+.hj .btn{width:100%}
+@media(max-width:820px){.hj .box{grid-template-columns:1fr}}
+/* 푸터 */
+footer{padding:40px 0 56px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+.foot-top{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between}
+.foot-brand{font-family:var(--head);font-size:18px;color:var(--ink)}
+footer a{text-decoration:none;border-bottom:1px solid var(--line)}
+.badge{display:inline-flex;align-items:center;gap:7px;margin-top:12px;padding:6px 12px;border:1px solid var(--line);border-radius:var(--radius-pill);font-size:11px;letter-spacing:.02em;color:var(--muted)}
+.fine{margin-top:12px;font-size:11.5px;line-height:1.7;color:var(--muted);max-width:760px}
+/* 모바일 하단 바 */
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:70;display:none;gap:8px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--bg) 96%,transparent);backdrop-filter:blur(12px);border-top:1px solid var(--line)}
+.mbar .btn{flex:1;min-height:50px}
+.mbar .btn-ghost{flex:.82}
+@media(max-width:780px){.mbar{display:flex}footer{padding-bottom:98px}}
+/* 토스트 */
+.toast{position:fixed;left:50%;bottom:96px;transform:translate(-50%,10px);background:var(--ink);color:var(--bg);font-size:12.5px;padding:10px 16px;border-radius:var(--radius-pill);opacity:0;pointer-events:none;transition:.25s ease;z-index:130;white-space:nowrap;max-width:calc(100% - 32px)}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+/* 바텀시트 */
+[hidden]{display:none!important}
+.sheet{position:fixed;inset:0;z-index:100;display:flex;align-items:flex-end;justify-content:center}
+.sheet-backdrop{position:absolute;inset:0;background:rgba(18,14,11,.55);backdrop-filter:blur(3px);opacity:0;transition:opacity .25s ease}
+.sheet.open .sheet-backdrop{opacity:1}
+.sheet-panel{position:relative;width:min(560px,100%);max-height:92vh;overflow:auto;background:var(--bg);border-radius:22px 22px 0 0;transform:translateY(18px);opacity:0;transition:transform .3s cubic-bezier(.2,.7,.2,1),opacity .25s ease;padding:0 0 env(safe-area-inset-bottom)}
+.sheet.open .sheet-panel{transform:none;opacity:1}
+.sheet-head{position:sticky;top:0;background:var(--bg);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:20px 22px 12px;border-bottom:1px solid var(--line2);z-index:2}
+.sheet-head h2{font-size:21px}
+.sheet-close{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:transparent;cursor:pointer;display:grid;place-items:center;font-size:15px;flex:none}
+.sheet-body{padding:18px 22px 26px}
+.sum-box{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-size:13.5px;color:var(--muted);margin-bottom:18px;display:grid;gap:6px}
+.sum-box b{color:var(--ink);font-weight:800}
+.sum-box .row{display:flex;justify-content:space-between;gap:12px}
+.sum-box .row > :first-child{white-space:nowrap;color:var(--muted)}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.input{width:100%;border:1px solid var(--line);background:var(--card);border-radius:11px;padding:12px 13px;font:inherit;font-size:14px;min-height:48px;color:var(--ink)}
+.input:focus{outline:2px solid color-mix(in srgb,var(--accent) 40%,transparent);outline-offset:0;border-color:var(--accent)}
+textarea.input{min-height:84px;resize:vertical}
+.form-label{display:block;font-size:12px;font-weight:800;color:var(--muted);margin:0 0 7px}
+.form-group{margin-bottom:14px;min-width:0}
+.sheet-actions{display:grid;gap:8px;margin-top:6px}
+.sheet-actions .btn{width:100%}
+.done{text-align:center;padding:10px 4px 4px}
+.done .ok{width:56px;height:56px;border-radius:50%;background:rgba(63,143,94,.12);color:#2f7a4f;display:grid;place-items:center;margin:0 auto 14px;font-size:24px}
+.done h3{font-family:var(--head);font-size:22px;margin-bottom:8px}
+.done p{font-size:13.5px;color:var(--muted);line-height:1.7}
+.done .msg{margin:16px 0;background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:13px;font-size:12.5px;text-align:left;white-space:pre-line;color:var(--ink2);line-height:1.7;max-height:220px;overflow:auto}
+@media(min-width:640px){.sheet{align-items:center}.sheet-panel{border-radius:22px}}
+/* 등장 효과 */
+[data-reveal]{opacity:0;transform:translateY(16px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+[data-reveal].in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  [data-reveal]{opacity:1!important;transform:none!important;transition:none!important}
+  html{scroll-behavior:auto}.strip-track{animation:none}
+}
+/* 다크 테마(살롱·공방) */
+body.dark{--bg:#121110;--bg2:#1b1917;--card:#211e1b;--ink:#f4efe8;--ink2:#ded6cc;--muted:#a79d92;
+  --line:rgba(244,239,232,.15);--line2:rgba(244,239,232,.09);
+  --deep:#0c0b0a;--on-deep:#f4efe8;--deep-muted:rgba(244,239,232,.7);--deep-line:rgba(244,239,232,.18)}
+body.dark .status{background:rgba(255,255,255,.05)}
+body.dark .tab[aria-selected="true"]{background:var(--on-deep);border-color:var(--on-deep);color:#121110}
+body.dark .tab[aria-selected="true"] span{color:#121110}
+body.dark .input{background:#26221e}
+body.dark .map-draw{background:
+  linear-gradient(90deg,transparent 0 18%,rgba(244,239,232,.08) 18% 19%,transparent 19% 62%,rgba(244,239,232,.08) 62% 63%,transparent 63%),
+  linear-gradient(0deg,transparent 0 34%,rgba(244,239,232,.08) 34% 35%,transparent 35% 72%,rgba(244,239,232,.08) 72% 73%,transparent 73%),
+  linear-gradient(140deg,#24211e,#191715)}
+body.dark .map-draw::after{background:#121110}
+
+
+:root{--bg:#f7f3ec;--bg2:#f1ebe0;--card:#fffdf9;--ink:#2b2724;--ink2:#453f3a;--muted:#6f6862;
+ --line:rgba(43,39,36,.15);--line2:rgba(43,39,36,.08);
+ --accent:#a5604a;--accent2:#8a4c39;--on-accent:#fffdf9;
+ --deep:#2b2724;--on-deep:#efe9de;--deep-muted:rgba(239,233,222,.76);--deep-line:rgba(239,233,222,.2);
+ --radius:2px;--radius-lg:3px;--hero-aspect:4/3}
+
+
+.hero{text-align:center}
+.hero-grid{grid-template-columns:1fr;justify-items:center}
+.hero-copy{max-width:760px}
+.hero .lead{margin:0 auto}
+.hero .actions{justify-content:center}
+.facts{justify-content:center}
+.hero-visual{width:100%;max-width:880px;margin-top:clamp(22px,3.6vw,36px)}
+.hero-shot img{aspect-ratio:16/8}
+.hero-card{display:none}
+.hero h1{font-size:clamp(30px,5.2vw,54px)}
+@media(max-width:900px){.hero-shot img{aspect-ratio:4/3}}
+.eyebrow{letter-spacing:.26em}
+.pull{font-family:var(--head);font-size:clamp(18px,2.6vw,25px);line-height:1.66;text-align:center;max-width:24em;margin:0 auto;letter-spacing:-.02em}
+.pull span{color:var(--accent)}
+.box{background:var(--card);border:1px solid var(--line);padding:22px}
+.box h3{margin-bottom:8px;font-size:17px;font-family:var(--sans);font-weight:800}
+.box p{font-size:13.5px;color:var(--muted)}
+.how-steps{display:grid;gap:12px;margin-top:16px}
+.how-steps li{display:grid;grid-template-columns:26px 1fr;gap:9px;font-size:14.5px;color:var(--ink2)}
+.how-steps span{font-family:var(--head);color:var(--accent)}
+
 </style>
 </head>
-<body>
+<body class="">
+<a class="skip" href="#main">본문으로 바로 가기</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
 
-<div class="sim">
+<div class="draftbar">
   <div class="wrap"><span><b>무료 시안</b> · 공개된 정보만으로 만든 예시 페이지입니다. 도자기공방 DASAL의 공식 홈페이지가 아닙니다.</span></div>
 </div>
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="#top">DASAL<i>도자기공방</i></a>
-    <ul>
-      <li><a href="#class">클래스</a></li>
-      <li><a href="#kids">어린이</a></li>
-      <li><a href="#how">예약 안내</a></li>
-      <li><a href="#visit">오시는 길</a></li>
-    </ul>
-    <a class="tel" href="tel:+821020515700">010-2051-5700</a>
+    <a class="brand" href="#top" aria-label="도자기공방 DASAL 처음으로">
+      <span class="b-mark" aria-hidden="true">D</span>
+      <span class="b-txt">DASAL<small>도자기공방 · BUSAN</small></span>
+    </a>
+    <nav class="nav-links" aria-label="주요 메뉴"><a href="#class">체험·수업</a><a href="#kids">어른과 아이</a><a href="#booking">예약</a><a href="#visit">오시는 길</a></nav>
+    <div class="nav-side">
+      <a class="nav-tel" href="tel:+821020515700">010-2051-5700</a>
+      <a class="btn btn-primary btn-sm" href="#booking">체험 예약 문의</a>
+    </div>
   </div>
 </header>
 
-<main id="top">
-  <div class="hero">
-    <div class="wrap inner">
-      <span class="eyebrow">Busan · Dongnae · Ceramics</span>
-      <h1>손으로 빚어,<br><em>한 달 뒤</em>에 만나는 그릇</h1>
-      <p class="lead">부산 동래의 도자기공방 DASAL입니다. 하루 체험으로 컵 하나를 빚고, 굽는 시간을 지나 한 달쯤 뒤에 내 그릇을 받습니다. 어른도 아이도, 처음이어도 괜찮습니다.</p>
-      <div class="actions">
-        <a class="btn btn-p" href="tel:+821020515700">전화·문자로 예약 문의</a>
-        <a class="btn btn-g" href="#class">체험 종류 보기</a>
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="status neutral" id="status"><i aria-hidden="true"></i><span id="status-text">예약제 운영 · 전화·문자로 확인</span></span>
+        <h1>손으로 빚어,<br><em>한 달 뒤</em>에 만나는 그릇</h1>
+        <p class="lead">부산 동래의 도자기공방 DASAL입니다. 하루 체험으로 컵 하나를 빚고, 굽는 시간을 지나 한 달쯤 뒤에 내 그릇을 받습니다. 어른도 아이도, 처음이어도 괜찮습니다.</p>
+        <div class="actions"><a class="btn btn-primary" href="#booking">체험 예약 문의</a>
+          <a class="btn btn-ghost" href="#class">체험 종류 보기</a></div>
+        <div class="facts"><span><b>핸드빌딩</b>30,000원~</span><span><b>물레 체험</b>50,000원~</span><span><b>머그 전사</b>15,000원~</span></div>
       </div>
-      <div class="facts">
-        <span><b>핸드빌딩</b> 30,000원~</span>
-        <span><b>물레 체험</b> 50,000원~</span>
-        <span><b>머그 전사</b> 15,000원~</span>
+      <div class="hero-visual" data-reveal>
+        <figure class="hero-shot">
+          <img src="../../assets/img/pv-dasal-1400.webp" srcset="../../assets/img/pv-dasal-800.webp 800w, ../../assets/img/pv-dasal-1400.webp 1400w" sizes="(max-width:900px) 92vw, 500px" width="1400" height="1050" alt="물레 위에 막 빚은 흙그릇과 뒤편 선반에 놓인 도자기들" fetchpriority="high">
+          <figcaption class="vis-note">업종 분위기 이미지(직접 생성) · 실제 매장 사진 아님</figcaption>
+        </figure>
+        
       </div>
     </div>
+  </section>
+
+  <div class="strip" aria-hidden="true">
+    <div class="strip-track"><span>핸드빌딩</span><span>물레 체험</span><span>머그 전사</span><span>어린이 클래스</span><span>정규 클래스</span><span>한 달 뒤 완성</span><span>부산 동래</span><span>예약제</span><span>핸드빌딩</span><span>물레 체험</span><span>머그 전사</span><span>어린이 클래스</span><span>정규 클래스</span><span>한 달 뒤 완성</span><span>부산 동래</span><span>예약제</span></div>
   </div>
 
-  <section id="class">
+  <section class="sec" id="class">
     <div class="wrap">
-      <div class="shead">
-        <span class="eyebrow">Class</span>
-        <h2>체험과 수업</h2>
+      <div class="sec-head" data-reveal>
+        <div><span class="eyebrow">Class</span><h2>체험과 수업</h2></div>
         <p>모든 수업은 예약제입니다. 핸드빌딩과 물레는 빚은 뒤 건조와 소성 과정을 거쳐 완성까지 평균 한 달쯤 걸리고, 머그 전사는 그날 완성해 가져가실 수 있습니다.</p>
       </div>
-      <div class="classes">
-        <div class="crow">
-          <span class="name">핸드빌딩 원데이</span>
-          <span class="desc">흙을 손으로 빚어 컵이나 20cm 안팎의 그릇을 만듭니다. 완성까지 평균 한 달.</span>
-          <span class="price">30,000 <small>원~</small></span>
+      <div class="tabs" role="tablist" aria-label="수업 분류" data-reveal>
+        <button class="tab" role="tab" aria-selected="true" data-filter="all">전체 <span>6</span></button>
+        <button class="tab" role="tab" aria-selected="false" data-filter="day">원데이 <span>3</span></button>
+        <button class="tab" role="tab" aria-selected="false" data-filter="regular">정규·특강 <span>2</span></button>
+        <button class="tab" role="tab" aria-selected="false" data-filter="etc">그 밖에 <span>1</span></button>
+      </div>
+      <div class="ledger" data-reveal>
+        <div class="lrow" data-cat="day">
+          <div><span class="n">핸드빌딩 원데이 <span class="tag">인기</span></span><span class="d">흙을 손으로 빚어 컵이나 20cm 안팎의 그릇을 만듭니다. 완성까지 평균 한 달.</span></div>
+          <div class="p">30,000<small>원~</small></div>
         </div>
-        <div class="crow">
-          <span class="name">물레 원데이</span>
-          <span class="desc">물레를 돌려 원하는 작품을 만듭니다. 완성까지 평균 한 달.</span>
-          <span class="price">50,000 <small>원~</small></span>
+        <div class="lrow" data-cat="day">
+          <div><span class="n">물레 원데이</span><span class="d">물레를 돌려 원하는 작품을 만듭니다. 완성까지 평균 한 달.</span></div>
+          <div class="p">50,000<small>원~</small></div>
         </div>
-        <div class="crow">
-          <span class="name">머그 전사 퀵 원데이</span>
-          <span class="desc">이미 만들어진 머그에 그림을 입혀 나만의 머그로. 그날 바로 완성해 가져갑니다.</span>
-          <span class="price">15,000 <small>원~</small></span>
+        <div class="lrow" data-cat="day">
+          <div><span class="n">머그 전사 퀵 원데이</span><span class="d">이미 만들어진 머그에 그림을 입혀 나만의 머그로. 그날 바로 완성해 가져갑니다.</span></div>
+          <div class="p">15,000<small>원~</small></div>
         </div>
-        <div class="crow">
-          <span class="name">정규 클래스 · 한 달 취미반</span>
-          <span class="desc">4주 과정으로 이어서 배우는 반. 핸드빌딩·물레·핸드페인팅을 순서대로 익힙니다.</span>
-          <span class="price"><span class="ph">가격 확인 후 반영</span></span>
+        <div class="lrow" data-cat="regular">
+          <div><span class="n">정규 클래스 · 한 달 취미반</span><span class="d">4주 과정으로 이어서 배우는 반. 핸드빌딩·물레·핸드페인팅을 순서대로 익힙니다.</span></div>
+          <div class="p"><span class="ph-tag">가격 확인 후 반영</span></div>
         </div>
-        <div class="crow">
-          <span class="name">1석 2조 특강 (물레 + 핸드빌딩)</span>
-          <span class="desc">한 번에 두 가지를 경험하는 특강. 일정은 상담 후 정합니다.</span>
-          <span class="price"><span class="ph">가격 확인 후 반영</span></span>
+        <div class="lrow" data-cat="regular">
+          <div><span class="n">1석 2조 특강 <span class="tag">물레+핸드빌딩</span></span><span class="d">한 번에 두 가지를 경험하는 특강. 일정은 상담 후 정합니다.</span></div>
+          <div class="p"><span class="ph-tag">가격 확인 후 반영</span></div>
         </div>
-        <div class="crow">
-          <span class="name">핸드페인팅 · 주문제작</span>
-          <span class="desc">그릇에 그림을 그리는 수업과, 원하는 그릇을 주문해 만드는 작업.</span>
-          <span class="price"><span class="ph">가격 확인 후 반영</span></span>
+        <div class="lrow" data-cat="etc">
+          <div><span class="n">핸드페인팅 · 주문제작</span><span class="d">그릇에 그림을 그리는 수업과, 원하는 그릇을 주문해 만드는 작업.</span></div>
+          <div class="p"><span class="ph-tag">상담 후 안내</span></div>
         </div>
       </div>
-      <p class="note">※ 체험비는 DASAL이 공개한 가격(‘~’는 시작가)을 그대로 적었습니다. 정규반·특강·주문제작 가격은 공개된 정보로 확인되지 않아 비워 두었습니다. 알려주시면 그대로 채웁니다.</p>
+      <div class="ledger-note" data-reveal>
+        <span class="note" style="margin:0">체험비는 DASAL이 공개한 가격(‘~’는 시작가)입니다. 정규반·특강·주문제작 가격은 확인되지 않아 비워 두었습니다.</span>
+        <a class="btn btn-ghost btn-sm" href="#booking">체험 예약 문의</a>
+      </div>
     </div>
   </section>
-
-  <section>
+  
+  <section class="sec tight">
     <div class="wrap">
-      <p class="pull">“어른은 원하는 나만의 그릇을,<br>아이는 <span>집중해서 무언가를 끝내는 시간</span>을 가져갑니다.”</p>
+      <p class="pull" data-reveal>“어른은 원하는 나만의 그릇을,<br>아이는 <span>집중해서 무언가를 끝내는 시간</span>을 가져갑니다.”</p>
     </div>
   </section>
-
-  <section id="kids">
+  
+  <section class="sec paper" id="kids">
     <div class="wrap">
-      <div class="shead">
-        <span class="eyebrow">For everyone</span>
-        <h2>어른도, 아이도</h2>
+      <div class="sec-head" data-reveal>
+        <div><span class="eyebrow">For everyone</span><h2>어른도, 아이도</h2></div>
         <p>성인 원데이·정규 클래스와 어린이 원데이·정규 클래스를 따로 운영합니다.</p>
       </div>
-      <div class="grid3">
-        <div class="box">
-          <h3>성인</h3>
-          <p>원데이로 컵 하나를 시작하거나, 4주 정규반으로 이어서 배웁니다. 커플·친구끼리 오는 체험도 가능합니다.</p>
-        </div>
-        <div class="box">
-          <h3>어린이</h3>
-          <p>어린이 원데이와 정규 클래스가 있습니다. 손으로 빚고 그림을 그리는 과정에서 집중력과 창의력을 기르는 수업입니다.</p>
-        </div>
-        <div class="box">
-          <h3>단체·외부 수업</h3>
-          <p>외부 수업으로 공방을 비우는 날이 있습니다. 단체 체험은 미리 상담해 주세요.</p>
-        </div>
+      <div class="cards" data-reveal>
+        <div class="box"><h3>성인</h3><p>원데이로 컵 하나를 시작하거나, 4주 정규반으로 이어서 배웁니다. 커플·친구끼리 오는 체험도 가능합니다.</p></div>
+        <div class="box"><h3>어린이</h3><p>어린이 원데이와 정규 클래스가 있습니다. 손으로 빚고 그림을 그리는 과정에서 집중력과 창의력을 기르는 수업입니다.</p></div>
+        <div class="box"><h3>단체·외부 수업</h3><p>외부 수업으로 공방을 비우는 날이 있습니다. 단체 체험은 미리 상담해 주세요.</p></div>
       </div>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px">
-        <div class="ph">체험 사진 자리<br>(물레 작업)</div>
-        <div class="ph">작품 사진 자리<br>(완성된 그릇)</div>
+      <div class="split" style="margin-top:20px;align-items:center">
+        <figure class="photo" data-reveal style="aspect-ratio:5/4">
+          <img src="../../assets/img/pv-dasal-detail-900.webp" width="900" height="600" loading="lazy" alt="물레 위에 놓인 흙과 작업 도구, 스펀지">
+          <figcaption>업종 분위기 이미지 · 실제 매장 사진 아님</figcaption>
+        </figure>
+        <div data-reveal>
+          <h3 style="font-family:var(--sans);font-size:16px;font-weight:800;margin-bottom:10px">수업을 비우는 날이 있습니다</h3>
+          <p style="font-size:14px;color:var(--muted)">외부 수업으로 공방을 비우는 날이 있어, 방문 전에는 미리 연락을 부탁드립니다. 단체 체험은 인원과 시간을 상담해 주세요.</p>
+          <div class="visit-actions">
+            <a class="btn btn-primary btn-sm" href="#booking">체험 예약 문의</a>
+            <a class="btn btn-ghost btn-sm" href="tel:+821020515700">010-2051-5700</a>
+          </div>
+        </div>
       </div>
     </div>
   </section>
-
-  <section id="how">
-    <div class="wrap two">
-      <div>
-        <span class="eyebrow">How to book</span>
-        <h2 style="margin:10px 0 16px">예약은 이렇게</h2>
-        <ol style="list-style:none;padding:0;margin:0;display:grid;gap:12px;font-size:14.5px">
-          <li style="display:grid;grid-template-columns:26px 1fr;gap:8px"><span style="color:var(--clay);font-family:'Nanum Myeongjo',serif">01</span><div>문자·카카오톡·인스타 DM 가운데 편한 방법으로 연락합니다.</div></li>
-          <li style="display:grid;grid-template-columns:26px 1fr;gap:8px"><span style="color:var(--clay);font-family:'Nanum Myeongjo',serif">02</span><div>수업 종류와 날짜, 인원을 정합니다. 모든 수업은 예약제입니다.</div></li>
-          <li style="display:grid;grid-template-columns:26px 1fr;gap:8px"><span style="color:var(--clay);font-family:'Nanum Myeongjo',serif">03</span><div>당일 방문 전에는 미리 연락합니다. 외부 수업으로 자리를 비울 수 있습니다.</div></li>
-          <li style="display:grid;grid-template-columns:26px 1fr;gap:8px"><span style="color:var(--clay);font-family:'Nanum Myeongjo',serif">04</span><div>빚은 작품은 건조·소성을 거쳐 한 달쯤 뒤에 찾으러 오시거나 받으시면 됩니다.</div></li>
+  
+  <section class="sec">
+    <div class="wrap split">
+      <div data-reveal>
+        <span class="eyebrow">How it works</span>
+        <h2 style="margin-top:12px">빚고, 굽고,<br>한 달 뒤에 만납니다</h2>
+        <ol class="how-steps">
+          <li><span>01</span><div>문자·카카오톡·인스타 DM 가운데 편한 방법으로 연락합니다.</div></li>
+          <li><span>02</span><div>수업 종류와 날짜, 인원을 정합니다. 모든 수업은 예약제입니다.</div></li>
+          <li><span>03</span><div>당일 방문 전에는 미리 연락합니다. 외부 수업으로 자리를 비울 수 있습니다.</div></li>
+          <li><span>04</span><div>빚은 작품은 건조·소성을 거쳐 한 달쯤 뒤에 찾으러 오시거나 받으시면 됩니다.</div></li>
         </ol>
-        <div class="channels">
-          <a href="sms:+821020515700">문자 010-2051-5700</a>
-          <a href="https://www.instagram.com/pottery.dasal" target="_blank" rel="noopener">인스타 @pottery.dasal</a>
-          <a href="mailto:salledayo@naver.com?subject=%5BDASAL%5D%20%EC%88%98%EA%B0%95%20%EB%AC%B8%EC%9D%98">이메일 문의</a>
+        <div class="visit-actions">
+          <a class="btn btn-ghost btn-sm" href="sms:+821020515700">문자 010-2051-5700</a>
+          <a class="btn btn-ghost btn-sm" href="https://www.instagram.com/pottery.dasal" target="_blank" rel="noopener">인스타 @pottery.dasal</a>
+          <a class="btn btn-ghost btn-sm" href="mailto:salledayo@naver.com?subject=%5BDASAL%5D%20%EC%88%98%EA%B0%95%20%EB%AC%B8%EC%9D%98">이메일 문의</a>
         </div>
-        <p class="note">카카오톡 ID는 <b>dasalle</b>입니다. 수강·체험·구매 문의는 댓글·문자·카톡·DM으로 받는다고 공개돼 있습니다.</p>
+        <p class="note">카카오톡 ID는 <b>dasalle</b>입니다. 수강·체험·구매 문의는 문자·카톡·DM으로 받는다고 공개되어 있습니다.</p>
       </div>
-      <div>
-        <div class="ph tall">공방 작업실 사진 자리<br>(물레·가마)</div>
-        <p class="note">사진은 사장님이 주시면 그대로 넣고, 페이지의 사진 자리 표시는 모두 지웁니다.</p>
+      <div data-reveal>
+        <div class="box" style="padding:24px">
+          <h3 style="margin-bottom:12px">체험비 한눈에</h3>
+          <div class="ledger" style="border-top-color:var(--line)">
+            <div class="lrow"><div><span class="n">핸드빌딩</span><span class="d">완성까지 평균 한 달</span></div><div class="p" style="font-size:16px">30,000<small>원~</small></div></div>
+            <div class="lrow"><div><span class="n">물레</span><span class="d">완성까지 평균 한 달</span></div><div class="p" style="font-size:16px">50,000<small>원~</small></div></div>
+            <div class="lrow"><div><span class="n">머그 전사</span><span class="d">당일 완성</span></div><div class="p" style="font-size:16px">15,000<small>원~</small></div></div>
+          </div>
+          <p class="note" style="margin-top:14px">‘~’는 시작가입니다. 작품 크기와 인원에 따라 달라질 수 있어 예약 시 확인해 드립니다.</p>
+        </div>
       </div>
     </div>
   </section>
-
-  <section id="visit">
-    <div class="wrap two">
-      <div>
+  
+  <section class="sec deep panel" id="booking">
+    <div class="wrap panel-grid">
+      <div data-reveal>
+        <span class="eyebrow">Booking</span>
+        <h2 style="margin-top:12px">체험은<br>예약으로 받습니다</h2>
+        <p style="margin-top:14px;font-size:14.5px;max-width:28em">종류와 인원, 날짜를 고르면 문의 문장이 만들어집니다. 문자나 카카오톡으로 보내 주시면 확인 후 안내드립니다.</p>
+        <ul class="steps">
+          <li><span class="num">01</span><div><b>체험 선택</b>핸드빌딩 · 물레 · 머그 전사 · 정규반.</div></li>
+          <li><span class="num">02</span><div><b>날짜와 시간대</b>예약제로 운영합니다. 외부 수업 날은 조정될 수 있습니다.</div></li>
+          <li><span class="num">03</span><div><b>문의 문자 보내기</b>만들어진 내용을 문자·카톡·DM으로 보내 주세요.</div></li>
+        </ul>
+      </div>
+      <div class="booker" data-reveal>
+        <h3>체험 예약 문의 만들기</h3>
+        <div class="field">
+          <label for="topic">체험 종류</label>
+          <select class="select" id="topic">
+            <option value="핸드빌딩 원데이 (30,000원~)">핸드빌딩 원데이 · 30,000원~</option>
+            <option value="물레 원데이 (50,000원~)">물레 원데이 · 50,000원~</option>
+            <option value="머그 전사 퀵 원데이 (15,000원~)">머그 전사 · 15,000원~</option>
+            <option value="정규 클래스 · 한 달 취미반">정규 클래스 · 한 달 취미반</option>
+            <option value="1석 2조 특강">1석 2조 특강</option>
+            <option value="어린이 클래스">어린이 클래스</option>
+            <option value="핸드페인팅 · 주문제작">핸드페인팅 · 주문제작</option>
+            <option value="단체 체험">단체 체험</option>
+          </select>
+        </div>
+        <div class="field">
+          <label id="date-label">날짜</label>
+          <div class="chips" id="date-chips" role="group" aria-labelledby="date-label"></div>
+        </div>
+        <div class="field">
+          <label id="time-label">시간대</label>
+          <div class="chips" id="time-chips" role="group" aria-labelledby="time-label"></div>
+        </div>
+        <div class="field">
+          <label for="ppl">인원</label>
+          <select class="select" id="ppl"><option value="1">1명</option><option value="2" selected>2명</option><option value="3">3명</option><option value="4">4명</option><option value="5">5명</option><option value="6">6명</option><option value="7">7명</option><option value="8">8명</option></select>
+        </div>
+        <div class="summary-line" id="booking-summary" aria-live="polite"></div>
+        <button class="btn btn-primary" type="button" id="open-sheet">이 내용으로 예약 문의</button>
+        <p class="hint">시안 페이지입니다. 실제 확정은 공방 확인으로 이루어집니다.</p>
+      </div>
+    </div>
+  </section>
+  
+  <section class="sec" id="visit">
+    <div class="wrap visit-grid">
+      <div data-reveal>
         <span class="eyebrow">Visit</span>
-        <h2 style="margin:10px 0 16px">오시는 길</h2>
-        <div class="info">
-          <div><span class="k">주소</span><p class="v">부산광역시 동래구 금강로61번길 78<br>(온천동)</p></div>
-          <div><span class="k">전화</span><p class="v">010-2051-5700</p></div>
-          <div><span class="k">이메일</span><p class="v">salledayo@naver.com</p></div>
-          <div><span class="k">운영</span><p class="v">예약제 · 확인 후 반영</p></div>
-          <div><span class="k">주차</span><p class="v">확인 후 반영</p></div>
+        <h2 style="margin-top:12px">오시는 길</h2>
+        <p class="addr">부산광역시 동래구 금강로61번길 78</p>
+        <p class="addr-sub">온천동 · 수업은 예약제입니다. 방문 전에 연락 주시면 준비해 두겠습니다.</p>
+        <div class="visit-actions">
+          <a class="btn btn-primary btn-sm" href="https://map.naver.com/p/search/%EB%B6%80%EC%82%B0%20%EB%8F%99%EB%9E%98%EA%B5%AC%20%EA%B8%88%EA%B0%95%EB%A1%9C61%EB%B2%88%EA%B8%B8%2078" target="_blank" rel="noopener">네이버 지도</a>
+          <a class="btn btn-ghost btn-sm" href="https://map.kakao.com/?q=%EB%B6%80%EC%82%B0%20%EB%8F%99%EB%9E%98%EA%B5%AC%20%EA%B8%88%EA%B0%95%EB%A1%9C61%EB%B2%88%EA%B8%B8%2078" target="_blank" rel="noopener">카카오맵</a>
+          <button class="btn btn-ghost btn-sm" type="button" data-copy="부산광역시 동래구 금강로61번길 78" data-copy-msg="주소를 복사했습니다">주소 복사</button>
+          <a class="btn btn-ghost btn-sm" href="tel:+821020515700">전화하기</a>
         </div>
-        <p class="note">운영 시간과 주차는 공개된 정보로 확인되지 않아 <b>자리표시자</b>로 두었습니다. 사장님이 알려주시면 바로 채워 넣습니다.</p>
+        <div class="map-card">
+          <div class="map-draw" role="img" aria-label="동래구 금강로61번길 주변 약도"></div>
+          <div class="map-foot"><span><b>DASAL</b> · 도자기공방</span><span>온천동 · 금강로61번길</span></div>
+        </div>
       </div>
-      <div class="ph tall">약도·외관 사진 자리<br>(동래 금강로)</div>
+      <div data-reveal>
+        <h3 style="font-family:var(--sans);font-size:13px;font-weight:800;letter-spacing:.1em;color:var(--muted);margin-bottom:4px">공방 안내</h3>
+        <table class="hours-table">
+          <tbody>
+            <tr><th>주소</th><td>부산 동래구 금강로61번길 78 (온천동)</td></tr>
+            <tr><th>전화</th><td>010-2051-5700</td></tr>
+            <tr><th>이메일</th><td>salledayo@naver.com</td></tr>
+            <tr><th>카카오톡 ID</th><td>dasalle</td></tr>
+            <tr><th>운영</th><td>예약제 · 확인 후 반영</td></tr>
+            <tr><th>주차</th><td><span class="ph-tag">확인 후 반영</span></td></tr>
+          </tbody>
+        </table>
+        <div class="visit-actions">
+          <a class="btn btn-primary btn-sm" href="#booking">체험 예약 문의</a>
+          <a class="btn btn-ghost btn-sm" href="https://www.instagram.com/pottery.dasal" target="_blank" rel="noopener">인스타그램</a>
+        </div>
+        <p class="note">운영 시간과 주차는 공개된 정보로 확인되지 않아 자리표시자로 두었습니다. 사장님이 알려주시면 바로 채워 넣습니다.</p>
+      </div>
     </div>
   </section>
-</main>
-
+  
+  <section class="sec tight faq" id="faq">
+    <div class="wrap">
+      <div class="sec-head" data-reveal><div><span class="eyebrow">FAQ</span><h2>자주 묻는 질문</h2></div></div>
+      <div data-reveal>
+        <details><summary>그릇은 언제 받을 수 있나요?</summary><p>핸드빌딩과 물레는 건조·소성을 거쳐 완성까지 평균 한 달쯤 걸립니다. 머그 전사는 그날 완성해 가져가실 수 있습니다.</p></details>
+        <details><summary>아이와 함께 갈 수 있나요?</summary><p>어린이 원데이와 정규 클래스를 따로 운영합니다. 인원과 나이를 알려주시면 맞는 수업을 안내해 드립니다.</p></details>
+        <details><summary>예약 없이 방문해도 되나요?</summary><p>모든 수업이 예약제이고, 외부 수업으로 공방을 비우는 날이 있습니다. 방문 전에 문자나 카카오톡으로 확인해 주세요.</p></details>
+        <details><summary>정규반 수강료는 얼마인가요?</summary><p>공개된 정보로 확인되지 않아 페이지에 적지 않았습니다. 문의 주시면 안내해 드립니다.</p></details>
+      </div>
+    </div>
+  </section>
+  
 <div class="hj">
-  <div class="wrap box2">
+  <div class="wrap box">
     <div>
       <h2>한장(김민준) 무료 시안 미리보기 — 사용을 원하시면 신청해 주세요</h2>
-      <p>이 페이지는 도자기공방 DASAL이 공개한 정보(블로그 사업자정보·공지 글·공개 업체 정보)만으로 ‘한장’이 만든 <b>무료 시안</b>입니다. 매장 공식 페이지가 아니며, 마음에 드시면 이 내용 그대로 실제 페이지로 마무리해 드립니다. 원하지 않으시면 메일 한 줄로 바로 내리겠습니다.</p>
-      <p class="fine">사진·체험비·운영시간은 사장님이 확인해 주신 값으로 바꾸고, QR 코드와 검색 등록까지 함께 진행합니다. 페이지에 ‘한장’ 이름은 넣지 않습니다.</p>
+      <p>이 페이지는 도자기공방 DASAL이 공개한 정보만으로 ‘한장’이 만든 <b>무료 시안</b>입니다. 매장 공식 페이지가 아니며, 마음에 드시면 이 구성 그대로 실제 페이지로 마무리해 드립니다. 원하지 않으시면 메일 한 줄로 바로 내리겠습니다.</p>
+      <p class="fine">사진·가격·영업시간은 사장님이 확인해 주신 값으로 바꾸고, QR 코드와 검색 등록까지 함께 진행합니다. 페이지에 ‘한장’ 이름은 넣지 않습니다.</p>
     </div>
     <div class="acts">
-      <a class="btn btn-p" href="https://docs.google.com/forms/d/e/1FAIpQLSe8q9HvCglHQ_gXNljJ95USjIn0YFREj9d_k82PB6bi7VyWCw/viewform" target="_blank" rel="noopener">무료 시안 신청</a>
-      <a class="btn btn-g" href="https://big140730.github.io/one-page-shop/" target="_blank" rel="noopener">한장 소개 보기</a>
-      <a class="btn btn-g" href="mailto:big140730@gmail.com?subject=%5BDASAL%20%EC%8B%9C%EC%95%88%5D%20%EB%AC%B8%EC%9D%98">메일로 답장하기</a>
+      <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSe8q9HvCglHQ_gXNljJ95USjIn0YFREj9d_k82PB6bi7VyWCw/viewform" target="_blank" rel="noopener">무료 시안 신청</a>
+      <a class="btn btn-ghost" href="https://big140730.github.io/one-page-shop/" target="_blank" rel="noopener">한장 소개 보기</a>
+      <a class="btn btn-ghost" href="mailto:big140730@gmail.com?subject=%5BDASAL%20%EC%8B%9C%EC%95%88%5D%20%EB%AC%B8%EC%9D%98">메일로 답장하기</a>
     </div>
   </div>
 </div>
 
 <footer>
   <div class="wrap">
-    <div class="fname">도자기공방 DASAL</div>
-    <p style="margin-top:6px">부산광역시 동래구 금강로61번길 78 · 010-2051-5700 · 수업 예약제</p>
-    <span class="simtag">한장 제작 무료 시안 · 공개 정보만 사용 · 요청 시 즉시 삭제</span>
+    <div class="foot-top">
+      <div>
+        <div class="foot-brand">도자기공방 DASAL</div>
+        <p style="margin-top:6px">부산광역시 동래구 금강로61번길 78 · 010-2051-5700 · 수업 예약제</p>
+      </div>
+      <a href="../../">한장으로 만든 예시 페이지 · 메인으로</a>
+    </div>
+    <span class="badge">한장 제작 무료 시안 · 공개 정보만 사용 · 요청 시 즉시 삭제</span>
+    <p class="fine">이 페이지의 사진은 업종 분위기를 위해 직접 생성한 이미지이며 실제 매장 사진이 아닙니다. 가격·영업시간·정책은 공개된 정보만 적었고, 확인되지 않은 값은 비워 두었습니다.</p>
   </div>
 </footer>
 
+<div class="mbar">
+  <a class="btn btn-ghost" href="#class">체험 종류</a>
+  <a class="btn btn-primary" href="#booking">예약 문의</a>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title" hidden>
+  <div class="sheet-backdrop" data-close></div>
+  <div class="sheet-panel">
+    <div class="sheet-head">
+      <h2 id="sheet-title">체험 예약 문의</h2>
+      <button class="sheet-close" type="button" data-close aria-label="닫기">✕</button>
+    </div>
+    <div class="sheet-body">
+      <div id="sheet-form-view">
+        <div class="sum-box" id="sum-box"></div>
+        <form id="book-form">
+          <div class="form-group">
+            <label class="form-label" for="topic">체험 종류</label>
+            <select class="input" id="topic"><option value="핸드빌딩 원데이 · 30,000원~">핸드빌딩 원데이 · 30,000원~</option><option value="물레 원데이 · 50,000원~">물레 원데이 · 50,000원~</option><option value="머그 전사 · 15,000원~">머그 전사 · 15,000원~</option><option value="정규 클래스 · 한 달 취미반">정규 클래스 · 한 달 취미반</option><option value="1석 2조 특강">1석 2조 특강</option><option value="어린이 클래스">어린이 클래스</option><option value="핸드페인팅 · 주문제작">핸드페인팅 · 주문제작</option><option value="단체 체험">단체 체험</option></select>
+          </div>
+          
+        <div class="field">
+          <label for="ppl">인원</label>
+          <select class="select" id="ppl"><option value="1">1명</option><option value="2">2명</option><option value="3">3명</option><option value="4">4명</option><option value="5">5명</option><option value="6">6명</option><option value="7">7명</option><option value="8">8명</option></select>
+        </div>
+          <div class="form-row">
+            <div class="form-group"><label class="form-label" for="name">성함</label><input class="input" id="name" name="name" autocomplete="name" placeholder="홍길동" required></div>
+            <div class="form-group"><label class="form-label" for="phone">연락처</label><input class="input" id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="010-0000-0000" required></div>
+          </div>
+          <div class="form-group"><label class="form-label" for="memo">요청 사항 (선택)</label><textarea class="input" id="memo" name="memo" placeholder="처음인지, 아이 동반 여부, 만들고 싶은 그릇 등"></textarea></div>
+          <div class="sheet-actions">
+            <button class="btn btn-primary" type="submit">문의 내용 만들기</button>
+            <button class="btn btn-ghost" type="button" data-close>취소</button>
+          </div>
+        </form>
+      </div>
+      <div id="sheet-done" class="done" hidden>
+        <div class="ok" aria-hidden="true">✓</div>
+        <h3>문의 내용이 준비되었습니다</h3>
+        <p>아래 내용을 그대로 보내 주세요. 확인 후 회신드립니다.</p>
+        <div class="msg" id="done-msg"></div>
+        <div class="sheet-actions">
+          <a class="btn btn-primary" id="sms-link" href="sms:+821020515700">문자 앱으로 보내기</a>
+          <button class="btn btn-soft" type="button" id="copy-msg">내용 복사</button>
+          <a class="btn btn-ghost" href="tel:+821020515700">전화로 알려주기</a>
+          
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+window.__PV = {"name": "도자기공방 DASAL", "msgTitle": "체험 예약 문의", "tel": "+821020515700", "sms": "+821020515700", "hours": {}, "statusText": "예약제 운영 · 전화·문자로 확인", "slots": ["오전", "오후", "저녁"], "people": true, "topics": ["핸드빌딩 원데이 · 30,000원~", "물레 원데이 · 50,000원~", "머그 전사 · 15,000원~", "정규 클래스 · 한 달 취미반", "1석 2조 특강", "어린이 클래스", "핸드페인팅 · 주문제작", "단체 체험"], "topic_label": "체험 종류", "memo_ph": "처음인지, 아이 동반 여부, 만들고 싶은 그릇 등", "sheet_hint": "시안 페이지입니다. 실제 확정은 공방 확인으로 이루어집니다."};
+
+(function(){
+  "use strict";
+  var CFG = window.__PV || {};
+  var $ = function(s,c){ return (c||document).querySelector(s); };
+  var $$ = function(s,c){ return Array.prototype.slice.call((c||document).querySelectorAll(s)); };
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var DAYNAME = ['일','월','화','수','목','금','토'];
+  function pad(n){ return (n<10?'0':'')+n; }
+  function minutes(t){ var p = String(t).split(':'); return (+p[0])*60 + (+p[1]); }
+
+  /* 진행 바 */
+  var bar = $('#progress');
+  if(bar){
+    var onScroll = function(){
+      var h = document.documentElement;
+      var max = h.scrollHeight - h.clientHeight;
+      bar.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + '%';
+    };
+    window.addEventListener('scroll', onScroll, {passive:true});
+    onScroll();
+  }
+
+  /* 등장 */
+  var els = $$('[data-reveal]');
+  if(reduce || !('IntersectionObserver' in window)){ els.forEach(function(e){ e.classList.add('in'); }); }
+  else {
+    var io = new IntersectionObserver(function(en){
+      en.forEach(function(x){ if(x.isIntersecting){ x.target.classList.add('in'); io.unobserve(x.target); } });
+    }, {rootMargin:'0px 0px -6% 0px'});
+    els.forEach(function(e){ io.observe(e); });
+  }
+
+  /* 영업 상태 */
+  (function status(){
+    var el = $('#status'), txt = $('#status-text');
+    if(!el || !txt) return;
+    if(!CFG.hours || !Object.keys(CFG.hours).length){
+      el.classList.add('neutral');
+      txt.textContent = CFG.statusText || '예약제 운영 · 전화로 확인';
+      return;
+    }
+    var now = new Date(), d = now.getDay(), cur = now.getHours()*60 + now.getMinutes();
+    var t = CFG.hours[d];
+    if(!t){ el.classList.add('closed'); txt.textContent = '오늘 휴무' + (CFG.closedNote ? ' · ' + CFG.closedNote : ''); return; }
+    if(cur < minutes(t[0])){ el.classList.add('closed'); txt.textContent = '오늘 ' + t[0] + '에 엽니다'; }
+    else if(cur >= minutes(t[1])){ el.classList.add('closed'); txt.textContent = '오늘 영업 종료 · ' + t[1]; }
+    else { txt.textContent = '지금 영업 중 · ' + t[1] + '까지'; }
+  })();
+
+  /* 오늘 강조 */
+  (function today(){
+    var today = new Date().getDay();
+    $$('[data-day]').forEach(function(el){
+      var days = el.getAttribute('data-day').split(',').map(Number);
+      if(days.indexOf(today) > -1) el.classList.add('today');
+    });
+  })();
+
+  /* 메뉴/가격 필터 */
+  var tabs = $$('.tab[data-filter]');
+  var rows = $$('[data-cat]');
+  function filter(cat){
+    tabs.forEach(function(t){ t.setAttribute('aria-selected', t.dataset.filter === cat ? 'true' : 'false'); });
+    rows.forEach(function(r){ r.classList.add('hide'); });
+    var show = rows.filter(function(r){ return cat === 'all' || r.dataset.cat === cat; });
+    if(!show.length){ show = rows; }
+    show.forEach(function(r, i){
+      r.classList.remove('hide');
+      if(!reduce){
+        r.classList.add('enter');
+        window.setTimeout(function(){ r.classList.remove('enter'); }, 20 + i*30);
+      }
+    });
+  }
+  tabs.forEach(function(t){ t.addEventListener('click', function(){ if(t.getAttribute('aria-selected') !== 'true') filter(t.dataset.filter); }); });
+
+  /* 예약 칩 */
+  var dateChips = $('#date-chips'), timeChips = $('#time-chips'), summary = $('#booking-summary');
+  var state = {date:null, dateObj:null, time:null, dow:null};
+  var HOURS = CFG.hours || {};
+  var HAS_HOURS = Object.keys(HOURS).length > 0;
+  function closedDay(dow){ return HAS_HOURS ? !HOURS[dow] : false; }
+  function buildDates(){
+    if(!dateChips) return;
+    dateChips.innerHTML = '';
+    var base = new Date();
+    for(var i=0;i<7;i++){
+      var d = new Date(base.getFullYear(), base.getMonth(), base.getDate()+i);
+      var dow = d.getDay();
+      var closed = closedDay(dow);
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'chip'; b.disabled = closed;
+      b.setAttribute('aria-pressed','false');
+      var label = (i===0?'오늘 ':i===1?'내일 ':'') + (d.getMonth()+1) + '/' + d.getDate() + ' (' + DAYNAME[dow] + ')';
+      b.textContent = label + (closed ? ' 휴무' : '');
+      b.dataset.date = d.getFullYear() + '-' + pad(d.getMonth()+1) + '-' + pad(d.getDate());
+      b.dataset.dow = String(dow);
+      (function(btn, date){
+        btn.addEventListener('click', function(){ selectDate(btn, date); });
+      })(b, d);
+      dateChips.appendChild(b);
+      if(!closed && !state.date){ selectDate(b, d); }
+    }
+  }
+  function selectDate(btn, d){
+    state.date = btn.dataset.date; state.dateObj = d; state.dow = +btn.dataset.dow; state.time = null;
+    $$('#date-chips .chip').forEach(function(c){ c.setAttribute('aria-pressed', c === btn ? 'true' : 'false'); });
+    buildTimes();
+    updateSummary();
+  }
+  function buildTimes(){
+    if(!timeChips) return;
+    timeChips.innerHTML = '';
+    var labels = [];
+    if(HAS_HOURS && state.dow !== null && HOURS[state.dow]){
+      var t = HOURS[state.dow];
+      var start = minutes(t[0]), end = minutes(t[1]), step = CFG.step || 60;
+      for(var m=start; m<=end-30; m+=step){ labels.push(pad(Math.floor(m/60)) + ':' + pad(m%60)); }
+    } else {
+      labels = (CFG.slots || ['오전','오후','저녁']).slice();
+    }
+    var now = new Date();
+    var isToday = state.dateObj && now.toDateString() === state.dateObj.toDateString();
+    var nowMin = now.getHours()*60 + now.getMinutes();
+    var picked = false;
+    labels.forEach(function(label){
+      var b = document.createElement('button');
+      b.type='button'; b.className='chip'; b.textContent = label;
+      b.setAttribute('aria-pressed','false');
+      b.dataset.time = label;
+      if(HAS_HOURS && isToday && label.indexOf(':') > -1 && minutes(label) <= nowMin + 30){ b.disabled = true; }
+      if(!b.disabled && !picked && !state.time){
+        state.time = label; b.setAttribute('aria-pressed','true'); picked = true;
+      }
+      b.addEventListener('click', function(){
+        state.time = this.dataset.time;
+        $$('#time-chips .chip').forEach(function(c){ c.setAttribute('aria-pressed', c === this ? 'true':'false'); }, this);
+        updateSummary();
+      });
+      timeChips.appendChild(b);
+    });
+    if(!picked){ state.time = null; }
+  }
+  function dateLabel(){
+    var d = state.dateObj;
+    if(!d) return null;
+    return (d.getMonth()+1) + '월 ' + d.getDate() + '일 (' + DAYNAME[state.dow] + ')';
+  }
+  function updateSummary(){
+    if(!summary) return;
+    var dl = dateLabel();
+    if(!dl){ summary.textContent = ''; return; }
+    summary.innerHTML = '<b>' + dl + '</b>' + (state.time ? ' · <b>' + state.time + '</b>' : ' · 시간을 골라 주세요') + (CFG.people && $('#ppl') ? ' · <b>' + $('#ppl').value + '명</b>' : '');
+  }
+  buildDates();
+  updateSummary();
+
+  /* 인원 */
+  var ppl = $('#ppl');
+  if(ppl){ ppl.addEventListener('change', updateSummary); }
+
+  /* 바텀시트 */
+  var sheet = $('#sheet'), lastFocus = null;
+  function topicText(){ var s = $('#topic'); return s ? s.value : ''; }
+  function summaryRows(){
+    var s = [['문의', topicText()], ['날짜', dateLabel() || '미정'], ['시간', state.time || '미정']];
+    if(CFG.people && ppl) s.push(['인원', ppl.value + '명']);
+    return s;
+  }
+  function openSheet(){
+    lastFocus = document.activeElement;
+    var box = $('#sum-box');
+    if(box){
+      box.innerHTML = summaryRows().map(function(r){
+        return '<div class="row"><span>' + r[0] + '</span><b>' + r[1] + '</b></div>';
+      }).join('');
+    }
+    $('#sheet-form-view').hidden = false;
+    $('#sheet-done').hidden = true;
+    sheet.hidden = false;
+    document.body.style.overflow = 'hidden';
+    requestAnimationFrame(function(){ sheet.classList.add('open'); });
+    window.setTimeout(function(){ var n = $('#name'); if(n) n.focus(); }, 130);
+  }
+  function closeSheet(){
+    sheet.classList.remove('open');
+    document.body.style.overflow = '';
+    window.setTimeout(function(){ sheet.hidden = true; if(lastFocus) lastFocus.focus(); }, reduce ? 0 : 280);
+  }
+  var openBtn = $('#open-sheet');
+  if(openBtn){
+    openBtn.addEventListener('click', function(){
+      if(!state.date && dateChips){ dateChips.scrollIntoView({behavior: reduce ? 'auto':'smooth', block:'center'}); showToast('날짜를 먼저 골라 주세요'); return; }
+      if(!state.time && timeChips){ timeChips.scrollIntoView({behavior: reduce ? 'auto':'smooth', block:'center'}); showToast('시간을 골라 주세요'); return; }
+      openSheet();
+    });
+  }
+  $$('[data-close]').forEach(function(el){ el.addEventListener('click', closeSheet); });
+  $$('[data-open-sheet]').forEach(function(el){ el.addEventListener('click', function(e){ e.preventDefault(); openSheet(); }); });
+  document.addEventListener('keydown', function(e){
+    if(!sheet) return;
+    if(e.key === 'Escape' && !sheet.hidden){ closeSheet(); }
+    if(e.key === 'Tab' && !sheet.hidden){
+      var f = $$('button, [href], input, select, textarea', sheet).filter(function(x){ return !x.disabled && x.offsetParent !== null; });
+      if(!f.length) return;
+      var first = f[0], last = f[f.length-1];
+      if(e.shiftKey && document.activeElement === first){ e.preventDefault(); last.focus(); }
+      else if(!e.shiftKey && document.activeElement === last){ e.preventDefault(); first.focus(); }
+    }
+  });
+  var form = $('#book-form');
+  if(form){
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var name = ($('#name').value || '').trim() || '고객';
+      var phone = ($('#phone').value || '').trim();
+      var memo = ($('#memo').value || '').trim();
+      var lines = ['[' + CFG.name + ' ' + (CFG.msgTitle || '문의') + ']'];
+      lines.push('문의: ' + topicText());
+      lines.push('희망: ' + (dateLabel() || '미정') + ' ' + (state.time || '미정'));
+      if(CFG.people && ppl) lines.push('인원: ' + ppl.value + '명');
+      lines.push('성함: ' + name);
+      lines.push('연락처: ' + phone);
+      if(memo) lines.push('요청: ' + memo);
+      var msg = lines.join('\n');
+      $('#done-msg').textContent = msg;
+      var sms = $('#sms-link');
+      if(sms && CFG.sms){ sms.href = 'sms:' + CFG.sms + '?&body=' + encodeURIComponent(msg); }
+      $('#sheet-form-view').hidden = true;
+      $('#sheet-done').hidden = false;
+    });
+  }
+  var copyMsg = $('#copy-msg');
+  if(copyMsg){ copyMsg.addEventListener('click', function(){ copyText($('#done-msg').textContent, '문의 내용을 복사했습니다'); }); }
+
+  /* 복사 */
+  function copyText(text, ok){
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.setAttribute('readonly',''); ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast(ok); }catch(e){ showToast('복사가 안 되면 길게 눌러 선택해 주세요'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ showToast(ok); }, fallback);
+    } else { fallback(); }
+  }
+  $$('[data-copy]').forEach(function(el){
+    el.addEventListener('click', function(){ copyText(el.getAttribute('data-copy'), el.getAttribute('data-copy-msg') || '복사했습니다'); });
+  });
+
+  var toastTimer;
+  function showToast(msg){
+    var t = $('#toast'); if(!t) return;
+    t.textContent = msg; t.classList.add('on');
+    window.clearTimeout(toastTimer);
+    toastTimer = window.setTimeout(function(){ t.classList.remove('on'); }, 2400);
+  }
+
+  /* FAQ 단일 열기 */
+  $$('.faq details').forEach(function(d){
+    d.addEventListener('toggle', function(){
+      if(d.open){ $$('.faq details').forEach(function(o){ if(o !== d) o.open = false; }); }
+    });
+  });
+})();
+
+</script>
 </body>
 </html>

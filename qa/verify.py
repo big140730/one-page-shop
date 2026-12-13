@@ -22,17 +22,21 @@ REPORT = ROOT / "qa" / "live_report.json"
 SHOT_DIR = pathlib.Path(os.environ.get("SHOT_DIR", ROOT / "qa" / "shots")).resolve()
 SHOT_DIR.mkdir(parents=True, exist_ok=True)
 
+PREVIEWS = ["soricha", "obong", "hairkwang", "muet", "jasanamu", "dasal"]
+
 PAGES = [
     ("landing", "/", "index.html"),
     ("salon", "/demo/salon/", "demo/salon/index.html"),
     ("pilates", "/demo/pilates/", "demo/pilates/index.html"),
     ("cafe", "/demo/cafe/", "demo/cafe/index.html"),
     ("guide", "/guide/", "guide/index.html"),
-    ("preview", "/preview/soricha/", "preview/soricha/index.html"),
-]
+] + [(f"pv-{k}", f"/preview/{k}/", f"preview/{k}/index.html") for k in PREVIEWS]
+
 ASSETS = ["/assets/og.png", "/assets/img/salon-hero-800.webp", "/assets/img/pilates-hero-800.webp",
           "/assets/img/cafe-hero-800.webp", "/sitemap.xml", "/robots.txt",
-          "/google1dc6e9bbed2558d9.html", "/salon.html", "/cafe.html", "/pilates.html"]
+          "/google1dc6e9bbed2558d9.html", "/salon.html", "/cafe.html", "/pilates.html"] \
+    + [f"/assets/img/pv-{k}-800.webp" for k in PREVIEWS] \
+    + [f"/assets/img/pv-{k}-detail-900.webp" for k in PREVIEWS]
 
 CHECK_TIMEOUT = 30000
 
@@ -181,6 +185,44 @@ async def run():
             ok("카페: 인원 조절·단체석 시트", ppl == '5명' and gopen, f"ppl={ppl} sheet={gopen}")
             await cafe.keyboard.press('Escape')
             await cafe.wait_for_timeout(300)
+            # ---- 맞춤 시안 6곳: 예약/문의 시트 + 필터 + 주소 복사 ----
+            for key in PREVIEWS:
+                pv = pages[f"pv-{key}"]
+                store = await pv.text_content(".brand")
+                closed = await pv.is_visible("#sheet .sheet-panel")
+                if closed:
+                    await pv.keyboard.press("Escape")
+                    await pv.wait_for_timeout(250)
+                await pv.locator("#open-sheet").click()
+                await pv.wait_for_timeout(450)
+                sheet_open = await pv.is_visible("#sheet .sheet-panel")
+                await pv.fill("#name", "검증")
+                await pv.fill("#phone", "010-0000-0000")
+                await pv.fill("#memo", "시안 검증")
+                await pv.click("#book-form button[type=submit]")
+                await pv.wait_for_timeout(300)
+                msg = (await pv.text_content("#done-msg") or "").strip()
+                sms = await pv.get_attribute("#sms-link", "href") if await pv.query_selector("#sms-link") else None
+                ok(f"시안 {key}: 문의 바텀시트", sheet_open and msg.startswith("[") and "검증" in msg,
+                   f"sheet={sheet_open} sms={'Y' if sms else 'N'} msg={msg.splitlines()[0] if msg else ''}")
+                if await pv.is_visible("#sheet .sheet-panel"):
+                    await pv.keyboard.press("Escape")
+                    await pv.wait_for_timeout(280)
+                tabs_pv = await pv.query_selector_all(".tab[data-filter]")
+                if tabs_pv:
+                    await tabs_pv[1].click()
+                    await pv.wait_for_timeout(280)
+                    shown = await pv.eval_on_selector_all(
+                        "[data-cat]", "els => els.filter(e => !e.classList.contains('hide')).map(e => e.dataset.cat)")
+                    ok(f"시안 {key}: 분류 필터", len(shown) > 0 and len(set(shown)) == 1, shown)
+                    await tabs_pv[0].click()
+                copy_btn = await pv.query_selector("[data-copy]")
+                if copy_btn:
+                    await copy_btn.click()
+                    await pv.wait_for_timeout(250)
+                    toast = (await pv.text_content("#toast") or "").strip()
+                    ok(f"시안 {key}: 주소 복사", "복사" in toast, toast)
+                await pv.wait_for_timeout(100)
         except Exception as e:
             ok("interaction script", False, "예외: " + repr(e))
 
