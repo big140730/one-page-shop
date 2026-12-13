@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# 실제 매장 맞춤 시안(preview/)은 해당 매장의 공개 정보로 만든 예시 페이지라 검색에 올리지 않습니다.
+Disallow: /preview/
+
+Sitemap: https://big140730.github.io/one-page-shop/sitemap.xml

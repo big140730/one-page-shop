@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>미용실·카페 메뉴판 QR코드 만들기 — 네이버 QR로 5분, 인쇄 전 점검표</title>
+<meta name="description" content="미용실 시술 가격표와 카페 메뉴판을 QR코드로 만드는 방법. 네이버 QR코드(qr.naver.com)로 무료 생성하는 순서, 저장 형식, 하루 생성 한도, 6개월 방치 시 비활성화, 인쇄 전 스캔 점검표까지 정리했습니다.">
+<link rel="canonical" href="https://big140730.github.io/one-page-shop/guide/menu-qr-code/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="미용실·카페 메뉴판 QR코드 만들기 (네이버 QR, 무료)">
+<meta property="og:description" content="qr.naver.com에서 URL 링크·메뉴판 유형으로 만들고, 저장은 SVG로. 인쇄 전 스캔 점검표 포함.">
+<meta property="og:url" content="https://big140730.github.io/one-page-shop/guide/menu-qr-code/">
+<meta property="og:image" content="https://big140730.github.io/one-page-shop/assets/og.png">
+<meta name="theme-color" content="#f7f4ee">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HowTo","name":"메뉴판 QR코드 만들기","description":"네이버 QR코드로 가게 메뉴·가격 페이지를 여는 QR코드를 만드는 방법","totalTime":"PT10M","datePublished":"2026-12-13","dateModified":"2026-12-13","author":{"@type":"Person","name":"김민준"},"step":[{"@type":"HowToStep","name":"연결할 주소 정하기","text":"QR을 찍으면 열릴 메뉴·가격 페이지 주소를 정하고 모바일에서 열리는지 확인합니다."},{"@type":"HowToStep","name":"네이버 QR코드 접속","text":"qr.naver.com에 네이버 계정으로 로그인하고 코드 생성을 누릅니다."},{"@type":"HowToStep","name":"디자인과 페이지 유형 선택","text":"기본형을 고르고 페이지 유형에서 URL 링크 또는 메뉴판을 선택합니다."},{"@type":"HowToStep","name":"정보 입력 후 저장","text":"제목과 주소를 입력하고 저장해 PNG 또는 SVG로 내려받습니다."},{"@type":"HowToStep","name":"인쇄 전 스캔 테스트","text":"완성된 코드를 실제 휴대폰으로 찍어 페이지가 열리는지 확인한 뒤 인쇄합니다."}]}
+</script>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="topbar"><b>한장 가이드</b> · 소상공인이 직접 하는 가게 홍보, 화면 그대로 따라 하기</div>
+<header>
+  <div class="wide nav">
+    <a class="logo" href="../../">한장<span>HANJANG</span></a>
+    <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSe8q9HvCglHQ_gXNljJ95USjIn0YFREj9d_k82PB6bi7VyWCw/viewform" target="_blank" rel="noopener">무료 시안 신청</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="eyebrow">가이드 3 · QR 메뉴판</span>
+    <h1>미용실·카페 메뉴판<br>QR코드 만들기</h1>
+    <p class="lead">종이 메뉴판은 가격을 바꿀 때마다 다시 인쇄해야 합니다. QR 하나를 테이블에 붙여 두고 그 뒤의 <b>페이지</b>를 고치면, 종이는 그대로 두고 내용만 바뀝니다. 네이버 QR코드로 무료로 만드는 순서와, 인쇄 전에 꼭 해야 하는 점검을 정리했습니다.</p>
+    <div class="meta"><span>2026년 12월 13일 확인</span><span>걸리는 시간 약 10분</span><span>비용 무료</span></div>
+  </div>
+
+  <div class="tldr">
+    <b>3줄 요약</b>
+    <ol>
+      <li>먼저 <b>QR이 열었을 때 보여줄 페이지</b>를 정합니다(모바일에서 열리는 메뉴·가격 주소)</li>
+      <li><a href="https://qr.naver.com" target="_blank" rel="noopener">qr.naver.com</a> → 코드 생성 → <b>URL 링크</b> 또는 <b>메뉴판</b> 유형 → 주소 입력 → 저장</li>
+      <li>인쇄물은 <b>SVG</b>로 저장하고, 인쇄 전에 실제 폰으로 <b>스캔 테스트</b></li>
+    </ol>
+  </div>
+
+  <article>
+    <h2>1. QR보다 먼저 정할 것 — 어디로 보낼까</h2>
+    <p>QR은 ‘링크를 손가락으로 누르지 않아도 열리게 하는’ 도구일 뿐입니다. 그래서 <b>보낼 페이지가 무엇인지</b>가 전부입니다.</p>
+    <div class="scroll">
+      <table>
+        <tr><th>여는 곳</th><th>이런 가게에</th><th>주의할 점</th></tr>
+        <tr><td>가게 메뉴·가격 페이지(한 장짜리 홈페이지)</td><td>미용실·카페·음식점 전반</td><td>폰에서 글자가 작지 않은지, 스크롤이 가로로 넘치지 않는지 확인</td></tr>
+        <tr><td>네이버 플레이스</td><td>이미 플레이스에 메뉴·사진이 잘 정리된 가게</td><td>플레이스 화면은 앱 유도가 섞여 있어 손님이 한 번 더 눌러야 할 수 있음</td></tr>
+        <tr><td>인스타그램 프로필</td><td>사진 중심 가게</td><td>로그인을 요구하는 경우가 있어 손님이 멈출 수 있음</td></tr>
+        <tr><td>PDF 파일 주소</td><td>인쇄용 메뉴를 그대로 보여 줄 때</td><td>폰에서 확대해야 읽히면 다시 종이를 찾게 됨</td></tr>
+      </table>
+    </div>
+    <div class="note"><b>추천:</b> 가격·영업시간·오시는 길이 한 화면에 정리된 <b>모바일 페이지</b>로 보내세요. 메뉴가 바뀌면 페이지의 글자만 고치면 되고, QR은 그대로 둘 수 있습니다.</div>
+
+    <h2>2. 네이버 QR코드로 만드는 순서</h2>
+    <div class="step"><div class="n">1</div><div><h3>qr.naver.com 접속 → 코드 생성</h3><p>네이버 계정으로 로그인해야 합니다. 서비스는 무료이고 상업적 용도로도 쓸 수 있습니다. 만들기는 PC에서 하는 편이 편합니다.</p></div></div>
+    <div class="step"><div class="n">2</div><div><h3>디자인 선택 (기본형 / 스킨형)</h3><p>처음에는 <b>기본형</b>을 권합니다. 화려한 배경이나 낮은 명암 대비는 스캔이 안 되는 원인이 됩니다. 흰 배경에 진한 코드가 가장 잘 읽힙니다.</p></div></div>
+    <div class="step"><div class="n">3</div><div><h3>페이지 유형 — ‘URL 링크’ 또는 ‘메뉴판’</h3><p>가게 페이지로 보낼 때는 <b>URL 링크</b>를 고르고 주소를 넣습니다. 네이버 안에서 간단한 메뉴판 페이지를 만들려면 <b>메뉴판</b> 유형을 고릅니다.</p></div></div>
+    <div class="step"><div class="n">4</div><div><h3>제목·주소 입력 후 저장</h3><p>코드 제목은 필수입니다(예: “OO미용실 시술 가격”). 주소를 붙여 넣은 뒤 오타와 접속 여부를 다시 봅니다.</p></div></div>
+    <div class="step"><div class="n">5</div><div><h3>저장 형식 고르기</h3><p>PNG·JPG·GIF·SVG로 저장할 수 있습니다. <b>인쇄물은 SVG</b>가 확대해도 선명합니다. 화면·카톡 공유는 PNG가 편합니다.</p></div></div>
+
+    <h2>3. 만들기 전에 알아 둘 조건</h2>
+    <div class="scroll">
+      <table>
+        <tr><th>항목</th><th>내용</th></tr>
+        <tr><td>비용</td><td>무료. 상업적 사용도 가능(서비스 준수사항 범위 안에서)</td></tr>
+        <tr><td>하루 생성 한도</td><td>하루 10개</td></tr>
+        <tr><td>수정</td><td>만든 뒤에도 언제든 수정 가능. 이미 배포한 코드도 수정 내용이 반영됨</td></tr>
+        <tr><td>주의</td><td>수정할 때 <b>페이지 유형을 바꾸면</b> 입력한 내용이 사라질 수 있음 → 유형은 그대로 두고 내용만 고치기</td></tr>
+        <tr><td>장기 미사용</td><td>6개월간 스캔·수정이 없는 코드는 자동 비활성화(다시 활성화 가능)</td></tr>
+        <tr><td>삭제</td><td>복구 불가</td></tr>
+        <tr><td>계정</td><td>QR을 만든 네이버 계정을 탈퇴·휴면 처리하면 코드가 모두 삭제됨</td></tr>
+      </table>
+    </div>
+    <p><small>위 조건은 네이버 QR코드 고객센터·서비스 안내를 2026-12-13에 확인한 내용입니다. 정책은 바뀔 수 있습니다.</small></p>
+
+    <h2>4. 인쇄 전 점검표</h2>
+    <div class="scroll">
+      <table>
+        <tr><th>점검</th><th>확인 방법</th></tr>
+        <tr><td>실제로 열리나</td><td>완성 상태의 코드를 <b>휴대폰 카메라</b>로 찍어 페이지가 열리는지 확인. 임시저장 상태는 샘플만 보여 줍니다.</td></tr>
+        <tr><td>어디서든 열리나</td><td>가게 와이파이가 아닌 LTE/5G에서도 한 번 찍어 보기</td></tr>
+        <tr><td>누구나 열리나</td><td>로그인이 필요한 페이지·곧 삭제할 주소는 피하기</td></tr>
+        <tr><td>크기</td><td>테이블에서 앉아 찍을 수 있을 만큼 크게. 작거나 흐리면 키워서 다시 출력</td></tr>
+        <tr><td>대비</td><td>흰 배경·진한 코드. 로고나 문구가 코드를 가리지 않게</td></tr>
+        <tr><td>형식</td><td>인쇄소에는 SVG, 작은 명함·스티커는 PNG</td></tr>
+        <tr><td>시험 인쇄</td><td>종이·출력 환경에 따라 결과가 다르니 한 장 먼저 찍어 스캔해 보기</td></tr>
+      </table>
+    </div>
+
+    <h2>5. 어디에 붙일까 — 미용실과 카페</h2>
+    <ul>
+      <li><b>미용실</b>: 시술 가격표 QR을 상담 테이블·계산대에. “펌 얼마예요?”라는 질문이 줄고, 손님이 앉아서 미리 고를 수 있습니다.</li>
+      <li><b>카페</b>: 테이블 스탠드마다 하나. 메뉴·가격·원두 안내·단체석 안내까지 한 페이지에.</li>
+      <li><b>공통</b>: 명함 뒷면, 전단, 포장 봉투, 인스타 프로필(링크가 하나뿐일 때), 카카오톡 채널 홈.</li>
+      <li><b>팁</b>: QR 옆에 “휴대폰 카메라로 비춰 주세요” 한 줄을 넣으면 인식률이 올라갑니다.</li>
+    </ul>
+
+    <h2>6. QR을 붙였는데 아무도 안 찍는다면</h2>
+    <p>대부분은 QR이 아니라 <b>도착지</b>가 문제입니다. QR을 찍었더니 ① 큰 화면이 안 맞아 글자가 깨지고 ② 가격이 없고 ③ 로그인을 요구하고 ④ 첫 화면에 광고가 뜨면, 손님은 다시 종이를 찾습니다. QR을 붙이기 전에 <b>내 폰으로 찍어서 손님처럼 한 번 끝까지</b> 읽어 보세요.</p>
+
+    <div class="cta">
+      <h2>QR이 열 페이지가 없다면</h2>
+      <p>메뉴·가격표·영업시간·오시는 길·예약 버튼을 한 장에 담고, 인쇄용 QR 이미지까지 함께 드립니다. 사진 몇 장만 있으면 3시간 안에 시안이 열립니다.</p>
+      <div class="examples">
+        <a href="../../demo/salon/" target="_blank" rel="noopener">미용실 예시<span>시술 가격표 + 예약</span></a>
+        <a href="../../demo/cafe/" target="_blank" rel="noopener">카페 예시<span>메뉴 카드 + 영업시간</span></a>
+        <a href="../../demo/pilates/" target="_blank" rel="noopener">필라테스 예시<span>시간표 + 체험 신청</span></a>
+      </div>
+      <div class="acts">
+        <a class="btn btn-accent" href="https://docs.google.com/forms/d/e/1FAIpQLSe8q9HvCglHQ_gXNljJ95USjIn0YFREj9d_k82PB6bi7VyWCw/viewform" target="_blank" rel="noopener">무료 시안 신청하기</a>
+        <a class="btn btn-ghost" href="../../">한장 소개 보기</a>
+      </div>
+    </div>
+
+    <div class="related">
+      <a href="../naver-place-homepage-link/">네이버 플레이스 홈페이지 링크 넣는 법<span>부가정보 한 칸, 반영은 하루</span></a>
+      <a href="../no-website-promotion/">홈페이지 없이 가게 홍보하는 법<span>무료로 할 수 있는 것과 안 되는 것</span></a>
+    </div>
+
+    <div class="src">
+      <b>출처</b>
+      <ul>
+        <li>네이버 QR코드: <a href="https://qr.naver.com/" target="_blank" rel="noopener">qr.naver.com</a> · 사용 안내 <a href="https://qr.naver.com/usage" target="_blank" rel="noopener">qr.naver.com/usage</a> (2026-12-13 확인)</li>
+        <li>네이버 QR코드 고객센터 — QR코드 소개 및 생성 방법: <a href="https://help.naver.com/service/16750/contents/6247" target="_blank" rel="noopener">help.naver.com/service/16750/contents/6247</a></li>
+      </ul>
+      <p style="margin-top:10px">생성 화면의 메뉴 이름은 개편에 따라 달라질 수 있습니다. 핵심 순서는 디자인 → 페이지 유형 → 정보 입력 → 저장 → 실제 스캔 테스트입니다.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b style="color:var(--ink)">한장</b> · 동네 가게 원페이지 홈페이지 제작 · big140730@gmail.com<br>
+    <a href="../../">한장 소개</a> · <a href="../">가이드 목록</a>
+  </div>
+</footer>
+</body>
+</html>
