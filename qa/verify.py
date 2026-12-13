@@ -58,6 +58,11 @@ async def page_checks(browser, name, rel_url, rel_file, width):
     status = resp.status if resp else None
     await page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
     await page.wait_for_timeout(900)
+    # 지연 로딩 이미지가 모두 도착할 때까지 기다린다(콜드 캐시에서 깨진 이미지로 오인하지 않도록)
+    try:
+        await page.wait_for_function("() => [...document.images].every(i => i.complete)", timeout=15000)
+    except Exception:
+        pass
     await page.evaluate("window.scrollTo(0,0)")
     await page.wait_for_timeout(300)
     metrics = await page.evaluate("""() => ({
@@ -188,41 +193,42 @@ async def run():
             # ---- 맞춤 시안 6곳: 예약/문의 시트 + 필터 + 주소 복사 ----
             for key in PREVIEWS:
                 pv = pages[f"pv-{key}"]
-                store = await pv.text_content(".brand")
-                closed = await pv.is_visible("#sheet .sheet-panel")
-                if closed:
-                    await pv.keyboard.press("Escape")
-                    await pv.wait_for_timeout(250)
-                await pv.locator("#open-sheet").click()
-                await pv.wait_for_timeout(450)
-                sheet_open = await pv.is_visible("#sheet .sheet-panel")
-                await pv.fill("#name", "검증")
-                await pv.fill("#phone", "010-0000-0000")
-                await pv.fill("#memo", "시안 검증")
-                await pv.click("#book-form button[type=submit]")
-                await pv.wait_for_timeout(300)
-                msg = (await pv.text_content("#done-msg") or "").strip()
-                sms = await pv.get_attribute("#sms-link", "href") if await pv.query_selector("#sms-link") else None
-                ok(f"시안 {key}: 문의 바텀시트", sheet_open and msg.startswith("[") and "검증" in msg,
-                   f"sheet={sheet_open} sms={'Y' if sms else 'N'} msg={msg.splitlines()[0] if msg else ''}")
-                if await pv.is_visible("#sheet .sheet-panel"):
-                    await pv.keyboard.press("Escape")
-                    await pv.wait_for_timeout(280)
-                tabs_pv = await pv.query_selector_all(".tab[data-filter]")
-                if tabs_pv:
-                    await tabs_pv[1].click()
-                    await pv.wait_for_timeout(280)
-                    shown = await pv.eval_on_selector_all(
-                        "[data-cat]", "els => els.filter(e => !e.classList.contains('hide')).map(e => e.dataset.cat)")
-                    ok(f"시안 {key}: 분류 필터", len(shown) > 0 and len(set(shown)) == 1, shown)
-                    await tabs_pv[0].click()
-                copy_btn = await pv.query_selector("[data-copy]")
-                if copy_btn:
-                    await copy_btn.click()
-                    await pv.wait_for_timeout(250)
-                    toast = (await pv.text_content("#toast") or "").strip()
-                    ok(f"시안 {key}: 주소 복사", "복사" in toast, toast)
-                await pv.wait_for_timeout(100)
+                try:
+                    if await pv.is_visible("#sheet .sheet-panel"):
+                        await pv.keyboard.press("Escape")
+                        await pv.wait_for_timeout(250)
+                    await pv.locator("#open-sheet").click()
+                    await pv.wait_for_timeout(450)
+                    sheet_open = await pv.is_visible("#sheet .sheet-panel")
+                    await pv.fill("#name", "검증")
+                    await pv.fill("#phone", "010-0000-0000")
+                    await pv.fill("#memo", "시안 검증")
+                    await pv.click("#book-form button[type=submit]")
+                    await pv.wait_for_timeout(300)
+                    msg = (await pv.text_content("#done-msg") or "").strip()
+                    sms = await pv.get_attribute("#sms-link", "href") if await pv.query_selector("#sms-link") else None
+                    ok(f"시안 {key}: 문의 바텀시트", sheet_open and msg.startswith("[") and "검증" in msg,
+                       f"sheet={sheet_open} sms={'Y' if sms else 'N'} msg={msg.splitlines()[0] if msg else ''}")
+                    if await pv.is_visible("#sheet .sheet-panel"):
+                        await pv.keyboard.press("Escape")
+                        await pv.wait_for_timeout(280)
+                    tabs_pv = await pv.query_selector_all(".tab[data-filter]")
+                    if tabs_pv:
+                        await tabs_pv[1].click()
+                        await pv.wait_for_timeout(280)
+                        shown = await pv.eval_on_selector_all(
+                            "[data-cat]", "els => els.filter(e => !e.classList.contains('hide')).map(e => e.dataset.cat)")
+                        ok(f"시안 {key}: 분류 필터", len(shown) > 0 and len(set(shown)) == 1, shown)
+                        await tabs_pv[0].click()
+                    copy_btn = await pv.query_selector("[data-copy]")
+                    if copy_btn:
+                        await copy_btn.click()
+                        await pv.wait_for_timeout(250)
+                        toast = (await pv.text_content("#toast") or "").strip()
+                        ok(f"시안 {key}: 주소 복사", "복사" in toast, toast)
+                    await pv.wait_for_timeout(100)
+                except Exception as e:
+                    ok(f"시안 {key}: 실행", False, "예외: " + repr(e))
         except Exception as e:
             ok("interaction script", False, "예외: " + repr(e))
 
