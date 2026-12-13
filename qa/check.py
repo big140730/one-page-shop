@@ -111,7 +111,7 @@ def check(rel):
     sections = sum(1 for tag, _ in d.tags if tag == "section")
 
     rows = [
-        ("파일 하나로 열림 (외부 요청 0개)", len(ext) == 0, f"외부 요청 {len(ext)}개 · {size/1024:.1f}KB"),
+        ("외부 요청 0개 (이미지·폰트 로컬)", len(ext) == 0, f"외부 요청 {len(ext)}개 · 본문 {size/1024:.1f}KB · 이미지 {len(imgs)}장"),
         ("모바일 뷰포트 선언", viewport, "width=device-width, initial-scale=1"),
         ("문서 언어 한국어", lang, '<html lang="ko">'),
         ("제목 길이 적정", 15 <= len(title) <= 45, f"{len(title)}자"),

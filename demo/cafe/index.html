@@ -13,173 +13,326 @@
 <meta property="og:image" content="https://big140730.github.io/one-page-shop/assets/og.png">
 <meta name="theme-color" content="#fbf6ef">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"CafeOrCoffeeShop","name":"카페 오후 세시","description":"매일 아침 굽는 스콘과 케이크가 있는 동네 카페","telephone":"+82-55-000-0000","priceRange":"3,500원~","servesCuisine":["디저트","커피"],"address":{"@type":"PostalAddress","streetAddress":"율하중앙로 00, 2층","addressLocality":"김해시","addressRegion":"경상남도","addressCountry":"KR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"12:00","closes":"21:00"}]}
+{"@context":"https://schema.org","@type":"CafeOrCoffeeShop","name":"카페 오후 세시","description":"매일 아침 굽는 스콘과 케이크가 있는 동네 카페","telephone":"+82-55-000-0000","priceRange":"3,500원~","servesCuisine":["디저트","커피"],"image":"https://big140730.github.io/one-page-shop/assets/img/cafe-hero-800.webp","address":{"@type":"PostalAddress","streetAddress":"율하중앙로 00, 2층","addressLocality":"김해시","addressRegion":"경상남도","addressCountry":"KR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"12:00","closes":"21:00"}]}
 </script>
 <style>
 :root{
-  --cream:#fbf6ef; --cream-2:#f4e9db; --brown:#3a2a20; --brown-soft:#6d584a;
-  --caramel:#b87333; --line:rgba(58,42,32,.14); --white:#fffdf9;
-  --sans:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",-apple-system,system-ui,sans-serif;
-  --serif:"Noto Serif CJK KR","Nanum Myeongjo",Georgia,serif;
+  --cream:#fbf6ef; --cream-2:#f4e9db; --cream-3:#ecdcc8;
+  --brown:#37271d; --brown-2:#4b3628; --soft:#6d584a; --soft-2:#8e7867;
+  --caramel:#b0713a; --caramel-2:#c98a4d; --white:#fffdf9;
+  --line:rgba(55,39,29,.14); --line-2:rgba(55,39,29,.08);
+  --serif:"Noto Serif KR","Noto Serif CJK KR","Nanum Myeongjo",Georgia,serif;
+  --sans:"Pretendard Variable","Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR","Malgun Gothic",system-ui,sans-serif;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{word-break:keep-all;overflow-wrap:break-word;margin:0;background:var(--cream);color:var(--brown);font-family:var(--sans);line-height:1.7;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--cream);color:var(--brown);font-family:var(--sans);line-height:1.74;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
 a{color:inherit}
-.wrap{width:min(1060px,calc(100% - 40px));margin:0 auto}
-h1,h2{margin:0;font-family:var(--serif);font-weight:500;letter-spacing:-.01em;line-height:1.25}
-h1{font-size:clamp(34px,6.4vw,60px)}
-h2{font-size:clamp(24px,3.6vw,36px)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 26px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px;border:1px solid transparent;transition:transform .16s}
+button{font:inherit;color:inherit}
+h1,h2,h3{margin:0;font-family:var(--serif);font-weight:500;letter-spacing:-.02em;line-height:1.26}
+h1{font-size:clamp(34px,5.6vw,62px)}
+h2{font-size:clamp(25px,3.6vw,38px)}
+p{margin:0}
+ul{margin:0;padding:0;list-style:none}
+.wrap{width:min(1080px,calc(100% - 40px));margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 26px;border-radius:999px;text-decoration:none;font-weight:700;font-size:15px;border:1px solid transparent;transition:transform .16s ease,background .16s;cursor:pointer;font-family:var(--sans)}
 .btn:active{transform:scale(.985)}
 .btn-caramel{background:var(--caramel);color:#fff}
+.btn-caramel:hover{background:#9c6230}
 .btn-line{border-color:var(--line);color:var(--brown);background:var(--white)}
-header{position:sticky;top:0;z-index:30;background:rgba(251,246,239,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:66px}
-.brand{font-family:var(--serif);font-size:19px;text-decoration:none;letter-spacing:.01em}
-.brand small{display:block;font-family:var(--sans);font-size:10.5px;letter-spacing:.24em;color:var(--brown-soft);margin-top:2px}
-.nav nav{display:flex;gap:24px;font-size:14px}
-.nav nav a{text-decoration:none;color:var(--brown-soft)}
-.nav nav a:hover{color:var(--brown)}
-.hours-now{font-size:13px;color:var(--brown-soft);display:flex;align-items:center;gap:7px}
-.dot{width:7px;height:7px;border-radius:50%;background:#3f8f5e;box-shadow:0 0 0 3px rgba(63,143,94,.16)}
-@media(max-width:820px){.nav nav{display:none}}
+.btn-line:hover{border-color:var(--brown)}
+.btn-sm{min-height:46px;padding:0 18px;font-size:14px}
+:focus-visible{outline:2px solid var(--caramel);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--brown);color:#fff;padding:10px 14px;border-radius:8px;z-index:100}
+.skip:focus{left:8px}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(251,246,239,.9);backdrop-filter:saturate(150%) blur(12px);border-bottom:1px solid var(--line-2)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+.brand{text-decoration:none;display:flex;flex-direction:column;line-height:1.1}
+.brand b{font-family:var(--serif);font-size:20px;font-weight:500;letter-spacing:.01em}
+.brand small{font-family:var(--sans);font-size:9.5px;letter-spacing:.28em;color:var(--soft-2);margin-top:4px;font-weight:600}
+nav.links{display:flex;gap:24px;font-size:13.5px;color:var(--soft)}
+nav.links a{text-decoration:none}
+nav.links a:hover{color:var(--brown)}
+.hours-now{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--soft);font-weight:600}
+.hours-now i{width:7px;height:7px;border-radius:50%;background:#3f8f5e;box-shadow:0 0 0 4px rgba(63,143,94,.14)}
+.hours-now.closed i{background:#b0713a;box-shadow:0 0 0 4px rgba(176,113,58,.15)}
+.nav-right{display:flex;align-items:center;gap:14px}
+@media(max-width:860px){nav.links{display:none}.hours-now{display:none}}
 /* hero */
-.hero{padding:clamp(46px,7vw,84px) 0 clamp(38px,5vw,60px)}
-.hero .grid{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(28px,5vw,56px);align-items:center}
+.hero{padding:clamp(40px,5vw,76px) 0 clamp(36px,4.5vw,64px);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;left:-14%;top:-24%;width:560px;height:560px;background:radial-gradient(circle,rgba(236,220,200,.8),transparent 68%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(28px,4.6vw,60px);align-items:center}
 .hero h1{margin:16px 0 20px}
 .hero h1 em{font-style:italic;color:var(--caramel)}
-.hero p{color:var(--brown-soft);font-size:16px;max-width:26em;margin:0}
-.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.small-note{margin-top:18px;font-size:12.5px;letter-spacing:.04em;color:var(--brown-soft)}
-.art{aspect-ratio:5/6;border-radius:26px;background:
-  radial-gradient(circle at 30% 22%,#e8c9a3 0 18%,transparent 19%),
-  radial-gradient(circle at 70% 62%,#d9a06a 0 26%,transparent 27%),
-  repeating-linear-gradient(135deg,rgba(58,42,32,.05) 0 2px,transparent 2px 14px),
-  linear-gradient(160deg,#f6e7d4,#e9d2b6 60%,#dcc0a0);
-  border:1px solid var(--line);display:flex;align-items:flex-end;padding:22px;font-size:11.5px;letter-spacing:.18em;color:rgba(58,42,32,.5);position:relative}
-.art::before{content:"";position:absolute;inset:14px;border:1px dashed rgba(58,42,32,.28);border-radius:18px}
-@media(max-width:880px){.hero .grid{grid-template-columns:1fr}.art{aspect-ratio:16/11}}
+.hero .lead{color:var(--soft);font-size:clamp(15px,1.7vw,17px);max-width:27em}
+.hero .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.small-note{margin-top:18px;font-size:12px;letter-spacing:.03em;color:var(--soft-2)}
+.art{position:relative}
+.art-img{border-radius:16px 16px 200px 16px;overflow:hidden;box-shadow:0 44px 70px -50px rgba(55,39,29,.8)}
+.art-img img{aspect-ratio:4/4.4;object-fit:cover;width:100%}
+.art-tag{position:absolute;left:-14px;bottom:30px;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:12px 16px;box-shadow:0 20px 36px -28px rgba(55,39,29,.7);display:flex;align-items:center;gap:10px}
+.art-tag b{font-family:var(--serif);font-size:15px;display:block;line-height:1.3}
+.art-tag span{font-size:10.5px;color:var(--soft-2);display:block}
+.art-tag .dot{width:34px;height:34px;border-radius:50%;background:var(--cream-2);display:grid;place-items:center;font-size:15px;flex:none}
+@media(max-width:880px){.hero-grid{grid-template-columns:1fr}.art{order:-1}.art-img{border-radius:14px 14px 150px 14px}.art-tag{left:auto;right:8px;bottom:18px}}
+/* ticker */
+.ticker{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--cream-2);overflow:hidden}
+.ticker .track{display:flex;width:max-content;white-space:nowrap;animation:go 46s linear infinite}
+.ticker span{padding:13px 20px;font-family:var(--serif);font-size:14.5px;color:var(--brown-2)}
+.ticker span::after{content:"✳";color:var(--caramel);margin-left:20px;font-size:11px}
+@keyframes go{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.ticker .track{animation:none}}
+/* sections */
+section{padding:clamp(54px,7vw,92px) 0}
+.head{text-align:center;max-width:660px;margin:0 auto clamp(28px,4vw,44px)}
+.head .eyebrow{font-family:var(--sans);font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--caramel);font-weight:800}
+.head h2{margin-top:12px}
+.head p{color:var(--soft);font-size:14px;margin-top:12px}
 /* menu */
-section{padding:clamp(52px,7vw,84px) 0}
-.head{text-align:center;margin-bottom:40px}
-.head p{color:var(--brown-soft);font-size:14.5px;margin:12px 0 0}
-.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.item{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:24px 22px;display:flex;flex-direction:column;gap:10px;min-height:150px}
-.item .t{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
-.item h3{font-size:17px;margin:0;font-weight:700}
-.item .p{font-family:var(--serif);font-size:16px;color:var(--caramel);white-space:nowrap}
-.item p{margin:0;font-size:13.5px;color:var(--brown-soft);line-height:1.6}
-.signature{background:var(--brown);color:var(--cream);border-color:var(--brown)}
-.signature h3{color:var(--cream)}
-.signature .p{color:#e8c9a3}
-.signature p{color:rgba(251,246,239,.72)}
-.signature .label{font-size:11px;letter-spacing:.2em;color:#e8c9a3}
+.tabs{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.tab{appearance:none;border:1px solid var(--line);background:transparent;border-radius:999px;padding:9px 18px;min-height:44px;font-size:13.5px;font-weight:700;color:var(--soft);cursor:pointer;transition:.18s}
+.tab:hover{border-color:var(--brown);color:var(--brown)}
+.tab[aria-selected="true"]{background:var(--brown);border-color:var(--brown);color:var(--cream)}
+.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;align-items:start}
+.item{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:22px 22px 20px;display:flex;flex-direction:column;gap:8px;min-height:170px;transition:transform .25s ease,box-shadow .25s ease}
+.item:hover{transform:translateY(-3px);box-shadow:0 26px 44px -38px rgba(55,39,29,.8)}
+.item.hide{display:none}
+.item .top{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.item h3{font-size:18px;letter-spacing:-.01em}
+.item .price{font-family:var(--serif);font-size:16px;color:var(--caramel);white-space:nowrap;font-variant-numeric:tabular-nums}
+.item p{font-size:13px;color:var(--soft);line-height:1.66}
+.item .label{margin-top:auto;font-size:10px;letter-spacing:.18em;color:var(--soft-2);font-weight:700}
+.item.sig{background:var(--brown);border-color:var(--brown);color:var(--cream)}
+.item.sig h3{color:var(--cream)}
+.item.sig .price{color:#e9c79f}
+.item.sig p{color:rgba(251,246,239,.7)}
+.item.sig .label{color:#d9a97b}
+.item.photo{padding:0;overflow:hidden;border-radius:16px}
+.item.photo img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.item.photo .txt{padding:16px 20px 18px;display:flex;flex-direction:column;gap:4px}
+.menu-note{margin-top:22px;display:flex;justify-content:center;gap:8px 20px;flex-wrap:wrap;font-size:12px;color:var(--soft-2);text-align:center}
 @media(max-width:880px){.menu-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:560px){.menu-grid{grid-template-columns:1fr}}
+@media(max-width:600px){.menu-grid{grid-template-columns:1fr}.item{min-height:0}}
 /* story */
 .story{background:var(--cream-2)}
-.story .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(26px,5vw,60px);align-items:center}
-.story p{color:var(--brown-soft);font-size:15px}
-.story .big{font-family:var(--serif);font-size:clamp(21px,3vw,28px);color:var(--brown);line-height:1.55}
-.marks{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}
-.mark{border-top:1px solid var(--line);padding-top:12px}
-.mark b{display:block;font-size:14px}
-.mark span{font-size:13px;color:var(--brown-soft)}
-@media(max-width:820px){.story .grid{grid-template-columns:1fr}}
-/* hours/visit */
-.visit{background:var(--white);border-top:1px solid var(--line)}
-.visit .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(26px,5vw,60px)}
-.visit h3{font-size:14px;letter-spacing:.12em;color:var(--brown-soft);font-weight:600;margin:0 0 14px;text-transform:uppercase}
-.visit .time{font-family:var(--serif);font-size:clamp(22px,3vw,30px)}
-.visit p{font-size:14.5px;color:var(--brown-soft);margin:8px 0 0}
-details{border-bottom:1px solid var(--line);padding:18px 0}
-summary{cursor:pointer;font-weight:600;font-size:15.5px;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:24px}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";color:var(--caramel);font-size:19px}
-details[open] summary::after{content:"−"}
-details p{margin-top:10px;color:var(--brown-soft);font-size:14.5px}
-@media(max-width:820px){.visit .grid{grid-template-columns:1fr}}
-footer{padding:34px 0 54px;border-top:1px solid var(--line);font-size:13px;color:var(--brown-soft)}
-footer .demo{display:inline-block;margin-top:10px;padding:5px 12px;border:1px solid var(--line);border-radius:999px;font-size:11.5px;background:var(--white)}
-[data-reveal]{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(26px,4.6vw,60px);align-items:center}
+.story-shots{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.story-shots img{border-radius:14px;width:100%;object-fit:cover}
+.story-shots .s1{aspect-ratio:3/4}
+.story-shots .s2{aspect-ratio:3/4;margin-top:26px}
+.big{font-family:var(--serif);font-size:clamp(21px,3vw,30px);line-height:1.55;letter-spacing:-.02em}
+.story p.body{color:var(--soft);font-size:14.5px;margin-top:16px}
+.marks{display:grid;grid-template-columns:1fr 1fr;gap:0 24px;margin-top:24px}
+.mark{border-top:1px solid var(--line);padding:12px 0 4px}
+.mark b{display:block;font-size:13.5px}
+.mark span{font-size:12px;color:var(--soft-2)}
+@media(max-width:820px){.story-grid{grid-template-columns:1fr}.story-shots{order:-1}}
+/* group booking */
+.group{background:var(--brown);color:var(--cream);position:relative;overflow:hidden}
+.group::before{content:"";position:absolute;right:-10%;top:-30%;width:520px;height:520px;background:radial-gradient(circle,rgba(201,138,77,.3),transparent 66%)}
+.group-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(26px,4vw,54px);align-items:center;position:relative;z-index:2}
+.group h2{color:var(--cream)}
+.group .eyebrow{font-family:var(--sans);font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#d9a97b;font-weight:800}
+.group p.lead{color:rgba(251,246,239,.72);font-size:14.5px;margin-top:14px;max-width:29em}
+.group .facts{display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:24px;font-size:12.5px;color:rgba(251,246,239,.66)}
+.group .facts b{color:var(--cream)}
+.gcard{background:rgba(255,253,249,.07);border:1px solid rgba(251,246,239,.18);border-radius:18px;padding:24px;backdrop-filter:blur(6px)}
+.gcard h3{font-family:var(--sans);font-size:13px;letter-spacing:.06em;color:#d9a97b;font-weight:800;margin-bottom:14px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+.gfield label{display:block;font-size:11.5px;font-weight:700;color:rgba(251,246,239,.65);margin-bottom:6px}
+.ginput{width:100%;min-height:46px;border:1px solid rgba(251,246,239,.24);background:rgba(255,253,249,.06);color:var(--cream);border-radius:10px;padding:10px 12px;font:inherit;font-size:13.5px;color-scheme:dark}
+.ginput:focus{outline:2px solid rgba(217,169,123,.6)}
+.stepper{display:flex;align-items:center;gap:10px;border:1px solid rgba(251,246,239,.24);border-radius:10px;padding:5px;justify-content:space-between}
+.stepper button{width:34px;height:34px;border-radius:7px;border:0;background:rgba(251,246,239,.12);color:var(--cream);font-size:16px;cursor:pointer}
+.stepper span{font-size:14px;font-weight:800;color:var(--cream);font-variant-numeric:tabular-nums}
+.gcard .btn{width:100%;margin-top:6px;background:var(--cream);color:var(--brown)}
+.gcard .hint{font-size:11px;color:rgba(251,246,239,.45);text-align:center;margin-top:10px;line-height:1.6}
+@media(max-width:880px){.group-grid{grid-template-columns:1fr}}
+/* visit */
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(26px,4vw,56px)}
+.visit h2{margin-bottom:14px}
+.addr{font-family:var(--serif);font-size:19px;line-height:1.55}
+.sub{font-size:13.5px;color:var(--soft);margin-top:6px}
+.hours{width:100%;border-collapse:collapse;margin-top:18px;font-size:13.5px}
+.hours th,.hours td{text-align:left;padding:11px 0;border-bottom:1px solid var(--line);font-weight:400;color:var(--soft)}
+.hours th{font-weight:700;color:var(--brown-2);width:40%}
+.hours tr.today th,.hours tr.today td{color:var(--brown);font-weight:800}
+.hours tr.today th::before{content:"오늘";font-size:10px;background:var(--caramel);color:#fff;border-radius:999px;padding:2px 7px;margin-right:8px;vertical-align:1px}
+.visit-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.map{margin-top:20px;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--white)}
+.map .draw{height:150px;position:relative;background:
+  linear-gradient(90deg,transparent 0 20%,rgba(55,39,29,.08) 20% 21%,transparent 21% 66%,rgba(55,39,29,.08) 66% 67%,transparent 67%),
+  linear-gradient(0deg,transparent 0 36%,rgba(55,39,29,.08) 36% 37%,transparent 37% 74%,rgba(55,39,29,.08) 74% 75%,transparent 75%),
+  linear-gradient(145deg,#f2e6d5,#e9d7bf)}
+.map .draw::before{content:"";position:absolute;left:45%;top:34%;width:42px;height:42px;background:var(--caramel);border-radius:50% 50% 50% 0;transform:rotate(-45deg);box-shadow:0 10px 18px -8px rgba(176,113,58,.9)}
+.map .draw::after{content:"";position:absolute;left:calc(45% + 15px);top:calc(34% + 15px);width:12px;height:12px;background:#fff;border-radius:50%}
+.map .foot{display:flex;justify-content:space-between;gap:10px;padding:11px 14px;font-size:11.5px;color:var(--soft)}
+.map .foot b{color:var(--brown-2)}
+@media(max-width:820px){.visit-grid{grid-template-columns:1fr}}
+/* faq */
+.faq details{border-bottom:1px solid var(--line);padding:18px 0}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:18px;align-items:center;font-size:15.5px;font-weight:700;min-height:26px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--serif);color:var(--caramel);font-size:19px;line-height:1;flex:none}
+.faq details[open] summary::after{content:"−"}
+.faq p{margin-top:10px;color:var(--soft);font-size:14px}
+/* footer */
+footer{padding:40px 0 58px;border-top:1px solid var(--line);font-size:13px;color:var(--soft)}
+.foot-top{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between}
+.foot-brand{font-family:var(--serif);font-size:19px;color:var(--brown)}
+footer a{text-decoration:none;border-bottom:1px solid var(--line)}
+.demo-badge{display:inline-flex;margin-top:14px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-size:11px;background:var(--white)}
+.fine{margin-top:14px;font-size:11.5px;color:var(--soft-2);line-height:1.7;max-width:720px}
+/* sheet */
+[hidden]{display:none!important}
+.sheet{position:fixed;inset:0;z-index:90;display:flex;align-items:flex-end;justify-content:center}
+.sheet .backdrop{position:absolute;inset:0;background:rgba(30,20,14,.55);backdrop-filter:blur(3px);opacity:0;transition:opacity .25s}
+.sheet.open .backdrop{opacity:1}
+.panel{position:relative;width:min(540px,100%);max-height:92vh;overflow:auto;background:var(--cream);border-radius:22px 22px 0 0;transform:translateY(20px);opacity:0;transition:transform .3s cubic-bezier(.2,.7,.2,1),opacity .25s;padding-bottom:env(safe-area-inset-bottom)}
+.sheet.open .panel{transform:none;opacity:1}
+.panel-head{position:sticky;top:0;background:var(--cream);display:flex;align-items:center;justify-content:space-between;padding:20px 22px 12px;border-bottom:1px solid var(--line-2);z-index:2}
+.panel-head h2{font-size:21px}
+.x{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:transparent;cursor:pointer;display:grid;place-items:center}
+.panel-body{padding:18px 22px 26px}
+.inp{width:100%;border:1px solid var(--line);background:var(--white);border-radius:11px;padding:12px 13px;font:inherit;font-size:14px;min-height:48px}
+.inp:focus{outline:2px solid rgba(176,113,58,.4);border-color:var(--caramel)}
+textarea.inp{min-height:78px;resize:vertical}
+.lbl{display:block;font-size:12px;font-weight:800;color:var(--soft);margin:0 0 7px}
+.grp{margin-bottom:13px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.acts{display:grid;gap:8px;margin-top:6px}
+.acts .btn{width:100%}
+.done{text-align:center;padding:6px 2px}
+.done .ok{width:54px;height:54px;border-radius:50%;background:rgba(176,113,58,.14);color:var(--caramel);display:grid;place-items:center;margin:0 auto 14px;font-size:24px;font-weight:900}
+.done h3{font-size:21px;margin-bottom:8px}
+.done p{font-size:13.5px;color:var(--soft);line-height:1.7}
+.msg{margin:16px 0;background:var(--white);border:1px solid var(--line);border-radius:12px;padding:13px;font-size:12.5px;text-align:left;white-space:pre-line;line-height:1.7}
+@media(min-width:640px){.sheet{align-items:center}.panel{border-radius:22px}}
+/* mobile bar */
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:45;display:none;gap:8px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(251,246,239,.96);backdrop-filter:blur(12px);border-top:1px solid var(--line)}
+.mbar .btn{flex:1;min-height:50px}
+.mbar .btn-line{flex:.8}
+@media(max-width:760px){.mbar{display:flex}footer{padding-bottom:96px}}
+.toast{position:fixed;left:50%;bottom:96px;transform:translate(-50%,10px);background:var(--brown);color:#fff;font-size:12.5px;padding:10px 16px;border-radius:999px;opacity:0;pointer-events:none;transition:.25s;z-index:95;white-space:nowrap}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+[data-reveal]{opacity:0;transform:translateY(16px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
 [data-reveal].in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){[data-reveal]{opacity:1;transform:none;transition:none}}
+@media(prefers-reduced-motion:reduce){[data-reveal]{opacity:1!important;transform:none!important;transition:none!important}html{scroll-behavior:auto}.ticker .track{animation:none}}
 </style>
 </head>
 <body>
+<a class="skip" href="#menu">메뉴로 바로 가기</a>
+
 <header>
   <div class="wrap nav">
-    <a class="brand" href="#top">오후 세시<small>CAFE 3PM</small></a>
-    <nav>
+    <a class="brand" href="#top" aria-label="카페 오후 세시 처음으로"><b>오후 세시</b><small>CAFE 3PM</small></a>
+    <nav class="links" aria-label="주요 메뉴">
       <a href="#menu">메뉴</a>
       <a href="#story">가게 이야기</a>
+      <a href="#group">단체석</a>
       <a href="#visit">오시는 길</a>
       <a href="#faq">문의</a>
     </nav>
-    <span class="hours-now"><i class="dot" aria-hidden="true"></i>오늘 12:00 – 21:00</span>
+    <div class="nav-right">
+      <span class="hours-now" id="hours-now"><i aria-hidden="true"></i><span id="hours-text">영업시간 확인 중</span></span>
+      <a class="btn btn-caramel btn-sm" href="tel:+82550000000">전화 주문</a>
+    </div>
   </div>
 </header>
 
 <main id="top">
-  <div class="hero">
-    <div class="wrap grid">
+  <section class="hero">
+    <div class="wrap hero-grid">
       <div>
         <h1>세 시쯤,<br>한 번 쉬어 가는<br><em>동네 카페</em></h1>
-        <p>매일 아침 굽는 스콘과 케이크, 우유를 졸여 만든 크림라떼. 율하중심상가 2층, 창가 자리가 가장 좋습니다.</p>
+        <p class="lead">매일 아침 굽는 스콘과 케이크, 우유를 졸여 만든 크림라떼. 율하중심상가 2층, 창가 자리가 가장 좋습니다.</p>
         <div class="actions">
-          <a class="btn btn-caramel" href="tel:+82550000000">전화 주문</a>
-          <a class="btn btn-line" href="#menu">메뉴 보기</a>
+          <a class="btn btn-caramel" href="#menu">메뉴 보기</a>
+          <a class="btn btn-line" href="#group">단체석 문의</a>
         </div>
-        <p class="small-note">단체석 8인 · 케이크 예약은 하루 전까지</p>
+        <p class="small-note">단체석 8인 · 케이크 예약은 하루 전까지 · 텀블러 지참 500원 할인</p>
       </div>
-      <div class="art" data-reveal role="img" aria-label="카페 내부와 디저트를 담을 사진 자리">사진 자리</div>
+      <div class="art">
+        <div class="art-img"><img src="../../assets/img/cafe-hero-1400.webp" srcset="../../assets/img/cafe-hero-800.webp 800w, ../../assets/img/cafe-hero-1400.webp 1400w" sizes="(max-width:880px) 92vw, 470px" width="1400" height="1050" alt="오후 햇살이 드는 카페 오후 세시의 내부와 디저트 진열장" fetchpriority="high"></div>
+        <div class="art-tag"><span class="dot" aria-hidden="true">☀</span><span><b>12:00 – 21:00</b><span>매일 · 라스트 오더 20:30</span></span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="track">
+      <span>매일 아침 직접 굽기</span><span>원두 2종</span><span>크림라떼</span><span>8인 단체석</span><span>건물 지하 주차 1시간</span><span>텀블러 500원 할인</span>
+      <span>매일 아침 직접 굽기</span><span>원두 2종</span><span>크림라떼</span><span>8인 단체석</span><span>건물 지하 주차 1시간</span><span>텀블러 500원 할인</span>
     </div>
   </div>
 
   <section id="menu">
     <div class="wrap">
       <div class="head" data-reveal>
+        <span class="eyebrow">Menu</span>
         <h2>메뉴</h2>
-        <p>가격은 부가세 포함 · 텀블러 지참 시 500원 할인</p>
+        <p>가격은 부가세 포함입니다. 원두는 매주 바뀌고, 디저트는 그날 구운 것만 냅니다.</p>
       </div>
-      <div class="menu-grid" data-reveal>
-        <article class="item signature">
+      <div class="tabs" role="tablist" aria-label="메뉴 분류" data-reveal>
+        <button class="tab" role="tab" aria-selected="true" data-cat="all">전체</button>
+        <button class="tab" role="tab" aria-selected="false" data-cat="coffee">커피</button>
+        <button class="tab" role="tab" aria-selected="false" data-cat="drink">논커피</button>
+        <button class="tab" role="tab" aria-selected="false" data-cat="dessert">디저트</button>
+      </div>
+      <div class="menu-grid" id="menu-grid" data-reveal>
+        <article class="item sig" data-cat="coffee">
           <span class="label">SIGNATURE</span>
-          <div class="t"><h3>크림라떼</h3><span class="p">6,500</span></div>
+          <div class="top"><h3>크림라떼</h3><span class="price">6,500</span></div>
           <p>우유를 3시간 졸여 만든 크림을 에스프레소 위에 올렸습니다. 뜨겁게, 아이스로.</p>
         </article>
-        <article class="item">
-          <div class="t"><h3>아메리카노</h3><span class="p">4,000</span></div>
+        <article class="item" data-cat="coffee">
+          <div class="top"><h3>아메리카노</h3><span class="price">4,000</span></div>
           <p>매주 바뀌는 싱글 오리진. 산미 있는 원두를 씁니다.</p>
         </article>
-        <article class="item">
-          <div class="t"><h3>카페라떼</h3><span class="p">5,000</span></div>
+        <article class="item" data-cat="coffee">
+          <div class="top"><h3>카페라떼</h3><span class="price">5,000</span></div>
           <p>고소한 블렌드에 우유 거품을 두껍게.</p>
         </article>
-        <article class="item">
-          <div class="t"><h3>바닐라 스콘</h3><span class="p">4,500</span></div>
+        <article class="item" data-cat="dessert">
+          <div class="top"><h3>바닐라 스콘</h3><span class="price">4,500</span></div>
           <p>매일 오전에 굽습니다. 12시 이후 나옵니다.</p>
         </article>
-        <article class="item">
-          <div class="t"><h3>당근 케이크</h3><span class="p">6,000</span></div>
-          <p>크림치즈 프로스팅. 설탕을 줄여 담백합니다.</p>
+        <article class="item photo" data-cat="dessert">
+          <img src="../../assets/img/cafe-pastry-1000.webp" width="1000" height="750" loading="lazy" alt="접시에 담긴 스콘 두 개와 당근 케이크 한 조각">
+          <div class="txt"><div class="top"><h3>당근 케이크</h3><span class="price">6,000</span></div><p>크림치즈 프로스팅. 설탕을 줄여 담백합니다.</p></div>
         </article>
-        <article class="item">
-          <div class="t"><h3>얼그레이 티</h3><span class="p">4,500</span></div>
+        <article class="item" data-cat="drink">
+          <div class="top"><h3>얼그레이 티</h3><span class="price">4,500</span></div>
           <p>잎차로 내립니다. 리필은 따뜻한 물만 가능합니다.</p>
         </article>
+        <article class="item photo" data-cat="coffee">
+          <img src="../../assets/img/cafe-latte-1000.webp" width="1000" height="750" loading="lazy" alt="라떼아트를 그리며 우유를 붓는 바리스타의 손">
+          <div class="txt"><div class="top"><h3>오늘의 라떼</h3><span class="price">5,500</span></div><p>계절 시럽을 한 번만 넣습니다. 어떤 시럽인지는 카운터에서.</p></div>
+        </article>
+        <article class="item" data-cat="drink">
+          <div class="top"><h3>자몽 에이드</h3><span class="price">5,500</span></div>
+          <p>자몽청을 직접 담가 씁니다. 탄산은 따로 넣어 드립니다.</p>
+        </article>
+        <article class="item" data-cat="dessert">
+          <div class="top"><h3>버터 스콘</h3><span class="price">4,000</span></div>
+          <p>잼과 크림을 곁들입니다. 따뜻하게 데워 드립니다.</p>
+        </article>
       </div>
+      <p class="menu-note" data-reveal><span>텀블러 지참 시 500원 할인</span><span>케이크 예약은 하루 전까지</span><span>재료 소진 시 조기 마감</span></p>
     </div>
   </section>
 
   <section class="story" id="story">
-    <div class="wrap grid">
-      <div data-reveal>
-        <p class="big">“아이 학원 기다리는 30분이<br>제일 좋은 시간이었으면 했어요.”</p>
-        <p style="margin-top:18px">율하에서 6년째 같은 자리에 있습니다. 커피는 원두를 두 종류만 쓰고, 디저트는 그날 다 팔리면 끝냅니다. 남은 걸 다음 날로 넘기지 않는 게 원칙입니다.</p>
+    <div class="wrap story-grid">
+      <div class="story-shots" data-reveal>
+        <img class="s1" src="../../assets/img/cafe-pastry-1000.webp" width="1000" height="750" loading="lazy" alt="스콘과 당근 케이크가 놓인 나무 테이블">
+        <img class="s2" src="../../assets/img/cafe-latte-1000.webp" width="1000" height="750" loading="lazy" alt="라떼아트가 완성된 잔을 든 손">
       </div>
       <div data-reveal>
+        <p class="big">“아이 학원 기다리는 30분이<br>제일 좋은 시간이었으면 했어요.”</p>
+        <p class="body">율하에서 6년째 같은 자리에 있습니다. 커피는 원두를 두 종류만 쓰고, 디저트는 그날 구운 것만 냅니다. 남은 걸 다음 날로 넘기지 않는 게 원칙입니다. 창가 자리는 일부러 넓게 두었습니다.</p>
         <div class="marks">
           <div class="mark"><b>매일 직접 굽기</b><span>오전 9시부터 준비</span></div>
           <div class="mark"><b>원두 2종</b><span>산미 / 고소함</span></div>
@@ -190,47 +343,254 @@ footer .demo{display:inline-block;margin-top:10px;padding:5px 12px;border:1px so
     </div>
   </section>
 
-  <section class="visit" id="visit">
-    <div class="wrap grid">
+  <section class="group" id="group">
+    <div class="wrap group-grid">
       <div data-reveal>
-        <h3>영업시간</h3>
-        <p class="time">12:00 – 21:00</p>
-        <p>매일 운영 · 라스트 오더 20:30</p>
-        <p>재료 소진 시 조기 마감</p>
+        <span class="eyebrow">Group</span>
+        <h2 style="margin-top:12px">단체석,<br>미리 잡아 두세요</h2>
+        <p class="lead">8인 단체석이 있습니다. 3일 전에 알려주시면 자리를 잡아 둡니다. 케이크와 음료를 미리 준비해 두면 기다리지 않습니다.</p>
+        <div class="facts">
+          <span><b>8인</b> 단체석</span>
+          <span><b>3일 전</b> 예약</span>
+          <span><b>케이크</b> 문구 무료</span>
+          <span><b>주차</b> 지하 1시간</span>
+        </div>
+      </div>
+      <div class="gcard" data-reveal>
+        <h3>단체석 문의 만들기</h3>
+        <div class="row">
+          <div class="gfield"><label for="g-date">날짜</label><input class="ginput" type="date" id="g-date"></div>
+          <div class="gfield"><label for="g-time">시간</label><input class="ginput" type="time" id="g-time" value="15:00"></div>
+        </div>
+        <div class="gfield" style="margin-bottom:14px">
+          <label id="ppl-label">인원</label>
+          <div class="stepper" role="group" aria-labelledby="ppl-label">
+            <button type="button" id="minus" aria-label="인원 줄이기">−</button>
+            <span id="ppl" aria-live="polite">4명</span>
+            <button type="button" id="plus" aria-label="인원 늘리기">+</button>
+          </div>
+        </div>
+        <button class="btn" type="button" id="open-sheet">단체석 문의 열기</button>
+        <p class="hint">이 페이지는 예시입니다. 실제 예약은 매장 전화로 확정됩니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" id="visit">
+    <div class="wrap visit-grid">
+      <div data-reveal>
+        <span class="eyebrow" style="font-size:11px;letter-spacing:.24em;color:var(--caramel);font-weight:800">Visit</span>
+        <h2 style="margin-top:12px">오시는 길</h2>
+        <p class="addr">김해시 율하중앙로 00, 2층</p>
+        <p class="sub">율하중심상가 2층 · 율하 꿈나무병원 건물 건너편</p>
+        <div class="visit-actions">
+          <a class="btn btn-line btn-sm" href="https://map.naver.com/p/search/%EC%9C%A8%ED%95%98%EC%A4%91%EC%95%99%EB%A1%9C" target="_blank" rel="noopener">네이버 지도</a>
+          <a class="btn btn-line btn-sm" href="https://map.kakao.com/?q=%EC%9C%A8%ED%95%98%EC%A4%91%EC%95%99%EB%A1%9C" target="_blank" rel="noopener">카카오맵</a>
+          <button class="btn btn-line btn-sm" type="button" id="copy-addr">주소 복사</button>
+          <a class="btn btn-line btn-sm" href="tel:+82550000000">전화하기</a>
+        </div>
+        <div class="map">
+          <div class="draw" role="img" aria-label="율하중앙로 주변 약도"></div>
+          <div class="foot"><span><b>카페 오후 세시</b> · 2층</span><span>율하중심상가 2층</span></div>
+        </div>
       </div>
       <div data-reveal>
-        <h3>오시는 길</h3>
-        <p class="time" style="font-size:19px">김해시 율하중앙로 00, 2층</p>
-        <p>율하중심상가 2층 · 율하 꿈나무병원 건물 건너편</p>
-        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px">
-          <a class="btn btn-line" href="https://map.naver.com/p/search/율하중앙로" target="_blank" rel="noopener">지도 열기</a>
-          <a class="btn btn-line" href="tel:+82550000000">전화하기</a>
+        <h3 style="font-size:13px;letter-spacing:.1em;color:var(--soft);font-weight:800;margin-bottom:8px">영업시간</h3>
+        <table class="hours" id="hours">
+          <tbody>
+            <tr data-day="all"><th>매일</th><td>12:00 – 21:00</td></tr>
+            <tr><th>라스트 오더</th><td>20:30</td></tr>
+            <tr><th>재료 소진 시</th><td>조기 마감</td></tr>
+          </tbody>
+        </table>
+        <div style="margin-top:20px;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:16px 18px;font-size:13px;color:var(--soft);line-height:1.75">
+          <b style="display:block;color:var(--brown);margin-bottom:4px">이용 안내</b>
+          노트북은 평일 오후에 편하게 쓰실 수 있습니다. 주말 12–4시에는 자리가 오래 비지 않도록 조금 양해를 구하고 있습니다. 반려동물은 야외 테라스 자리만 가능합니다.
         </div>
       </div>
     </div>
-    <div class="wrap" style="max-width:820px;margin-top:48px" id="faq">
-      <details data-reveal><summary>케이크 예약이 되나요?</summary><p>하루 전까지 전화 주시면 됩니다. 생일 문구는 무료로 넣어 드리고, 초는 준비되어 있습니다.</p></details>
-      <details data-reveal><summary>노트북 작업할 수 있나요?</summary><p>평일 오후에는 가능합니다. 주말 12시–4시는 자리가 오래 비지 않도록 조금 양해를 구하고 있습니다.</p></details>
-      <details data-reveal><summary>반려동물과 함께 갈 수 있나요?</summary><p>야외 테라스 자리만 가능합니다. 목줄과 배변패드를 꼭 챙겨 주세요.</p></details>
-      <details data-reveal><summary>단체로 갈 수 있나요?</summary><p>8인 단체석이 있습니다. 3일 전에 전화로 알려주시면 자리를 잡아 둡니다.</p></details>
+    <div class="wrap" style="margin-top:48px;max-width:820px" id="faq">
+      <h2 style="font-size:clamp(23px,3.2vw,32px);margin-bottom:12px" data-reveal>자주 묻는 질문</h2>
+      <div class="faq" data-reveal>
+        <details><summary>케이크 예약이 되나요?</summary><p>하루 전까지 전화 주시면 됩니다. 생일 문구는 무료로 넣어 드리고, 초는 준비되어 있습니다.</p></details>
+        <details><summary>노트북 작업할 수 있나요?</summary><p>평일 오후에는 가능합니다. 주말 12시–4시는 자리가 오래 비지 않도록 조금 양해를 구하고 있습니다.</p></details>
+        <details><summary>반려동물과 함께 갈 수 있나요?</summary><p>야외 테라스 자리만 가능합니다. 목줄과 배변패드를 꼭 챙겨 주세요.</p></details>
+        <details><summary>단체로 갈 수 있나요?</summary><p>8인 단체석이 있습니다. 3일 전에 전화로 알려주시면 자리를 잡아 둡니다.</p></details>
+      </div>
     </div>
   </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <b style="color:var(--brown);font-size:15px">카페 오후 세시</b>
-    <p style="margin:6px 0 0">김해시 율하중앙로 00, 2층 · 055-000-0000 · 매일 12:00–21:00</p>
-    <span class="demo">한장 제작 예시 · 가상의 업체입니다</span>
+    <div class="foot-top">
+      <div>
+        <div class="foot-brand">카페 오후 세시</div>
+        <p style="margin-top:5px">김해시 율하중앙로 00, 2층 · 055-000-0000 · 매일 12:00–21:00</p>
+      </div>
+      <a href="../..">한장으로 만든 예시 페이지 · 메인으로</a>
+    </div>
+    <span class="demo-badge">한장 제작 예시 · 가상의 업체입니다</span>
+    <p class="fine">이 페이지의 업체·메뉴·가격은 예시로 만든 가상의 정보입니다. 사진은 직접 생성한 이미지입니다.</p>
   </div>
 </footer>
 
+<div class="mbar">
+  <a class="btn btn-line" href="tel:+82550000000">전화 주문</a>
+  <a class="btn btn-caramel" href="#menu">메뉴 보기</a>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title" hidden>
+  <div class="backdrop" data-close></div>
+  <div class="panel">
+    <div class="panel-head">
+      <h2 id="sheet-title">단체석 문의</h2>
+      <button class="x" type="button" data-close aria-label="닫기">✕</button>
+    </div>
+    <div class="panel-body">
+      <div id="form-view">
+        <div class="msg" id="sum" style="margin-top:0;margin-bottom:16px"></div>
+        <form id="group-form">
+          <div class="two">
+            <div class="grp"><label class="lbl" for="name">성함</label><input class="inp" id="name" name="name" placeholder="홍길동" autocomplete="name" required></div>
+            <div class="grp"><label class="lbl" for="phone">연락처</label><input class="inp" id="phone" name="phone" type="tel" inputmode="tel" placeholder="010-0000-0000" autocomplete="tel" required></div>
+          </div>
+          <div class="grp"><label class="lbl" for="memo">요청 (선택)</label><textarea class="inp" id="memo" placeholder="케이크 문구, 자리 위치 등"></textarea></div>
+          <div class="acts">
+            <button class="btn btn-caramel" type="submit">문의 내용 만들기</button>
+            <button class="btn btn-line" type="button" data-close>취소</button>
+          </div>
+        </form>
+      </div>
+      <div id="done-view" class="done" hidden>
+        <div class="ok" aria-hidden="true">✓</div>
+        <h3>문의 내용이 준비되었습니다</h3>
+        <p>문자로 보내거나 전화로 알려 주세요.<br>3일 전 예약이면 자리를 잡아 둡니다.</p>
+        <div class="msg" id="done-msg"></div>
+        <div class="acts">
+          <a class="btn btn-caramel" id="sms" href="sms:+82550000000">문자 앱으로 보내기</a>
+          <button class="btn btn-line" type="button" id="copy-msg">내용 복사</button>
+          <a class="btn btn-line" href="tel:+82550000000">전화로 알려주기</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
 <script>
 (function(){
-  var els=document.querySelectorAll('[data-reveal]');
-  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
-  els.forEach(function(e){io.observe(e)});
+  "use strict";
+  var $ = function(s,c){ return (c||document).querySelector(s); };
+  var $$ = function(s,c){ return Array.prototype.slice.call((c||document).querySelectorAll(s)); };
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  var els = $$('[data-reveal]');
+  if(reduce || !('IntersectionObserver' in window)){ els.forEach(function(e){ e.classList.add('in'); }); }
+  else {
+    var io = new IntersectionObserver(function(en){ en.forEach(function(x){ if(x.isIntersecting){ x.target.classList.add('in'); io.unobserve(x.target); } }); }, {rootMargin:'0px 0px -8% 0px'});
+    els.forEach(function(e){ io.observe(e); });
+  }
+
+  /* open status (daily 12:00-21:00) */
+  (function status(){
+    var now = new Date(), cur = now.getHours()*60 + now.getMinutes();
+    var open = 12*60, close = 21*60;
+    var el = $('#hours-now'), txt = $('#hours-text');
+    if(cur < open){ el.classList.add('closed'); txt.textContent = '12:00 오픈'; }
+    else if(cur >= close){ el.classList.add('closed'); txt.textContent = '오늘 영업 종료 · 12:00 오픈'; }
+    else { txt.textContent = '지금 영업 중 · 21:00까지'; }
+    var row = $('#hours tr');
+    if(row) row.classList.add('today');
+  })();
+
+  /* menu filter */
+  var tabs = $$('.tab');
+  tabs.forEach(function(t){
+    t.addEventListener('click', function(){
+      if(t.getAttribute('aria-selected') === 'true') return;
+      tabs.forEach(function(x){ x.setAttribute('aria-selected', x === t ? 'true' : 'false'); });
+      $$('.item').forEach(function(it){ it.classList.toggle('hide', !(t.dataset.cat === 'all' || it.dataset.cat === t.dataset.cat)); });
+    });
+  });
+
+  /* people stepper */
+  var ppl = 4;
+  function drawPpl(){ $('#ppl').textContent = ppl + '명'; $('#minus').disabled = ppl <= 2; $('#plus').disabled = ppl >= 8; }
+  $('#minus').addEventListener('click', function(){ if(ppl > 2){ ppl--; drawPpl(); } });
+  $('#plus').addEventListener('click', function(){ if(ppl < 8){ ppl++; drawPpl(); } });
+  drawPpl();
+
+  /* date default = tomorrow */
+  var d = new Date(); d.setDate(d.getDate()+1);
+  var iso = d.getFullYear() + '-' + ('0'+(d.getMonth()+1)).slice(-2) + '-' + ('0'+d.getDate()).slice(-2);
+  $('#g-date').value = iso;
+  $('#g-date').min = new Date().toISOString().slice(0,10);
+
+  /* toast + copy */
+  var toastTimer;
+  function showToast(msg){
+    var t = $('#toast'); t.textContent = msg; t.classList.add('on');
+    window.clearTimeout(toastTimer);
+    toastTimer = window.setTimeout(function(){ t.classList.remove('on'); }, 2200);
+  }
+  function copyText(text, ok){
+    var fallback = function(){
+      var ta = document.createElement('textarea'); ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast(ok); }catch(e){ showToast('복사가 안 되면 길게 눌러 선택해 주세요'); }
+      document.body.removeChild(ta);
+    };
+    if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(text).then(function(){ showToast(ok); }, fallback); }
+    else fallback();
+  }
+  $('#copy-addr').addEventListener('click', function(){ copyText('김해시 율하중앙로 00, 2층', '주소를 복사했습니다'); });
+
+  /* sheet */
+  var sheet = $('#sheet'), lastFocus = null;
+  function prettyDate(v){
+    if(!v) return '날짜 미정';
+    var p = v.split('-');
+    return p[0] + '년 ' + (+p[1]) + '월 ' + (+p[2]) + '일';
+  }
+  function openSheet(){
+    lastFocus = document.activeElement;
+    var date = prettyDate($('#g-date').value), time = $('#g-time').value || '시간 미정';
+    $('#sum').textContent = '단체석 · ' + date + ' ' + time + ' · ' + ppl + '명';
+    $('#form-view').hidden = false; $('#done-view').hidden = true;
+    sheet.hidden = false; document.body.style.overflow = 'hidden';
+    requestAnimationFrame(function(){ sheet.classList.add('open'); });
+    window.setTimeout(function(){ $('#name').focus(); }, 120);
+  }
+  function closeSheet(){
+    sheet.classList.remove('open'); document.body.style.overflow = '';
+    window.setTimeout(function(){ sheet.hidden = true; if(lastFocus) lastFocus.focus(); }, reduce ? 0 : 280);
+  }
+  $('#open-sheet').addEventListener('click', openSheet);
+  $$('[data-close]').forEach(function(el){ el.addEventListener('click', closeSheet); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && !sheet.hidden) closeSheet();
+    if(e.key === 'Tab' && !sheet.hidden){
+      var f = $$('button, [href], input, textarea', sheet).filter(function(x){ return !x.disabled && x.offsetParent !== null; });
+      if(!f.length) return;
+      if(e.shiftKey && document.activeElement === f[0]){ e.preventDefault(); f[f.length-1].focus(); }
+      else if(!e.shiftKey && document.activeElement === f[f.length-1]){ e.preventDefault(); f[0].focus(); }
+    }
+  });
+  $('#group-form').addEventListener('submit', function(e){
+    e.preventDefault();
+    var msg = '[카페 오후 세시 단체석 문의]\n' +
+      '날짜: ' + prettyDate($('#g-date').value) + ' ' + ($('#g-time').value || '시간 미정') + '\n' +
+      '인원: ' + ppl + '명\n' +
+      '성함: ' + ($('#name').value.trim() || '고객') + '\n' +
+      '연락처: ' + $('#phone').value.trim() +
+      ($('#memo').value.trim() ? '\n요청: ' + $('#memo').value.trim() : '');
+    $('#done-msg').textContent = msg;
+    $('#sms').href = 'sms:+82550000000?&body=' + encodeURIComponent(msg);
+    $('#form-view').hidden = true; $('#done-view').hidden = false;
+  });
+  $('#copy-msg').addEventListener('click', function(){ copyText($('#done-msg').textContent, '문의 내용을 복사했습니다'); });
 })();
 </script>
 </body>

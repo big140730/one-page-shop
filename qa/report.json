@@ -3,13 +3,13 @@
   "pages": [
     {
       "page": "demo/salon/index.html",
-      "size_kb": 16.0,
+      "size_kb": 49.1,
       "external_requests": 0,
       "checks": [
         {
-          "item": "파일 하나로 열림 (외부 요청 0개)",
+          "item": "외부 요청 0개 (이미지·폰트 로컬)",
           "pass": true,
-          "measured": "외부 요청 0개 · 16.0KB"
+          "measured": "외부 요청 0개 · 본문 49.1KB · 이미지 7장"
         },
         {
           "item": "모바일 뷰포트 선언",
@@ -34,12 +34,12 @@
         {
           "item": "제목(h1) 하나",
           "pass": true,
-          "measured": "h1 1개 · 섹션 5개"
+          "measured": "h1 1개 · 섹션 7개"
         },
         {
           "item": "이미지 대체텍스트",
           "pass": true,
-          "measured": "0/0"
+          "measured": "7/7"
         },
         {
           "item": "전화 걸기 링크",
@@ -64,7 +64,7 @@
         {
           "item": "버튼 최소 높이 44px",
           "pass": true,
-          "measured": "52px"
+          "measured": "50px"
         }
       ],
       "passed": 12,
@@ -72,13 +72,13 @@
     },
     {
       "page": "demo/pilates/index.html",
-      "size_kb": 16.7,
+      "size_kb": 44.4,
       "external_requests": 0,
       "checks": [
         {
-          "item": "파일 하나로 열림 (외부 요청 0개)",
+          "item": "외부 요청 0개 (이미지·폰트 로컬)",
           "pass": true,
-          "measured": "외부 요청 0개 · 16.7KB"
+          "measured": "외부 요청 0개 · 본문 44.4KB · 이미지 2장"
         },
         {
           "item": "모바일 뷰포트 선언",
@@ -98,17 +98,17 @@
         {
           "item": "설명(meta description)",
           "pass": true,
-          "measured": "75자"
+          "measured": "80자"
         },
         {
           "item": "제목(h1) 하나",
           "pass": true,
-          "measured": "h1 1개 · 섹션 5개"
+          "measured": "h1 1개 · 섹션 7개"
         },
         {
           "item": "이미지 대체텍스트",
           "pass": true,
-          "measured": "0/0"
+          "measured": "2/2"
         },
         {
           "item": "전화 걸기 링크",
@@ -133,7 +133,7 @@
         {
           "item": "버튼 최소 높이 44px",
           "pass": true,
-          "measured": "54px"
+          "measured": "50px"
         }
       ],
       "passed": 12,
@@ -141,13 +141,13 @@
     },
     {
       "page": "demo/cafe/index.html",
-      "size_kb": 13.9,
+      "size_kb": 38.6,
       "external_requests": 0,
       "checks": [
         {
-          "item": "파일 하나로 열림 (외부 요청 0개)",
+          "item": "외부 요청 0개 (이미지·폰트 로컬)",
           "pass": true,
-          "measured": "외부 요청 0개 · 13.9KB"
+          "measured": "외부 요청 0개 · 본문 38.6KB · 이미지 5장"
         },
         {
           "item": "모바일 뷰포트 선언",
@@ -172,12 +172,12 @@
         {
           "item": "제목(h1) 하나",
           "pass": true,
-          "measured": "h1 1개 · 섹션 3개"
+          "measured": "h1 1개 · 섹션 5개"
         },
         {
           "item": "이미지 대체텍스트",
           "pass": true,
-          "measured": "0/0"
+          "measured": "5/5"
         },
         {
           "item": "전화 걸기 링크",
@@ -202,7 +202,7 @@
         {
           "item": "버튼 최소 높이 44px",
           "pass": true,
-          "measured": "52px"
+          "measured": "50px"
         }
       ],
       "passed": 12,

@@ -5,33 +5,47 @@
 - 판매 페이지: https://big140730.github.io/one-page-shop/
 - 예시: [미용실](demo/salon/) · [필라테스](demo/pilates/) · [카페](demo/cafe/)
 - 납품 전 자동 검사: `qa/check.py` → 결과 `qa/report.json`
+- 브라우저 실측(가로 스크롤·콘솔 오류·인터랙션·HTTP 200): `qa/verify.py` → 결과 `qa/live_report.json`
 
 ## 구성
 
 | 경로 | 내용 |
 |---|---|
-| `index.html` | 판매 페이지 (가격·예시·진행 과정·FAQ·신청 폼 연결) |
-| `demo/salon/` | 미용실 예시 — 시술 가격표, 예약 안내, 오시는 길 |
-| `demo/pilates/` | 필라테스 예시 — 주간 시간표, 체험 신청, 강사 소개 |
-| `demo/cafe/` | 카페 예시 — 메뉴 카드, 영업시간, 단체석 |
-| `preview/` | 실제 매장 공개 정보로 만든 맞춤 무료 시안 3종 (noindex, 검색 비노출) — `preview/soricha/` · `preview/obong/` · `preview/hairkwang/` |
+| `index.html` | 판매 페이지 — 히어로(업종 전환 미리보기) · 문제 · 검색 노출 시뮬레이터 · 해결 3단계 · 예시 3종 · 견적 시뮬레이터 · 포함/불포함 · 품질 검사 · 가격·비교표 · 진행 과정 · 가이드 · FAQ |
+| `demo/salon/` | 미용실 예시 — 시술 카테고리 필터, 예약 시간 선택 + 문의 바텀시트, 영업 상태·영업시간·오시는 길·주소 복사 |
+| `demo/pilates/` | 필라테스 예시 — 요일별 시간표 탭, 수업 필터, 주 2/3회 수강료 전환, 체험 신청 모달 |
+| `demo/cafe/` | 카페 예시 — 메뉴 카테고리 필터, 실시간 영업 상태, 단체석 인원 선택 + 문의 바텀시트, 주소 복사 |
+| `salon.html` · `cafe.html` · `pilates.html` | 옛 주소 리다이렉트 (검색·외부 링크 보존) |
+| `preview/` | 실제 매장 공개 정보로 만든 맞춤 무료 시안 (noindex, 검색 비노출) — `preview/soricha/` · `preview/obong/` · `preview/hairkwang/` 등 |
 | `guide/` | 소상공인 검색 유입 가이드 3편 + 목록 (`style.css` 공용) |
 | `sitemap.xml` · `robots.txt` | 검색엔진용 (preview/는 robots에서 차단) |
-| `qa/check.py` | 12개 항목 자동 검사 스크립트 (외부 라이브러리 없음) |
-| `qa/report.json` | 예시 3종 검사 결과 |
-| `assets/` | 썸네일·OG 이미지 |
+| `qa/check.py` | 12개 항목 정적 검사 스크립트 (외부 라이브러리 없음) |
+| `qa/report.json` | 예시 3종 정적 검사 결과 |
+| `qa/verify.py` | Playwright 실측 검증 (390/1280 가로 스크롤, 콘솔 오류, 인터랙션, HTTP 상태) |
+| `assets/img/` | 예시 페이지용 이미지 (직접 생성 → WebP, 800/1400px) |
+| `assets/og.png` | 공유 미리보기 이미지 (1200×630, 직접 제작) |
 
 ## 검사 실행
 
 ```bash
+# 정적 검사 (예시 3종 12/12 통과해야 종료 코드 0)
 python3 qa/check.py
+
+# 브라우저 실측 — 라이브
+pip install playwright && playwright install chromium
+BASE_URL=https://big140730.github.io/one-page-shop python3 qa/verify.py
+
+# 브라우저 실측 — 로컬 파일
+SHOT_DIR=qa/shots python3 qa/verify.py
 ```
 
-예시 3종 모두 12/12 통과해야 종료 코드 0을 반환합니다.
+`verify.py`는 메인·예시 3종·가이드·맞춤 시안을 390px/1280px로 열어 가로 스크롤·콘솔 오류·깨진 이미지를 확인하고, 업종 전환·검색 시뮬레이터·견적 계산·메뉴 필터·예약 시트를 실제로 클릭해 검증합니다. 결과는 `qa/live_report.json`에 남습니다.
 
 ## 원칙
 
-- 외부 CDN·폰트·스크립트 요청 없음 (파일 하나로 열림, 페이지 30KB 이내)
-- 지어낸 후기·별점·검증되지 않은 수치 없음
-- 예시 3종은 가상의 업체이며, 페이지 하단에 그 사실을 표시함
+- 외부 CDN·폰트·스크립트 요청 없음 — 폰트는 시스템 스택(Pretendard → Apple SD Gothic Neo → Noto Sans KR → Malgun Gothic), 이미지·아이콘은 모두 로컬
+- 본문 HTML은 한 장 50KB 이내, 이미지는 WebP로 변환해 지연 로딩 (전송량은 gzip 기준 12~14KB)
+- 지어낸 후기·별점·검증되지 않은 수치 없음. 검색 노출 시뮬레이터는 재현 화면임을 명시
+- 예시 3종은 가상의 업체이며, 페이지 하단에 그 사실을 표시. 사진은 직접 생성한 이미지
 - `preview/`의 맞춤 시안은 해당 매장이 공개한 정보만 사용하고, 확인되지 않은 값은 자리표시자로 두며, 상·하단에 무료 시안임을 표시한다. 요청 시 즉시 내린다.
+- 예약 바텀시트는 결제·예약 시스템이 아니라 **문의 문장을 만들어 문자·전화로 넘기는** 도구 (정적 페이지 원칙 유지)

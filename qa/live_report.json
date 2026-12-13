@@ -1,0 +1,279 @@
+{
+  "tool": "hanjang-browser-verify",
+  "base": "file://",
+  "pages": [
+    {
+      "name": "landing",
+      "url": "file:///workspace/repos/one-page-shop/index.html",
+      "status": 200,
+      "viewport": 390,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "horizontalScroll": false,
+      "h1": 1,
+      "brokenImages": [],
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "/workspace/scratch/verify_shots/landing_mobile.png"
+    },
+    {
+      "name": "landing",
+      "url": "file:///workspace/repos/one-page-shop/index.html",
+      "status": 200,
+      "viewport": 1280,
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "horizontalScroll": false,
+      "h1": 1,
+      "brokenImages": [],
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "/workspace/scratch/verify_shots/landing_desktop.png"
+    },
+    {
+      "name": "salon",
+      "url": "file:///workspace/repos/one-page-shop/demo/salon/index.html",
+      "status": 200,
+      "viewport": 390,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "horizontalScroll": false,
+      "h1": 1,
+      "brokenImages": [],
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "/workspace/scratch/verify_shots/salon_mobile.png"
+    },
+    {
+      "name": "salon",
+      "url": "file:///workspace/repos/one-page-shop/demo/salon/index.html",
+      "status": 200,
+      "viewport": 1280,
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "horizontalScroll": false,
+      "h1": 1,
+      "brokenImages": [],
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "/workspace/scratch/verify_shots/salon_desktop.png"
+    },
+    {
+      "name": "pilates",
+      "url": "file:///workspace/repos/one-page-shop/demo/pilates/index.html",
+      "status": 200,
+      "viewport": 390,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "horizontalScroll": false,
+      "h1": 1,
+      "brokenImages": [],
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "/workspace/scratch/verify_shots/pilates_mobile.png"
+    },
+    {
+      "name": "pilates",
+      "url": "file:///workspace/repos/one-page-shop/demo/pilates/index.html",
+      "status": 200,
+      "viewport": 1280,
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "horizontalScroll": false,
+      "h1": 1,
+      "brokenImages": [],
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "/workspace/scratch/verify_shots/pilates_desktop.png"
+    },
+    {
+      "name": "cafe",
+      "url": "file:///workspace/repos/one-page-shop/demo/cafe/index.html",
+      "status": 200,
+      "viewport": 390,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "horizontalScroll": false,
+      "h1": 1,
+      "brokenImages": [],
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "/workspace/scratch/verify_shots/cafe_mobile.png"
+    },
+    {
+      "name": "cafe",
+      "url": "file:///workspace/repos/one-page-shop/demo/cafe/index.html",
+      "status": 200,
+      "viewport": 1280,
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "horizontalScroll": false,
+      "h1": 1,
+      "brokenImages": [],
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "/workspace/scratch/verify_shots/cafe_desktop.png"
+    },
+    {
+      "name": "guide",
+      "url": "file:///workspace/repos/one-page-shop/guide/index.html",
+      "status": 200,
+      "viewport": 390,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "horizontalScroll": false,
+      "h1": 1,
+      "brokenImages": [],
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "/workspace/scratch/verify_shots/guide_mobile.png"
+    },
+    {
+      "name": "guide",
+      "url": "file:///workspace/repos/one-page-shop/guide/index.html",
+      "status": 200,
+      "viewport": 1280,
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "horizontalScroll": false,
+      "h1": 1,
+      "brokenImages": [],
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "/workspace/scratch/verify_shots/guide_desktop.png"
+    },
+    {
+      "name": "preview",
+      "url": "file:///workspace/repos/one-page-shop/preview/soricha/index.html",
+      "status": 200,
+      "viewport": 390,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "horizontalScroll": false,
+      "h1": 1,
+      "brokenImages": [],
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "/workspace/scratch/verify_shots/preview_mobile.png"
+    },
+    {
+      "name": "preview",
+      "url": "file:///workspace/repos/one-page-shop/preview/soricha/index.html",
+      "status": 200,
+      "viewport": 1280,
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "horizontalScroll": false,
+      "h1": 1,
+      "brokenImages": [],
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "/workspace/scratch/verify_shots/preview_desktop.png"
+    }
+  ],
+  "assets": [
+    {
+      "url": "/workspace/repos/one-page-shop/assets/og.png",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "/workspace/repos/one-page-shop/assets/img/salon-hero-800.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "/workspace/repos/one-page-shop/assets/img/pilates-hero-800.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "/workspace/repos/one-page-shop/assets/img/cafe-hero-800.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "/workspace/repos/one-page-shop/sitemap.xml",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "/workspace/repos/one-page-shop/robots.txt",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "/workspace/repos/one-page-shop/google1dc6e9bbed2558d9.html",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "/workspace/repos/one-page-shop/salon.html",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "/workspace/repos/one-page-shop/cafe.html",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "/workspace/repos/one-page-shop/pilates.html",
+      "status": 200,
+      "ok": true
+    }
+  ],
+  "interactions": [
+    {
+      "check": "메인: 업종 전환 미리보기",
+      "pass": true,
+      "detail": "밸런스 스튜디오 · demo/pilates/"
+    },
+    {
+      "check": "메인: 검색 시뮬레이터(구글·적용 후)",
+      "pass": true,
+      "detail": "salon-yuha.hanjang.site"
+    },
+    {
+      "check": "메인: 견적 시뮬레이터(검색+예약)",
+      "pass": true,
+      "detail": "69,000 · 스탠다드"
+    },
+    {
+      "check": "메인: 견적 시뮬레이터(전체)",
+      "pass": true,
+      "detail": "119,000 · 프리미엄"
+    },
+    {
+      "check": "살롱: 시술 카테고리 필터",
+      "pass": true,
+      "detail": "['perm', 'perm']"
+    },
+    {
+      "check": "살롱: 예약 시트 열기·문의 생성",
+      "pass": true,
+      "detail": "sheet=True done=True"
+    },
+    {
+      "check": "필라테스: 요일 탭·수업 필터·수강료 전환",
+      "pass": true,
+      "detail": "days=6 slots=2 cards=1 price=240,000"
+    },
+    {
+      "check": "카페: 메뉴 카테고리 필터",
+      "pass": true,
+      "detail": "['dessert', 'dessert', 'dessert']"
+    },
+    {
+      "check": "카페: 인원 조절·단체석 시트",
+      "pass": true,
+      "detail": "ppl=5명 sheet=True"
+    }
+  ],
+  "summary": {
+    "pages": 12,
+    "interactions": 9,
+    "failed": 0,
+    "pass": true
+  }
+}
