@@ -1,10 +1,10 @@
 {
   "tool": "hanjang-browser-verify",
-  "base": "file://",
+  "base": "https://big140730.github.io/one-page-shop",
   "pages": [
     {
       "name": "landing",
-      "url": "file:///workspace/repos/one-page-shop/index.html",
+      "url": "https://big140730.github.io/one-page-shop/",
       "status": 200,
       "viewport": 390,
       "scrollWidth": 390,
@@ -14,11 +14,11 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/scratch/verify_shots/landing_mobile.png"
+      "screenshot": "/workspace/documents/hanjang_20261213/renewal/landing_mobile.png"
     },
     {
       "name": "landing",
-      "url": "file:///workspace/repos/one-page-shop/index.html",
+      "url": "https://big140730.github.io/one-page-shop/",
       "status": 200,
       "viewport": 1280,
       "scrollWidth": 1280,
@@ -28,11 +28,11 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/scratch/verify_shots/landing_desktop.png"
+      "screenshot": "/workspace/documents/hanjang_20261213/renewal/landing_desktop.png"
     },
     {
       "name": "salon",
-      "url": "file:///workspace/repos/one-page-shop/demo/salon/index.html",
+      "url": "https://big140730.github.io/one-page-shop/demo/salon/",
       "status": 200,
       "viewport": 390,
       "scrollWidth": 390,
@@ -42,11 +42,11 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/scratch/verify_shots/salon_mobile.png"
+      "screenshot": "/workspace/documents/hanjang_20261213/renewal/salon_mobile.png"
     },
     {
       "name": "salon",
-      "url": "file:///workspace/repos/one-page-shop/demo/salon/index.html",
+      "url": "https://big140730.github.io/one-page-shop/demo/salon/",
       "status": 200,
       "viewport": 1280,
       "scrollWidth": 1280,
@@ -56,11 +56,11 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/scratch/verify_shots/salon_desktop.png"
+      "screenshot": "/workspace/documents/hanjang_20261213/renewal/salon_desktop.png"
     },
     {
       "name": "pilates",
-      "url": "file:///workspace/repos/one-page-shop/demo/pilates/index.html",
+      "url": "https://big140730.github.io/one-page-shop/demo/pilates/",
       "status": 200,
       "viewport": 390,
       "scrollWidth": 390,
@@ -70,11 +70,11 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/scratch/verify_shots/pilates_mobile.png"
+      "screenshot": "/workspace/documents/hanjang_20261213/renewal/pilates_mobile.png"
     },
     {
       "name": "pilates",
-      "url": "file:///workspace/repos/one-page-shop/demo/pilates/index.html",
+      "url": "https://big140730.github.io/one-page-shop/demo/pilates/",
       "status": 200,
       "viewport": 1280,
       "scrollWidth": 1280,
@@ -84,11 +84,11 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/scratch/verify_shots/pilates_desktop.png"
+      "screenshot": "/workspace/documents/hanjang_20261213/renewal/pilates_desktop.png"
     },
     {
       "name": "cafe",
-      "url": "file:///workspace/repos/one-page-shop/demo/cafe/index.html",
+      "url": "https://big140730.github.io/one-page-shop/demo/cafe/",
       "status": 200,
       "viewport": 390,
       "scrollWidth": 390,
@@ -98,11 +98,11 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/scratch/verify_shots/cafe_mobile.png"
+      "screenshot": "/workspace/documents/hanjang_20261213/renewal/cafe_mobile.png"
     },
     {
       "name": "cafe",
-      "url": "file:///workspace/repos/one-page-shop/demo/cafe/index.html",
+      "url": "https://big140730.github.io/one-page-shop/demo/cafe/",
       "status": 200,
       "viewport": 1280,
       "scrollWidth": 1280,
@@ -112,11 +112,11 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/scratch/verify_shots/cafe_desktop.png"
+      "screenshot": "/workspace/documents/hanjang_20261213/renewal/cafe_desktop.png"
     },
     {
       "name": "guide",
-      "url": "file:///workspace/repos/one-page-shop/guide/index.html",
+      "url": "https://big140730.github.io/one-page-shop/guide/",
       "status": 200,
       "viewport": 390,
       "scrollWidth": 390,
@@ -126,11 +126,11 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/scratch/verify_shots/guide_mobile.png"
+      "screenshot": "/workspace/documents/hanjang_20261213/renewal/guide_mobile.png"
     },
     {
       "name": "guide",
-      "url": "file:///workspace/repos/one-page-shop/guide/index.html",
+      "url": "https://big140730.github.io/one-page-shop/guide/",
       "status": 200,
       "viewport": 1280,
       "scrollWidth": 1280,
@@ -140,11 +140,11 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/scratch/verify_shots/guide_desktop.png"
+      "screenshot": "/workspace/documents/hanjang_20261213/renewal/guide_desktop.png"
     },
     {
       "name": "preview",
-      "url": "file:///workspace/repos/one-page-shop/preview/soricha/index.html",
+      "url": "https://big140730.github.io/one-page-shop/preview/soricha/",
       "status": 200,
       "viewport": 390,
       "scrollWidth": 390,
@@ -154,11 +154,11 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/scratch/verify_shots/preview_mobile.png"
+      "screenshot": "/workspace/documents/hanjang_20261213/renewal/preview_mobile.png"
     },
     {
       "name": "preview",
-      "url": "file:///workspace/repos/one-page-shop/preview/soricha/index.html",
+      "url": "https://big140730.github.io/one-page-shop/preview/soricha/",
       "status": 200,
       "viewport": 1280,
       "scrollWidth": 1280,
@@ -168,57 +168,57 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/scratch/verify_shots/preview_desktop.png"
+      "screenshot": "/workspace/documents/hanjang_20261213/renewal/preview_desktop.png"
     }
   ],
   "assets": [
     {
-      "url": "/workspace/repos/one-page-shop/assets/og.png",
+      "url": "https://big140730.github.io/one-page-shop/assets/og.png",
       "status": 200,
       "ok": true
     },
     {
-      "url": "/workspace/repos/one-page-shop/assets/img/salon-hero-800.webp",
+      "url": "https://big140730.github.io/one-page-shop/assets/img/salon-hero-800.webp",
       "status": 200,
       "ok": true
     },
     {
-      "url": "/workspace/repos/one-page-shop/assets/img/pilates-hero-800.webp",
+      "url": "https://big140730.github.io/one-page-shop/assets/img/pilates-hero-800.webp",
       "status": 200,
       "ok": true
     },
     {
-      "url": "/workspace/repos/one-page-shop/assets/img/cafe-hero-800.webp",
+      "url": "https://big140730.github.io/one-page-shop/assets/img/cafe-hero-800.webp",
       "status": 200,
       "ok": true
     },
     {
-      "url": "/workspace/repos/one-page-shop/sitemap.xml",
+      "url": "https://big140730.github.io/one-page-shop/sitemap.xml",
       "status": 200,
       "ok": true
     },
     {
-      "url": "/workspace/repos/one-page-shop/robots.txt",
+      "url": "https://big140730.github.io/one-page-shop/robots.txt",
       "status": 200,
       "ok": true
     },
     {
-      "url": "/workspace/repos/one-page-shop/google1dc6e9bbed2558d9.html",
+      "url": "https://big140730.github.io/one-page-shop/google1dc6e9bbed2558d9.html",
       "status": 200,
       "ok": true
     },
     {
-      "url": "/workspace/repos/one-page-shop/salon.html",
+      "url": "https://big140730.github.io/one-page-shop/salon.html",
       "status": 200,
       "ok": true
     },
     {
-      "url": "/workspace/repos/one-page-shop/cafe.html",
+      "url": "https://big140730.github.io/one-page-shop/cafe.html",
       "status": 200,
       "ok": true
     },
     {
-      "url": "/workspace/repos/one-page-shop/pilates.html",
+      "url": "https://big140730.github.io/one-page-shop/pilates.html",
       "status": 200,
       "ok": true
     }
