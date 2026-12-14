@@ -158,6 +158,16 @@ header{position:sticky;top:0;z-index:60;background:color-mix(in srgb,var(--bg) 9
 .cpanel .steps{margin-top:16px;display:grid;gap:8px}
 .cpanel .steps li{display:grid;grid-template-columns:26px 1fr;gap:10px;font-size:13.5px;color:var(--ink2);padding-top:8px;border-top:1px solid var(--line2)}
 .cpanel .steps span{font-family:var(--head);color:var(--accent);font-size:13px}
+.class-grid{display:grid;grid-template-columns:1.62fr .38fr;gap:16px;align-items:start}
+.class-grid > *{min-width:0}
+.class-aside{border:1px solid var(--line);background:linear-gradient(180deg,color-mix(in srgb,var(--accent) 5%,var(--card)),var(--card));border-radius:var(--radius-lg);padding:20px}
+.class-aside h3{font-family:var(--sans);font-size:12px;font-weight:800;letter-spacing:.1em;color:var(--muted);margin-bottom:10px}
+.class-aside dl{display:grid;grid-template-columns:auto 1fr;gap:9px 12px;margin:0 0 16px;font-size:13px}
+.class-aside dt{color:var(--muted);white-space:nowrap}
+.class-aside dd{margin:0;color:var(--ink2);font-weight:600}
+.class-aside .btn{width:100%}
+.class-aside .fine{font-size:11.5px;line-height:1.65;color:var(--muted);margin-top:10px}
+@media(max-width:900px){.class-grid{grid-template-columns:1fr}}
 @media(max-width:560px){.ctab{padding:11px 10px;font-size:13px}.ctab em{display:none}}
 /* 작품 원장 */
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
@@ -387,6 +397,8 @@ textarea.input{min-height:84px;resize:vertical}
           <button class="ctab" type="button" role="tab" data-course="group" aria-selected="false" aria-controls="course-group"><em>04</em>단체·출장</button>
         </div>
 
+        <div class="class-grid">
+        <div class="panels">
         <article class="cpanel" data-course="oneday" id="course-oneday" role="tabpanel">
           <div class="top">
             <div><span class="kind">ONE DAY · 2~3시간</span><h3 class="name">하루에 한 가지를 끝까지</h3></div>
@@ -438,6 +450,19 @@ textarea.input{min-height:84px;resize:vertical}
             <li><span>03</span><div>일정·작품 — 상담으로 확정</div></li>
           </ul>
         </article>
+        </div>
+        <aside class="class-aside">
+          <h3>공방 안내</h3>
+          <dl>
+            <dt>운영</dt><dd>월–토 10:00–20:00<br>예약제</dd>
+            <dt>수업</dt><dd>원데이 · 정규<br>창업 · 단체</dd>
+            <dt>단체</dt><dd>공방 20인까지<br>출장 인원 제한 없음</dd>
+            <dt>문의</dt><dd>010-8250-8817</dd>
+          </dl>
+          <a class="btn btn-primary btn-sm" href="#booking">수업 문의 만들기</a>
+          <p class="fine">수강료와 재료비는 공개된 안내에 없어 페이지에 적지 않았습니다. 전화로 확인해 주세요.</p>
+        </aside>
+        </div>
       </div>
       <p class="note">※ 수업 구성은 공방이 사이트에 공개한 안내를 그대로 옮긴 것입니다. 수강료는 공개된 정보로 확인되지 않아 비워 두었습니다. 알려주시면 그대로 채웁니다.</p>
     </div>
