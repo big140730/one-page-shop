@@ -16,7 +16,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#f7f3eb">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"한장","alternateName":"한장 원페이지","description":"동네 가게를 위한 원페이지 홈페이지 제작 서비스. 3시간 안에 첫 시안, 시안 확인 후 결제, 월 이용료 0원.","url":"https://big140730.github.io/one-page-shop/","image":"https://big140730.github.io/one-page-shop/assets/og.png","email":"big140730@gmail.com","areaServed":{"@type":"Country","name":"대한민국"},"priceRange":"39000-159000 KRW","makesOffer":[{"@type":"Offer","name":"베이직 원페이지","price":"39000","priceCurrency":"KRW","description":"한 페이지 · 섹션 6개 · 3시간 첫 시안"},{"@type":"Offer","name":"스탠다드 원페이지","price":"69000","priceCurrency":"KRW","description":"가격표 · 예약 연결 · 검색 등록"},{"@type":"Offer","name":"프리미엄 원페이지","price":"119000","priceCurrency":"KRW","description":"다국어 메뉴 · 블로그 3편 · 도메인 연결"}]}
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"한장","alternateName":"한장 원페이지","description":"동네 가게를 위한 원페이지 홈페이지 제작 서비스. 3시간 안에 첫 시안, 시안 확인 후 결제, 월 이용료 0원.","url":"https://big140730.github.io/one-page-shop/","image":"https://big140730.github.io/one-page-shop/assets/og.png","email":"big140730@gmail.com","areaServed":{"@type":"Country","name":"대한민국"},"priceRange":"39000-119000 KRW","makesOffer":[{"@type":"Offer","name":"베이직 원페이지","price":"39000","priceCurrency":"KRW","description":"한 페이지 · 섹션 6개 · 3시간 첫 시안"},{"@type":"Offer","name":"스탠다드 원페이지","price":"69000","priceCurrency":"KRW","description":"가격표 · 예약 연결 · 검색 등록"},{"@type":"Offer","name":"프리미엄 원페이지","price":"119000","priceCurrency":"KRW","description":"다국어 메뉴 · 블로그 3편 · 도메인 연결"}]}
 </script>
 <style>
 :root{
@@ -363,7 +363,7 @@ section{position:relative;padding:clamp(60px,8vw,108px) 0}
 @media(max-width:900px){.process ol{grid-template-columns:1fr 1fr}.process li:nth-child(2){border-right:0}.process li:nth-child(-n+2){border-bottom:1px solid var(--line-2)}.process .need{grid-template-columns:1fr}}
 @media(max-width:560px){.process ol{grid-template-columns:1fr}.process li{border-right:0;border-bottom:1px solid var(--line-2);padding-right:0}.process li:last-child{border-bottom:0}}
 /* guides */
-.guide-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(232px,1fr));gap:16px}
 .guide-card{display:flex;flex-direction:column;gap:9px;background:var(--card);border:1px solid var(--line);border-radius:var(--r-md);padding:26px 24px;text-decoration:none;transition:.25s ease}
 .guide-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-1)}
 .guide-card .tag{font-size:11px;font-weight:800;letter-spacing:.1em;color:var(--accent);text-transform:uppercase}
@@ -759,7 +759,7 @@ body::after{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opac
             <div class="deliver"><b id="q-deliver">첫 시안 3시간</b>부가세 포함 · 수정 1회</div>
           </div>
           <a class="btn btn-accent" id="q-cta" href="https://docs.google.com/forms/d/e/1FAIpQLSe8q9HvCglHQ_gXNljJ95USjIn0YFREj9d_k82PB6bi7VyWCw/viewform" target="_blank" rel="noopener">이 구성으로 시안 신청</a>
-          <p class="qnote">첫 사례 2곳은 무료입니다. 신청서에 ‘무료 사례’라고 적어 주세요.</p>
+          <p class="qnote">첫 사례 2곳은 무료입니다. 신청서의 ‘무료 사례 신청’을 골라 주세요.</p>
         </div>
       </div>
     </div>
@@ -893,7 +893,7 @@ body::after{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opac
           <a class="btn btn-ghost" href="https://docs.google.com/forms/d/e/1FAIpQLSe8q9HvCglHQ_gXNljJ95USjIn0YFREj9d_k82PB6bi7VyWCw/viewform" target="_blank" rel="noopener">프리미엄으로 신청</a>
         </article>
       </div>
-      <p class="price-foot" data-reveal>무료 사례 2곳은 베이직 구성(한 페이지) 기준입니다.<br>결제는 <b>첫 시안을 보시고 나서</b> 하시면 됩니다. 시안만 보고 그만두셔도 비용은 없습니다. 결제 수단은 크몽 또는 계좌이체 중 편한 쪽으로 안내드립니다.</p>
+      <p class="price-foot" data-reveal>무료 사례 2곳은 베이직 구성(한 페이지) 기준입니다.<br>결제는 <b>첫 시안을 보시고 나서</b> 하시면 됩니다. 시안만 보고 그만두셔도 비용은 없습니다. 결제 수단은 크몽 또는 계좌이체 중 편한 쪽으로 안내드리고, <b>입금 계좌는 시안을 확인하신 뒤 문자·카카오톡으로</b> 보내 드립니다.</p>
       <div class="cmp" data-reveal>
         <table>
           <thead><tr><th scope="col">구성 비교</th><th scope="col">베이직</th><th scope="col" class="hot">스탠다드</th><th scope="col">프리미엄</th></tr></thead>
@@ -959,8 +959,14 @@ body::after{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opac
           <p>네이버 QR로 무료. 인쇄 전 스캔 점검표까지.</p>
           <span class="more">가이드 읽기 →</span>
         </a>
+        <a class="guide-card" href="guide/homepage-cost/" data-reveal data-delay="3">
+          <span class="tag">비용·견적</span>
+          <h3>홈페이지, 얼마가 적당할까</h3>
+          <p>견적서에서 확인할 8가지와 월 이용료 3년 총액 계산.</p>
+          <span class="more">가이드 읽기 →</span>
+        </a>
       </div>
-      <p class="work-note" data-reveal><a href="guide/" style="border-bottom:1px solid var(--line);text-decoration:none">가이드 3편 한 번에 보기 →</a></p>
+      <p class="work-note" data-reveal><a href="guide/" style="border-bottom:1px solid var(--line);text-decoration:none">가이드 4편 한 번에 보기 →</a></p>
     </div>
   </section>
 
