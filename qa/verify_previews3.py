@@ -11,7 +11,7 @@ os.environ["PLAYWRIGHT_BROWSERS_PATH"] = "/workspace/.pw-browsers"
 from playwright.async_api import async_playwright
 
 ROOT = pathlib.Path("/workspace/repos/one-page-shop")
-OUT = pathlib.Path("/workspace/documents/hanjang_20261213/preview3_shots")
+OUT = pathlib.Path(os.environ.get("SHOT_OUT", "/workspace/documents/hanjang_20261213/preview3_shots"))
 OUT.mkdir(parents=True, exist_ok=True)
 BASE = (sys.argv[1] if len(sys.argv) > 1 else "").rstrip("/")
 PAGES = ["siot", "9sseul", "soso"]
