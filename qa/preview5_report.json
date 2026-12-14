@@ -1,5 +1,5 @@
 {
- "base": "file",
+ "base": "https://big140730.github.io/one-page-shop",
  "pages": {
   "chilling": {
    "layouts": {
@@ -8,7 +8,7 @@
       1280,
       1280
      ],
-     "height": 6048,
+     "height": 6546,
      "imgs": [
       [
        "pv-chilling-1400.webp",
@@ -16,6 +16,10 @@
       ],
       [
        "pv-chilling-detail-900.webp",
+       900
+      ],
+      [
+       "pv-chilling-art-900.webp",
        900
       ]
      ],
@@ -32,7 +36,7 @@
       390,
       390
      ],
-     "height": 9130,
+     "height": 9419,
      "imgs": [
       [
        "pv-chilling-1400.webp",
@@ -40,6 +44,10 @@
       ],
       [
        "pv-chilling-detail-900.webp",
+       900
+      ],
+      [
+       "pv-chilling-art-900.webp",
        900
       ]
      ],
