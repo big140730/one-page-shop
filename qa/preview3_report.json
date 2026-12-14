@@ -1,0 +1,197 @@
+{
+ "base": "file",
+ "pages": {
+  "siot": {
+   "layouts": {
+    "desk": {
+     "scroll": [
+      1280,
+      1280
+     ],
+     "height": 6237,
+     "imgs": [
+      [
+       "pv-siot-1400.webp",
+       520
+      ],
+      [
+       "pv-siot-detail-900.webp",
+       900
+      ],
+      [
+       "pv-siot-goods-900.webp",
+       900
+      ]
+     ],
+     "robots": "noindex,nofollow",
+     "title": "시옷 화실 | 김해 장유 미술 화실 · 키즈·성인 원데이와 정규반"
+    },
+    "mob": {
+     "scroll": [
+      390,
+      390
+     ],
+     "height": 9157,
+     "imgs": [
+      [
+       "pv-siot-1400.webp",
+       358
+      ],
+      [
+       "pv-siot-detail-900.webp",
+       900
+      ],
+      [
+       "pv-siot-goods-900.webp",
+       900
+      ]
+     ],
+     "robots": "noindex,nofollow",
+     "title": "시옷 화실 | 김해 장유 미술 화실 · 키즈·성인 원데이와 정규반"
+    }
+   },
+   "interactions": {
+    "tabs": "3/3",
+    "chips": {
+     "date": 7,
+     "time": 4
+    },
+    "sheet_open": true,
+    "sheet_done": true,
+    "message": "[시옷 화실 수업 문의]\n문의: 키즈 원데이 (5세–13세)\n희망: 12월 14일 (월) 오전 10:00\n인원: 1명\n성함: 테스트\n연락처: 010-0000-0000",
+    "faq_open": true
+   },
+   "errors": [],
+   "status_desk": 200,
+   "status_mob": 200
+  },
+  "9sseul": {
+   "layouts": {
+    "desk": {
+     "scroll": [
+      1280,
+      1280
+     ],
+     "height": 6017,
+     "imgs": [
+      [
+       "pv-nail-1400.webp",
+       520
+      ],
+      [
+       "pv-nail-detail-900.webp",
+       900
+      ],
+      [
+       "pv-nail-tools-900.webp",
+       900
+      ]
+     ],
+     "robots": "noindex,nofollow",
+     "title": "네일구슬 | 김해 율하 네일·패디·속눈썹 — 원장 1:1 예약제"
+    },
+    "mob": {
+     "scroll": [
+      390,
+      390
+     ],
+     "height": 8527,
+     "imgs": [
+      [
+       "pv-nail-1400.webp",
+       358
+      ],
+      [
+       "pv-nail-detail-900.webp",
+       900
+      ],
+      [
+       "pv-nail-tools-900.webp",
+       900
+      ]
+     ],
+     "robots": "noindex,nofollow",
+     "title": "네일구슬 | 김해 율하 네일·패디·속눈썹 — 원장 1:1 예약제"
+    }
+   },
+   "interactions": {
+    "tabs": "4/4",
+    "chips": {
+     "date": 6,
+     "time": 10
+    },
+    "sheet_open": true,
+    "sheet_done": true,
+    "message": "[네일구슬 예약 문의]\n문의: 손 젤\n희망: 12월 15일 (화) 10:00\n제거: 맨손톱\n성함: 테스트\n연락처: 010-0000-0000",
+    "faq_open": true
+   },
+   "errors": [],
+   "status_desk": 200,
+   "status_mob": 200
+  },
+  "soso": {
+   "layouts": {
+    "desk": {
+     "scroll": [
+      1280,
+      1280
+     ],
+     "height": 6463,
+     "imgs": [
+      [
+       "pv-soso-1400.webp",
+       520
+      ],
+      [
+       "pv-soso-detail-900.webp",
+       900
+      ],
+      [
+       "pv-soso-bake-900.webp",
+       900
+      ]
+     ],
+     "robots": "noindex,nofollow",
+     "title": "소소다방 | 부산 사하 괴정 카페 · 수제 케이크와 구움과자"
+    },
+    "mob": {
+     "scroll": [
+      390,
+      390
+     ],
+     "height": 9196,
+     "imgs": [
+      [
+       "pv-soso-1400.webp",
+       358
+      ],
+      [
+       "pv-soso-detail-900.webp",
+       900
+      ],
+      [
+       "pv-soso-bake-900.webp",
+       900
+      ]
+     ],
+     "robots": "noindex,nofollow",
+     "title": "소소다방 | 부산 사하 괴정 카페 · 수제 케이크와 구움과자"
+    }
+   },
+   "interactions": {
+    "tabs": "3/3",
+    "chips": {
+     "date": 7,
+     "time": 3
+    },
+    "sheet_open": true,
+    "sheet_done": true,
+    "message": "[소소다방 케이크 주문]\n문의: 마틸다 초코 쌀케이크\n희망: 12월 14일 (월) 16:00\n사이즈: 1호\n성함: 테스트\n연락처: 010-0000-0000",
+    "faq_open": true
+   },
+   "errors": [],
+   "status_desk": 200,
+   "status_mob": 200
+  }
+ }
+}
