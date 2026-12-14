@@ -87,7 +87,7 @@ header{position:sticky;top:0;z-index:60;background:color-mix(in srgb,var(--bg) 9
 .status.closed i{background:#b0743c;box-shadow:0 0 0 4px rgba(176,116,60,.16)}
 .status.neutral i{background:var(--accent);box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 18%,transparent)}
 .hero h1{font-size:clamp(31px,5vw,56px);line-height:1.22;margin:18px 0 18px;letter-spacing:-.025em}
-.hero h1 em{font-style:normal;color:var(--accent)}
+.hero h1 em{font-style:normal;color:var(--accent);white-space:nowrap}
 .hero .lead{color:var(--muted);font-size:clamp(15px,1.7vw,16.5px);max-width:32em;line-height:1.8}
 .hero .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
 .facts{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:28px;padding-top:18px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
@@ -324,11 +324,11 @@ textarea.input{min-height:84px;resize:vertical}
     <div class="wrap hero-grid">
       <div class="hero-copy">
         <span class="status neutral" id="status"><i aria-hidden="true"></i><span id="status-text">월–토 10:00–20:00 · 예약제</span></span>
-        <h1>한 사람의 손에서<br>나온 가죽은 <em>오래 갑니다</em></h1>
+        <h1>한 사람의 손에서<br>나온 가죽은<br><em>오래 갑니다</em></h1>
         <p class="lead">부산 전포의 가죽공방 SOMAD입니다. 2011년부터 재단하고 바느질해 온 공방으로, 제품은 주문제작으로 만들고 배움은 원데이부터 창업 수업까지 이어집니다. 공방에는 한 사람의 손만 있습니다.</p>
         <div class="actions"><a class="btn btn-primary" href="#booking">수업 문의 만들기</a>
           <a class="btn btn-ghost" href="#works">작품·가격 보기</a></div>
-        <div class="facts"><span><b>2011년 시작</b>가죽공예 15년 차</span><span><b>1인 제작</b>재단·바느질·마감</span><span><b>부산 전포</b>전포상가 111·112호</span></div>
+        <div class="facts"><span><b>2011년부터</b>가죽공예를 시작한 공방</span><span><b>1인 제작</b>재단·바느질·마감</span><span><b>부산 전포</b>전포상가 111·112호</span></div>
       </div>
       <div class="hero-visual" data-reveal>
         <figure class="hero-shot">
