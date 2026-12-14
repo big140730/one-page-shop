@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>카페디구앙 | 부산 초량 앤틱 카페 · 홈메이드 디저트와 홀케이크</title>
+<meta name="description" content="부산 동구 초량상로의 카페 디구앙. 앤틱한 1·2층 공간에서 홈메이드 디저트와 커피(아메리카노 4,800원), 12월 홀리데이 홀케이크 7종 예약, 원데이 베이킹 클래스, 초량역 도보 7분 오시는 길을 한 페이지에 정리했습니다. (한장 무료 시안)">
+<meta name="robots" content="noindex,nofollow">
+<link rel="canonical" href="https://big140730.github.io/one-page-shop/preview/digoin/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="카페디구앙 | 부산 초량 앤틱 카페">
+<meta property="og:description" content="프랑스 앤틱 빈티지 공간, 홈메이드 디저트와 커피. 12월 홀케이크 7종은 최소 2일 전 예약, 픽업.">
+<meta property="og:url" content="https://big140730.github.io/one-page-shop/preview/digoin/">
+<meta property="og:image" content="https://big140730.github.io/one-page-shop/assets/img/cafe-hero-800.webp">
+<meta name="theme-color" content="#faf6ee">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CafeOrCoffeeShop","name":"카페디구앙","description":"부산 동구 초량의 앤틱 카페. 홈메이드 디저트·커피·브런치, 홀케이크 예약, 원데이 베이킹 클래스.","address":{"@type":"PostalAddress","streetAddress":"초량상로 120-1","addressLocality":"동구 초량동, 부산광역시","addressRegion":"부산광역시","addressCountry":"KR"},"telephone":"+82-507-1447-2433","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"11:00","closes":"20:00"}],"sameAs":["https://www.instagram.com/cafe_digoin"],"priceRange":"4,500원 ~ 9,000원"}
+</script>
+<link rel="stylesheet" href="../_assets/base.css">
+<style>
+/* 카페디구앙 — 크림 종이 + 와인 + 앤틱 골드. 프랑스 빈티지 카페 톤 */
+:root{
+  --bg:#faf6ee; --bg2:#f1e9db; --card:#fffcf6; --ink:#2d241c; --ink2:#463930; --muted:#7c6c5c;
+  --line:rgba(45,36,28,.15); --line2:rgba(45,36,28,.07);
+  --accent:#7d2b33; --accent2:#b08d4f; --on-accent:#fdf8f0;
+  --deep:#241a16; --on-deep:#f8efe2; --deep-muted:rgba(248,239,226,.74); --deep-line:rgba(248,239,226,.18);
+  --radius:2px; --radius-lg:4px;
+  --head:var(--serif);
+}
+.hero h1{font-size:clamp(30px,4.8vw,54px);line-height:1.26}
+.hero h1 em{color:var(--accent)}
+.hero::before{background:radial-gradient(circle,color-mix(in srgb,var(--accent2) 26%,transparent),transparent 66%)}
+.b-mark{border-radius:50%;font-size:14px;font-family:var(--head)}
+.b-txt{letter-spacing:.3em;font-family:var(--head)}
+.strip{background:color-mix(in srgb,var(--accent2) 14%,var(--bg2))}
+.strip span{font-size:14px}
+.quote{color:var(--ink2);border-left-color:var(--accent)}
+.dl dt{font-weight:700}
+/* 메뉴판 */
+.menu-board{border:1px solid var(--line);background:var(--card);border-radius:var(--radius-lg);padding:clamp(18px,2.8vw,30px);box-shadow:0 30px 46px -42px rgba(45,36,28,.55)}
+.menu-cat{margin-bottom:22px}
+.menu-cat:last-child{margin-bottom:0}
+.menu-cat h4{font-family:var(--head);font-size:15px;font-weight:500;letter-spacing:.06em;color:var(--accent);margin:0 0 6px}
+.menu-cat .sub{font-size:11.5px;color:var(--muted);letter-spacing:.08em;margin-bottom:8px;display:block}
+.menu-row{display:grid;grid-template-columns:1fr auto;gap:4px 18px;padding:13px 0;border-bottom:1px dashed var(--line);align-items:baseline}
+.menu-row:last-child{border-bottom:0}
+.menu-row .nm{font-size:15.5px;font-weight:700;letter-spacing:-.01em;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.menu-row .ds{grid-column:1;font-size:12.5px;color:var(--muted);line-height:1.6;margin-top:2px;max-width:32em}
+.menu-row .pr{grid-column:2;grid-row:1;font-family:var(--head);font-size:17px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.menu-row .pr small{font-family:var(--sans);font-size:11px;color:var(--muted);margin-left:2px}
+.menu-row .pick{font-family:var(--sans);font-size:10px;font-weight:800;letter-spacing:.06em;color:var(--accent);border:1px solid color-mix(in srgb,var(--accent) 28%,transparent);background:color-mix(in srgb,var(--accent) 6%,transparent);border-radius:999px;padding:2px 7px}
+.pnote{font-size:12.5px;color:var(--muted);line-height:1.7;margin-top:14px}
+/* 케이크 예약 */
+.cake-list{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}
+@media(max-width:900px){.cake-list{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.cake-list{grid-template-columns:1fr}}
+.cake{background:color-mix(in srgb,var(--on-deep) 6%,transparent);border:1px solid var(--deep-line);border-radius:var(--radius-lg);padding:17px 18px}
+.cake .k{display:block;font-family:var(--sans);font-size:10px;font-weight:800;letter-spacing:.16em;color:#d9bd85;margin-bottom:7px}
+.cake b{display:block;font-family:var(--head);font-size:16.5px;color:var(--on-deep);margin-bottom:5px;letter-spacing:-.01em;line-height:1.4}
+.cake span.sz{display:inline-block;margin-top:9px;font-family:var(--sans);font-size:11.5px;font-weight:700;letter-spacing:.03em;color:#e9c489;border:1px solid var(--deep-line);border-radius:999px;padding:3px 9px}
+.rules{display:grid;gap:9px;margin-top:18px}
+.rules li{position:relative;padding-left:20px;font-size:13px;line-height:1.72;color:var(--deep-muted);display:block}
+.rules li::before{content:"·";position:absolute;left:6px;top:0;color:#e9c489;font-weight:800}
+.rules b{color:var(--on-deep)}
+/* 클래스 카드 */
+.klass{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,52px);align-items:center}
+@media(max-width:860px){.klass{grid-template-columns:1fr}}
+.kbox{border:1px solid var(--line);border-radius:var(--radius-lg);background:var(--card);padding:clamp(20px,3vw,28px)}
+.kbox .k{display:inline-block;margin-bottom:8px;font-family:var(--sans);font-size:10.5px;font-weight:800;letter-spacing:.14em;color:var(--accent)}
+.kbox b{display:block;font-family:var(--head);font-size:20px;margin-bottom:8px}
+.kbox span{display:block;font-size:13px;color:var(--muted);line-height:1.72}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:18px}
+@media(max-width:760px){.svc{grid-template-columns:1fr 1fr}}
+.svc div{border:1px solid var(--line);border-radius:var(--radius);padding:11px 10px;text-align:center;font-size:12.5px;font-weight:700;color:var(--ink2);background:var(--card)}
+.visit-actions .btn-ghost{border-color:color-mix(in srgb,var(--accent) 26%,var(--line))}
+.vis-note{top:12px;bottom:auto}
+.hj{background:color-mix(in srgb,var(--accent2) 12%,var(--bg2))}
+footer .foot-brand{letter-spacing:.32em}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로 가기</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<div class="draftbar">
+  <div class="wrap"><span><b>무료 시안</b> · 공개된 정보만으로 만든 예시 페이지입니다. 카페디구앙의 공식 홈페이지가 아닙니다.</span></div>
+</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="카페디구앙 처음으로">
+      <span class="b-mark" aria-hidden="true">D</span>
+      <span class="b-txt">카페디구앙<small>CAFE DIGOIN · BUSAN</small></span>
+    </a>
+    <nav class="nav-links" aria-label="주요 메뉴"><a href="#menu">메뉴</a><a href="#order">홀케이크</a><a href="#class">베이킹 클래스</a><a href="#visit">오시는 길</a></nav>
+    <div class="nav-side">
+      <a class="nav-tel" href="tel:+8250714472433">0507-1447-2433</a>
+      <a class="btn btn-primary btn-sm" href="#order">케이크 예약</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="status" id="status"><i aria-hidden="true"></i><span id="status-text">11:00 오픈 · 라스트오더 19:30 · 일요일 휴무</span></span>
+        <h1>천천히 앉아<br>한 조각 먹는<br><em>초량의 오후</em></h1>
+        <p class="lead">부산 초량, 초량상로의 작은 카페입니다. 약간 편향된 취향을 담은 홈메이드 디저트와 커피·음료·브런치를 내고, 앤틱하고 빈티지한 1·2층 공간에서 느긋하게 머무르실 수 있습니다.</p>
+        <div class="actions"><a class="btn btn-primary" href="#menu">메뉴 보기</a>
+          <a class="btn btn-ghost" href="#order">홀케이크 예약</a></div>
+        <div class="facts"><span><b>1·2층</b>앤틱·빈티지 공간</span><span><b>레몬시트롱</b>구앙크</span><span><b>11:00 오픈</b>라스트오더 19:30</span><span><b>초량역 7분</b>도보 390m</span></div>
+      </div>
+      <div class="hero-visual" data-reveal>
+        <figure class="hero-shot">
+          <img src="../../assets/img/cafe-hero-1400.webp" srcset="../../assets/img/cafe-hero-800.webp 800w, ../../assets/img/cafe-hero-1400.webp 1400w" sizes="(max-width:900px) 92vw, 520px" width="1400" height="933" alt="앤틱한 소품과 나무 테이블이 있는 빈티지 카페 내부" fetchpriority="high">
+          <figcaption class="vis-note">업종 분위기 이미지(직접 생성) · 실제 매장 사진 아님</figcaption>
+        </figure>
+        <div class="hero-card">
+          <b>디저트는 그날 만든 만큼</b>
+          <span>홈메이드라 준비된 수량이 적습니다. 늦은 시간에 찾으실 때는 전화로 남은 메뉴를 확인해 주세요.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip" aria-hidden="true">
+    <div class="strip-track"><span>레몬시트롱</span><span>구앙크</span><span>크림말차라떼</span><span>청귤에이드</span><span>딸기 순우유 생크림케익</span><span>홀리데이 홀케이크</span><span>원데이 베이킹 클래스</span><span>포장</span><span>배달</span><span>레몬시트롱</span><span>구앙크</span><span>크림말차라떼</span><span>청귤에이드</span><span>딸기 순우유 생크림케익</span><span>홀리데이 홀케이크</span><span>원데이 베이킹 클래스</span><span>포장</span><span>배달</span></div>
+  </div>
+
+  <section class="sec" id="about">
+    <div class="wrap split" style="align-items:center">
+      <figure class="photo" data-reveal style="aspect-ratio:5/4">
+        <img src="../../assets/img/cafe-pastry-1000.webp" width="1000" height="800" loading="lazy" alt="접시에 담긴 홈메이드 디저트와 커피 한 잔">
+        <figcaption>업종 분위기 이미지 · 실제 제품 사진 아님</figcaption>
+      </figure>
+      <div data-reveal>
+        <span class="eyebrow">About digoin</span>
+        <h2 style="margin-top:12px">작고 소중한 카페,<br>조금 편향된 취향</h2>
+        <p class="quote">“홈메이드 디저트와 커피, 그리고 브런치까지.”</p>
+        <ul class="plain" style="margin-top:20px">
+          <li>가게 소개에 적어 둔 대로 <b>홈메이드 디저트와 커피·음료·브런치</b>를 냅니다. 레몬시트롱과 구앙크가 대표 디저트로 알려져 있습니다.</li>
+          <li>공간은 <b>앤틱하고 빈티지한 1·2층</b>입니다. 프랑스 앤틱 소품과 찻잔이 놓여 있어 천천히 앉아 있기 좋습니다.</li>
+          <li>에이드는 직접 담근 수제청으로 만듭니다. <b>크림말차라떼·청귤에이드</b>처럼 계절에 맞춘 음료도 있습니다.</li>
+          <li><b>포장과 배달</b>이 되고, 홀케이크는 예약을 받아 <b>픽업</b>으로 드립니다. 원데이 베이킹 클래스도 열고 있습니다.</li>
+        </ul>
+        <dl class="dl">
+          <dt>운영</dt><dd>11:00 오픈 · 라스트오더 19:30</dd>
+          <dt>휴무</dt><dd>매주 일요일 · 01/01</dd>
+          <dt>위치</dt><dd>부산 동구 초량상로 120-1</dd>
+          <dt>찾아가는 길</dt><dd>초량역 9번 출구 도보 7분(390m) · 부산역 7번 출구 도보 10분</dd>
+        </dl>
+        <p class="note">소개 문구는 인스타그램 프로필에 적힌 내용을 옮겼고, 영업시간·휴무는 가게가 네이버 플레이스에 등록한 안내와 인스타그램 공지를 함께 확인한 것입니다. 임시 휴무는 인스타그램에 따로 공지됩니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec paper" id="menu">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <div><span class="eyebrow">Menu</span><h2>메뉴</h2></div>
+        <p>가격은 가게가 네이버 플레이스에 등록한 메뉴(2026-12-07 업데이트) 기준입니다. 시즌이 바뀌면 품목이 달라집니다.</p>
+      </div>
+      <div class="ctabs" role="tablist" aria-label="메뉴 분류" data-reveal>
+        <button class="ctab" type="button" role="tab" data-course="coffee" aria-selected="true" aria-controls="m-coffee"><em>01</em>커피·음료</button>
+        <button class="ctab" type="button" role="tab" data-course="dessert" aria-selected="false" aria-controls="m-dessert"><em>02</em>디저트</button>
+        <button class="ctab" type="button" role="tab" data-course="brunch" aria-selected="false" aria-controls="m-brunch"><em>03</em>브런치</button>
+      </div>
+      <div data-reveal>
+        <article class="cpanel" data-course="coffee" id="m-coffee" role="tabpanel" style="border-radius:var(--radius-lg)">
+          <div class="menu-board">
+            <div class="menu-cat">
+              <h4>Coffee</h4>
+              <span class="sub">커피 · 라떼</span>
+              <div class="menu-row"><div><span class="nm">아메리카노</span><span class="ds">매장·포장 모두 가능</span></div><div class="pr">4,800<small>원</small></div></div>
+              <div class="menu-row"><div><span class="nm">카페라떼</span><span class="ds">에스프레소와 우유</span></div><div class="pr">6,000<small>원</small></div></div>
+              <div class="menu-row"><div><span class="nm">크림말차라떼 <span class="pick">인기</span></span><span class="ds">말차에 크림을 올린 라떼</span></div><div class="pr">7,500<small>원</small></div></div>
+            </div>
+            <div class="menu-cat">
+              <h4>Ade · Tea</h4>
+              <span class="sub">직접 담근 수제청</span>
+              <div class="menu-row"><div><span class="nm">청귤에이드</span><span class="ds">수제 청귤청으로 만드는 에이드</span></div><div class="pr">6,800<small>원</small></div></div>
+              <div class="menu-row"><div><span class="nm">그 밖의 음료</span><span class="ds">계절 음료와 티가 함께 있습니다. 매장 메뉴판 기준</span></div><div class="pr"><span class="ph-tag">사장님 확인 후 입력</span></div></div>
+            </div>
+          </div>
+          <p class="pnote">음료 가운데 공개된 값은 위 네 가지입니다. 나머지는 사장님 확인 후 채웁니다.</p>
+        </article>
+
+        <article class="cpanel" data-course="dessert" id="m-dessert" role="tabpanel" hidden style="border-radius:var(--radius-lg)">
+          <div class="menu-board">
+            <div class="menu-cat">
+              <h4>Dessert</h4>
+              <span class="sub">그날 만든 홈메이드</span>
+              <div class="menu-row"><div><span class="nm">레몬시트롱 <span class="pick">대표</span></span><span class="ds">레몬 향을 살린 시트롱. 가게를 알린 대표 디저트입니다</span></div><div class="pr">6,500<small>원</small></div></div>
+              <div class="menu-row"><div><span class="nm">구앙크 <span class="pick">대표</span></span><span class="ds">피칸·캐슈넛이 들어간 쿠키. 커피와 함께 나갑니다</span></div><div class="pr">4,500<small>원</small></div></div>
+              <div class="menu-row"><div><span class="nm">딸기 순우유 생크림케익</span><span class="ds">딸기와 우유 생크림을 올린 케이크</span></div><div class="pr">9,000<small>원</small></div></div>
+              <div class="menu-row"><div><span class="nm">클래식 티라미수 · 그 밖의 케이크</span><span class="ds">그날 진열된 케이크 기준. 품목이 자주 바뀝니다</span></div><div class="pr"><span class="ph-tag">사장님 확인 후 입력</span></div></div>
+            </div>
+            <p class="pnote">조각 케이크 전 품목의 가격은 공개된 곳이 없어, 확인된 세 가지만 적었습니다.</p>
+          </div>
+        </article>
+
+        <article class="cpanel" data-course="brunch" id="m-brunch" role="tabpanel" hidden style="border-radius:var(--radius-lg)">
+          <div class="menu-board">
+            <div class="menu-cat">
+              <h4>Brunch</h4>
+              <span class="sub">샌드위치 · 브런치</span>
+              <div class="menu-row"><div><span class="nm">구앙크 &amp; 데일리 샌드위치</span><span class="ds">인스타그램에 올라온 브런치 메뉴입니다. 구성은 그날 재료에 따라 달라집니다</span></div><div class="pr"><span class="ph-tag">사장님 확인 후 입력</span></div></div>
+              <div class="menu-row"><div><span class="nm">브런치 세트</span><span class="ds">음료와 함께 내는 구성. 매장 게시판 기준</span></div><div class="pr"><span class="ph-tag">사장님 확인 후 입력</span></div></div>
+            </div>
+            <p class="pnote">브런치 가격은 공개된 정보가 없어 비워 두었습니다. 메뉴판 사진을 주시면 그대로 채웁니다.</p>
+          </div>
+        </article>
+      </div>
+      <div class="svc">
+        <div>포장</div><div>배달</div><div>무선 인터넷</div><div>홀케이크 픽업</div>
+      </div>
+      <p class="note">메뉴와 가격은 가게가 네이버 플레이스에 등록한 메뉴를 옮겼습니다. 품목이 자주 바뀌므로 방문 전에 인스타그램 공지를 확인하시면 좋습니다.</p>
+    </div>
+  </section>
+
+  <section class="sec deep panel" id="order">
+    <div class="wrap panel-grid">
+      <div data-reveal>
+        <span class="eyebrow">Holiday cake</span>
+        <h2 style="margin-top:12px">홀리데이<br>홀케이크</h2>
+        <p style="margin-top:14px;font-size:14.5px;max-width:28em">연말 홀케이크 일곱 가지를 예약받고 있습니다. 필요하신 날로부터 <b>최소 2일 전</b>에 예약해 주시고, <b>픽업</b>으로 받으시면 됩니다. 접수는 12월 31일 18:00까지입니다.</p>
+        <div class="cake-list">
+          <div class="cake"><span class="k">LEMON</span><b>레몬시트롱</b><span class="sz">1호</span></div>
+          <div class="cake"><span class="k">RASPBERRY</span><b>라즈베리 쇼콜라갸또</b><span class="sz">1호 · 2호</span></div>
+          <div class="cake"><span class="k">EARL GREY</span><b>얼그레이 쇼콜라갸또</b><span class="sz">1호 · 2호</span></div>
+          <div class="cake"><span class="k">STRAWBERRY</span><b>딸기 순우유 생크림 케익</b><span class="sz">1호 · 2호</span></div>
+          <div class="cake"><span class="k">ORDER</span><b>가격·사이즈 안내</b><span class="sz">사장님 확인 후 입력</span></div>
+          <div class="cake"><span class="k">PICKUP</span><b>픽업 원칙 · 2일 전</b><span class="sz">12/31 18:00까지 접수</span></div>
+        </div>
+        <ul class="rules">
+          <li>예약은 가게가 운영하는 <b>네이버 폼</b>으로 받습니다. 아래 문장을 만들어 두고 폼에 옮겨 적으셔도 됩니다.</li>
+          <li><b>픽업</b>이 원칙입니다. 필요하신 날의 최소 2일 전에 예약해 주세요.</li>
+          <li>케이크 가격과 호수별 인원은 공개된 곳이 없어 비워 두었습니다. 폼에서 확인하실 수 있습니다.</li>
+        </ul>
+      </div>
+      <div class="booker" data-reveal>
+        <h3>홀케이크 예약 문의 만들기</h3>
+        <div class="field">
+          <label for="topic">케이크</label>
+          <select class="select" id="topic">
+            <option value="레몬시트롱 1호">레몬시트롱 1호</option>
+            <option value="라즈베리 쇼콜라갸또 1호">라즈베리 쇼콜라갸또 1호</option>
+            <option value="라즈베리 쇼콜라갸또 2호">라즈베리 쇼콜라갸또 2호</option>
+            <option value="얼그레이 쇼콜라갸또 1호">얼그레이 쇼콜라갸또 1호</option>
+            <option value="얼그레이 쇼콜라갸또 2호">얼그레이 쇼콜라갸또 2호</option>
+            <option value="딸기 순우유 생크림 케익 1호">딸기 순우유 생크림 케익 1호</option>
+            <option value="딸기 순우유 생크림 케익 2호">딸기 순우유 생크림 케익 2호</option>
+            <option value="그 밖의 케이크 문의">그 밖의 케이크 문의</option>
+          </select>
+        </div>
+        <div class="field">
+          <label id="date-label">픽업 날짜</label>
+          <div class="chips" id="date-chips" role="group" aria-labelledby="date-label"></div>
+        </div>
+        <div class="field">
+          <label id="time-label">픽업 시간</label>
+          <div class="chips" id="time-chips" role="group" aria-labelledby="time-label"></div>
+        </div>
+        <div class="summary-line" id="booking-summary" aria-live="polite"></div>
+        <button class="btn btn-primary" type="button" id="open-sheet">이 내용으로 주문 문의</button>
+        <p class="hint">시안 페이지입니다. 실제 주문은 가게의 네이버 폼 접수로 확정됩니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="class">
+    <div class="wrap klass">
+      <div data-reveal>
+        <span class="eyebrow">Baking class</span>
+        <h2 style="margin-top:12px">원데이 베이킹 클래스</h2>
+        <p style="margin-top:14px;font-size:14.5px;color:var(--muted);max-width:34em">가게 인스타그램에 <b>원데이 베이킹 클래스</b>와 <b>baking class</b> 하이라이트가 올라와 있습니다. 매장에서 쓰는 디저트를 직접 만들어 보는 수업입니다.</p>
+        <div class="visit-actions">
+          <a class="btn btn-primary btn-sm" href="https://www.instagram.com/cafe_digoin/" target="_blank" rel="noopener">클래스 일정 보기</a>
+          <a class="btn btn-ghost btn-sm" href="tel:+8250714472433">전화로 문의</a>
+        </div>
+        <p class="note">수업 날짜·정원·수강료는 공개된 곳이 없어 페이지에 적지 않았습니다. 인스타그램 하이라이트에서 최근 일정을 확인하시거나 전화로 문의해 주세요.</p>
+      </div>
+      <div class="kbox" data-reveal>
+        <span class="k">CLASS</span>
+        <b>수업 안내</b>
+        <span>일정 — <span class="ph-tag">사장님 확인 후 입력</span></span>
+        <span style="margin-top:8px">정원 — <span class="ph-tag">사장님 확인 후 입력</span></span>
+        <span style="margin-top:8px">수강료 — <span class="ph-tag">사장님 확인 후 입력</span></span>
+        <p class="pnote">세 항목만 주시면 이 카드에 그대로 채워 넣습니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="visit">
+    <div class="wrap visit-grid">
+      <div data-reveal>
+        <span class="eyebrow">Visit</span>
+        <h2 style="margin-top:12px">오시는 길</h2>
+        <p class="addr">부산 동구 초량상로 120-1<br>카페디구앙</p>
+        <p class="addr-sub">이편한세상 부산항 근처입니다. 지하철 1호선 초량역 9번 출구에서 390m, 도보 7분이고 부산역 7번 출구에서는 도보 10분 거리입니다. 건물 사이 2층에 있어 전용 주차 공간은 없습니다.</p>
+        <div class="visit-actions">
+          <a class="btn btn-primary btn-sm" href="https://map.naver.com/p/search/%EB%B6%80%EC%82%B0%20%EB%8F%99%EA%B5%AC%20%EC%B4%88%EB%9F%89%EC%83%81%EB%A1%9C%20120-1" target="_blank" rel="noopener">네이버 지도</a>
+          <a class="btn btn-ghost btn-sm" href="https://map.kakao.com/?q=%EB%B6%80%EC%82%B0%20%EB%8F%99%EA%B5%AC%20%EC%B4%88%EB%9F%89%EC%83%81%EB%A1%9C%20120-1" target="_blank" rel="noopener">카카오맵</a>
+          <button class="btn btn-ghost btn-sm" type="button" data-copy="부산 동구 초량상로 120-1 카페디구앙" data-copy-msg="주소를 복사했습니다">주소 복사</button>
+          <a class="btn btn-ghost btn-sm" href="tel:+8250714472433">전화하기</a>
+        </div>
+        <div class="map-card">
+          <div class="map-draw" role="img" aria-label="초량상로 120-1 주변 약도"></div>
+          <div class="map-foot"><span><b>카페디구앙</b> · 초량상로 120-1</span><span>초량동</span></div>
+        </div>
+      </div>
+      <div data-reveal>
+        <h3 style="font-family:var(--sans);font-size:13px;font-weight:800;letter-spacing:.1em;color:var(--muted);margin-bottom:4px">가게 안내</h3>
+        <table class="hours-table">
+          <tbody>
+            <tr><th>주소</th><td>부산 동구 초량상로 120-1</td></tr>
+            <tr><th>전화</th><td><a href="tel:+8250714472433" style="text-decoration:none">0507-1447-2433</a></td></tr>
+            <tr data-day="1,2,3,4,5"><th>평일</th><td>11:00–20:00 · 라스트오더 19:30</td></tr>
+            <tr data-day="6"><th>토요일</th><td>11:00 오픈 · 마감 <span class="ph-tag">확인 후 반영</span></td></tr>
+            <tr><th>일요일</th><td>정기휴무</td></tr>
+            <tr><th>휴무</th><td>01/01 새해 첫날</td></tr>
+            <tr><th>포장·배달</th><td>가능</td></tr>
+            <tr><th>주차</th><td>전용 주차 공간 없음 · 초량역 도보 7분</td></tr>
+          </tbody>
+        </table>
+        <div class="visit-actions">
+          <a class="btn btn-ghost btn-sm" href="https://www.instagram.com/cafe_digoin/" target="_blank" rel="noopener">인스타그램</a>
+          <a class="btn btn-ghost btn-sm" href="https://form.naver.com/response/TPQFhHSjuE" target="_blank" rel="noopener">홀케이크 예약 폼</a>
+        </div>
+        <p class="note">영업시간·휴무·편의는 가게가 네이버 플레이스에 등록한 안내와 인스타그램 공지를 옮겼습니다. 토요일 마감 시간은 공개된 값이 확인되지 않아 비워 두었고, 임시 휴무·시간 변경은 인스타그램에 공지됩니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec tight paper faq" id="faq">
+    <div class="wrap">
+      <div class="sec-head" data-reveal><div><span class="eyebrow">FAQ</span><h2>자주 묻는 질문</h2></div></div>
+      <div data-reveal>
+        <details><summary>홀케이크는 언제까지 예약해야 하나요?</summary><p>필요하신 날의 <b>최소 2일 전</b>까지입니다. 이번 연말 접수는 12월 31일 18:00까지 받고, 픽업이 원칙입니다.</p></details>
+        <details><summary>케이크는 어떤 종류가 있나요?</summary><p>레몬시트롱(1호), 라즈베리 쇼콜라갸또, 얼그레이 쇼콜라갸또, 딸기 순우유 생크림 케익(각 1·2호)입니다. 가격은 예약 폼에서 확인해 주세요.</p></details>
+        <details><summary>주차할 수 있나요?</summary><p>전용 주차 공간은 없습니다. 초량역 9번 출구에서 도보 7분(390m)이라 지하철로 오시는 편이 편합니다.</p></details>
+        <details><summary>대표 메뉴가 무엇인가요?</summary><p>레몬시트롱(6,500원)과 구앙크(4,500원)가 대표 디저트입니다. 구앙크는 피칸·캐슈넛이 들어간 쿠키이고, 크림말차라떼(7,500원)와 청귤에이드(6,800원)도 많이 찾습니다.</p></details>
+        <details><summary>베이킹 클래스는 어떻게 신청하나요?</summary><p>원데이 베이킹 클래스는 인스타그램 하이라이트에서 일정을 확인하시거나 매장 전화(0507-1447-2433)로 문의해 주세요.</p></details>
+        <details><summary>포장도 되나요?</summary><p>됩니다. 포장과 배달이 모두 가능하고, 케이크 픽업도 받습니다.</p></details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div class="hj">
+  <div class="wrap box">
+    <div>
+      <h2>한장(김민준) 무료 시안 미리보기 — 사용을 원하시면 알려 주세요</h2>
+      <p>이 페이지는 카페디구앙이 공개한 정보만으로 ‘한장’이 만든 <b>무료 시안</b>입니다. 가게의 공식 페이지가 아니며, 마음에 드시면 이 구성 그대로 실제 페이지로 마무리해 드립니다. 원하지 않으시면 한 줄로 바로 내리겠습니다.</p>
+      <p class="fine">사진·메뉴·예약 안내는 사장님이 확인해 주신 값으로 바꾸고, 인스타·예약 폼 링크와 검색 등록까지 함께 진행합니다. 페이지에 ‘한장’ 이름은 넣지 않습니다.</p>
+    </div>
+    <div class="acts">
+      <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSe8q9HvCglHQ_gXNljJ95USjIn0YFREj9d_k82PB6bi7VyWCw/viewform" target="_blank" rel="noopener">무료 시안 신청</a>
+      <a class="btn btn-ghost" href="https://big140730.github.io/one-page-shop/" target="_blank" rel="noopener">한장 소개 보기</a>
+      <a class="btn btn-ghost" href="mailto:big140730@gmail.com?subject=%5B%EC%B9%B4%ED%8E%98%EB%94%94%EA%B5%AC%EC%95%99%20%EC%8B%9C%EC%95%88%5D%20%EB%AC%B8%EC%9D%98">메일로 답장하기</a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <div class="foot-brand">카페디구앙 DIGOIN</div>
+        <p style="margin-top:6px">부산 동구 초량상로 120-1 · 0507-1447-2433 · 11:00 오픈, 라스트오더 19:30 (일요일 휴무)</p>
+      </div>
+      <a href="../../">한장으로 만든 예시 페이지 · 메인으로</a>
+    </div>
+    <span class="badge">한장 제작 무료 시안 · 공개 정보만 사용 · 요청 시 즉시 삭제</span>
+    <p class="fine">이 페이지의 사진은 업종 분위기를 위해 직접 생성한 이미지이며 실제 매장·제품 사진이 아닙니다. 메뉴·영업시간·홀케이크 일정은 가게가 공개한 정보(인스타그램 프로필·게시물, 네이버 플레이스 메뉴, 네이버 폼 예약 안내)만 옮겼고, 확인되지 않은 값은 비워 두었습니다.</p>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-ghost" href="#menu">메뉴</a>
+  <a class="btn btn-primary" href="#order">케이크 예약</a>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title" hidden>
+  <div class="sheet-backdrop" data-close></div>
+  <div class="sheet-panel">
+    <div class="sheet-head">
+      <h2 id="sheet-title">홀케이크 예약 문의</h2>
+      <button class="sheet-close" type="button" data-close aria-label="닫기">✕</button>
+    </div>
+    <div class="sheet-body">
+      <div id="sheet-form-view">
+        <div class="sum-box" id="sum-box"></div>
+        <form id="book-form">
+          <div class="form-group">
+            <label class="form-label" for="topic-sheet">케이크</label>
+            <select class="input" id="topic-sheet"><option value="레몬시트롱 1호">레몬시트롱 1호</option><option value="라즈베리 쇼콜라갸또 1호">라즈베리 쇼콜라갸또 1호</option><option value="라즈베리 쇼콜라갸또 2호">라즈베리 쇼콜라갸또 2호</option><option value="얼그레이 쇼콜라갸또 1호">얼그레이 쇼콜라갸또 1호</option><option value="얼그레이 쇼콜라갸또 2호">얼그레이 쇼콜라갸또 2호</option><option value="딸기 순우유 생크림 케익 1호">딸기 순우유 생크림 케익 1호</option><option value="딸기 순우유 생크림 케익 2호">딸기 순우유 생크림 케익 2호</option><option value="그 밖의 케이크 문의">그 밖의 케이크 문의</option></select>
+          </div>
+          <div class="form-row">
+            <div class="form-group"><label class="form-label" for="name">성함</label><input class="input" id="name" name="name" autocomplete="name" placeholder="홍길동" required></div>
+            <div class="form-group"><label class="form-label" for="phone">연락처</label><input class="input" id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="010-0000-0000" required></div>
+          </div>
+          <div class="form-group"><label class="form-label" for="memo">요청 사항 (선택)</label><textarea class="input" id="memo" name="memo" placeholder="케이크 문구, 초 개수, 픽업 시간 등"></textarea></div>
+          <div class="sheet-actions">
+            <button class="btn btn-primary" type="submit">주문 문의 만들기</button>
+            <button class="btn btn-ghost" type="button" data-close>취소</button>
+          </div>
+        </form>
+      </div>
+      <div id="sheet-done" class="done" hidden>
+        <div class="ok" aria-hidden="true">✓</div>
+        <h3>주문 문의가 준비되었습니다</h3>
+        <p>아래 내용을 복사해 네이버 예약 폼에 옮겨 적거나 문자로 보내 주세요.</p>
+        <div class="msg" id="done-msg"></div>
+        <div class="sheet-actions">
+          <a class="btn btn-primary" href="https://form.naver.com/response/TPQFhHSjuE" target="_blank" rel="noopener">홀케이크 예약 폼 열기</a>
+          <button class="btn btn-soft" type="button" id="copy-msg">내용 복사</button>
+          <a class="btn btn-ghost" id="sms-link" href="sms:+8250714472433">문자로 보내기</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>window.__PV = {"name":"카페디구앙","msgTitle":"홀케이크 예약 문의","tel":"+8250714472433","sms":"+8250714472433","hours":{"1":["11:00","20:00"],"2":["11:00","20:00"],"3":["11:00","20:00"],"4":["11:00","20:00"],"5":["11:00","20:00"],"6":["11:00","18:00"]},"statusText":"11:00 오픈 · 라스트오더 19:30 · 일요일 휴무","closedNote":"일요일 정기휴무","step":60};</script>
+<script src="../_assets/pv.js"></script>
+</body>
+</html>
