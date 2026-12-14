@@ -1,5 +1,5 @@
 {
- "base": "https://big140730.github.io/one-page-shop",
+ "base": "file",
  "pages": {
   "empilates": {
    "layouts": {
