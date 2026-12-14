@@ -1,0 +1,265 @@
+{
+ "base": "file",
+ "pages": {
+  "empilates": {
+   "layouts": {
+    "desk": {
+     "scroll": [
+      1280,
+      1280
+     ],
+     "height": 6240,
+     "imgs": [
+      [
+       "pv-empilates-1400.webp",
+       520
+      ],
+      [
+       "pv-empilates-detail-900.webp",
+       900
+      ]
+     ],
+     "robots": "noindex,nofollow",
+     "title": "이엠필라테스 | 김해 내외동 클래식 필라테스 · 1:1·2:1·3:1",
+     "status": "지금 영업 중 · 22:00까지",
+     "kmong": 1,
+     "faith": 4,
+     "ext": 8
+    },
+    "mob": {
+     "scroll": [
+      390,
+      390
+     ],
+     "height": 9805,
+     "imgs": [
+      [
+       "pv-empilates-1400.webp",
+       358
+      ],
+      [
+       "pv-empilates-detail-900.webp",
+       900
+      ]
+     ],
+     "robots": "noindex,nofollow",
+     "title": "이엠필라테스 | 김해 내외동 클래식 필라테스 · 1:1·2:1·3:1",
+     "status": "지금 영업 중 · 22:00까지",
+     "kmong": 1,
+     "faith": 4,
+     "ext": 8
+    }
+   },
+   "interactions": {
+    "tabs": "4/4",
+    "chips": {
+     "date": 6,
+     "time": 5
+    },
+    "sheet_open": true,
+    "sheet_done": true,
+    "message": "[이엠필라테스 체험·상담 문의]\n문의: 개인레슨 체험권 (50분)\n희망: 12월 14일 (월) 17:00\n인원: 혼자 (1:1)\n성함: 테스트\n연락처: 010-0000-0000",
+    "faq_open": true,
+    "toast": true
+   },
+   "errors": [],
+   "status_desk": 200,
+   "status_mob": 200
+  },
+  "oholiab": {
+   "layouts": {
+    "desk": {
+     "scroll": [
+      1280,
+      1280
+     ],
+     "height": 7076,
+     "imgs": [
+      [
+       "pv-oholiab-1400.webp",
+       520
+      ],
+      [
+       "pv-oholiab-detail-900.webp",
+       900
+      ]
+     ],
+     "robots": "noindex,nofollow",
+     "title": "오홀리압 | 김해 가죽공예 공방 · 기업·단체 출강 · 지도사 과정",
+     "status": "오늘은 예약 문의 · 월·일 휴무",
+     "kmong": 1,
+     "faith": 3,
+     "ext": 8
+    },
+    "mob": {
+     "scroll": [
+      390,
+      390
+     ],
+     "height": 11044,
+     "imgs": [
+      [
+       "pv-oholiab-1400.webp",
+       358
+      ],
+      [
+       "pv-oholiab-detail-900.webp",
+       900
+      ]
+     ],
+     "robots": "noindex,nofollow",
+     "title": "오홀리압 | 김해 가죽공예 공방 · 기업·단체 출강 · 지도사 과정",
+     "status": "오늘은 예약 문의 · 월·일 휴무",
+     "kmong": 1,
+     "faith": 3,
+     "ext": 8
+    }
+   },
+   "interactions": {
+    "tabs": "4/4",
+    "chips": {
+     "date": 5,
+     "time": 6
+    },
+    "sheet_open": true,
+    "sheet_done": true,
+    "message": "[오홀리압 출강·클래스 문의]\n문의: 기업·단체 가죽공예 출강\n희망: 12월 15일 (화) 10:00\n인원: 10명 이내\n장소: 출강 (찾아가기)\n성함: 테스트\n연락처: 010-0000-0000",
+    "faq_open": true,
+    "toast": true
+   },
+   "errors": [],
+   "status_desk": 200,
+   "status_mob": 200
+  },
+  "junail": {
+   "layouts": {
+    "desk": {
+     "scroll": [
+      1280,
+      1280
+     ],
+     "height": 5515,
+     "imgs": [
+      [
+       "pv-junail-1400.webp",
+       520
+      ],
+      [
+       "pv-junail-detail-900.webp",
+       900
+      ]
+     ],
+     "robots": "noindex,nofollow",
+     "title": "쥬네일 | 창원 봉곡 1인 네일 · 100% 예약제",
+     "status": "지금 영업 중 · 19:00까지",
+     "kmong": 1,
+     "faith": 2,
+     "ext": 8
+    },
+    "mob": {
+     "scroll": [
+      390,
+      390
+     ],
+     "height": 8503,
+     "imgs": [
+      [
+       "pv-junail-1400.webp",
+       358
+      ],
+      [
+       "pv-junail-detail-900.webp",
+       900
+      ]
+     ],
+     "robots": "noindex,nofollow",
+     "title": "쥬네일 | 창원 봉곡 1인 네일 · 100% 예약제",
+     "status": "지금 영업 중 · 19:00까지",
+     "kmong": 1,
+     "faith": 2,
+     "ext": 8
+    }
+   },
+   "interactions": {
+    "tabs": "3/3",
+    "chips": {
+     "date": 7,
+     "time": 3
+    },
+    "sheet_open": true,
+    "sheet_done": true,
+    "message": "[쥬네일 예약 문의]\n문의: 손 젤 기본\n희망: 12월 14일 (월) 16:30\n제거: 맨손톱\n성함: 테스트\n연락처: 010-0000-0000",
+    "faq_open": true,
+    "toast": true
+   },
+   "errors": [],
+   "status_desk": 200,
+   "status_mob": 200
+  },
+  "btnyou": {
+   "layouts": {
+    "desk": {
+     "scroll": [
+      1280,
+      1280
+     ],
+     "height": 6731,
+     "imgs": [
+      [
+       "pv-btnyou-1400.webp",
+       520
+      ],
+      [
+       "pv-btnyou-detail-900.webp",
+       900
+      ]
+     ],
+     "robots": "noindex,nofollow",
+     "title": "뷰티앤유 | 창원 상남 네일 · 자석젤 700색 · 5인 시술",
+     "status": "지금 영업 중 · 20:00까지",
+     "kmong": 1,
+     "faith": 1,
+     "ext": 10
+    },
+    "mob": {
+     "scroll": [
+      390,
+      390
+     ],
+     "height": 10272,
+     "imgs": [
+      [
+       "pv-btnyou-1400.webp",
+       358
+      ],
+      [
+       "pv-btnyou-detail-900.webp",
+       900
+      ]
+     ],
+     "robots": "noindex,nofollow",
+     "title": "뷰티앤유 | 창원 상남 네일 · 자석젤 700색 · 5인 시술",
+     "status": "지금 영업 중 · 20:00까지",
+     "kmong": 1,
+     "faith": 1,
+     "ext": 10
+    }
+   },
+   "interactions": {
+    "tabs": "4/4",
+    "chips": {
+     "date": 7,
+     "time": 3
+    },
+    "sheet_open": true,
+    "sheet_done": true,
+    "message": "[뷰티앤유 예약 문의]\n문의: 원컬러 (케어 + 손젤 기본)\n희망: 12월 14일 (월) 17:00\n담당: 원이\n성함: 테스트\n연락처: 010-0000-0000",
+    "faq_open": true,
+    "toast": true
+   },
+   "errors": [],
+   "status_desk": 200,
+   "status_mob": 200
+  }
+ }
+}
