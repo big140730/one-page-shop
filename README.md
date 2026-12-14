@@ -16,7 +16,7 @@
 | `demo/pilates/` | 필라테스 예시 — 요일별 시간표 탭, 수업 필터, 주 2/3회 수강료 전환, 체험 신청 모달 |
 | `demo/cafe/` | 카페 예시 — 메뉴 카테고리 필터, 실시간 영업 상태, 단체석 인원 선택 + 문의 바텀시트, 주소 복사 |
 | `salon.html` · `cafe.html` · `pilates.html` | 옛 주소 리다이렉트 (검색·외부 링크 보존) |
-| `preview/` | 실제 매장 공개 정보로 만든 맞춤 무료 시안 17곳 (noindex,nofollow · 검색 비노출) — 소리차 · 오봉살롱 · 헤어광 · 뮈에 · 자작나무공방 · DASAL · SOMAD · 시옷 화실 · 네일구슬 · 곰곰네일 · 필라테스 누마 · 카페디구앙 · 소소다방 · 이엠필라테스 · 오홀리압 · 쥬네일 · 뷰티앤유. 예시 3종과 같은 엔진(영업 상태·예약/문의 바텀시트·주소 복사·모바일 바) |
+| `preview/` | 실제 매장 공개 정보로 만든 맞춤 무료 시안 20곳 (noindex,nofollow · 검색 비노출) — 소리차 · 오봉살롱 · 헤어광 · 뮈에 · 자작나무공방 · DASAL · SOMAD · 시옷 화실 · 네일구슬 · 곰곰네일 · 필라테스 누마 · 카페디구앙 · 소소다방 · 이엠필라테스 · 오홀리압 · 쥬네일 · 뷰티앤유 · 칠링네일 · 네일무다 · 꼼꼼하개. 예시 3종과 같은 엔진(영업 상태·예약/문의 바텀시트·주소 복사·모바일 바) |
 | `guide/` | 소상공인 검색 유입 가이드 3편 + 목록 (`style.css` 공용) |
 | `sitemap.xml` · `robots.txt` | 검색엔진용 (preview/는 robots에서 차단) |
 | `qa/check.py` | 12개 항목 정적 검사 스크립트 (외부 라이브러리 없음) |
@@ -39,7 +39,7 @@ BASE_URL=https://big140730.github.io/one-page-shop python3 qa/verify.py
 SHOT_DIR=qa/shots python3 qa/verify.py
 ```
 
-`verify.py`는 메인·예시 3종·가이드·맞춤 시안을 390px/1280px로 열어 가로 스크롤·콘솔 오류·깨진 이미지를 확인하고, 업종 전환·검색 시뮬레이터·견적 계산·메뉴 필터·예약 시트·맞춤 시안 문의 시트/필터/주소 복사를 실제로 클릭해 검증합니다. 결과는 `qa/live_report.json`에 남습니다. 시안 3차 4곳은 `qa/verify_previews4.py`로 따로 검증합니다(결과 `qa/preview4_report.json`).
+`verify.py`는 메인·예시 3종·가이드·맞춤 시안을 390px/1280px로 열어 가로 스크롤·콘솔 오류·깨진 이미지를 확인하고, 업종 전환·검색 시뮬레이터·견적 계산·메뉴 필터·예약 시트·맞춤 시안 문의 시트/필터/주소 복사를 실제로 클릭해 검증합니다. 결과는 `qa/live_report.json`에 남습니다. 시안 3차 4곳은 `qa/verify_previews4.py`(결과 `qa/preview4_report.json`), 5차 3곳(칠링네일·네일무다·꼼꼼하개)은 `qa/verify_previews5.py`(결과 `qa/preview5_report.json`)로 따로 검증합니다.
 
 ## 원칙
 

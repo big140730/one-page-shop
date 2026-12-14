@@ -1,0 +1,222 @@
+{
+ "base": "file",
+ "pages": {
+  "chilling": {
+   "layouts": {
+    "desk": {
+     "scroll": [
+      1280,
+      1280
+     ],
+     "height": 6048,
+     "imgs": [
+      [
+       "pv-chilling-1400.webp",
+       520
+      ],
+      [
+       "pv-chilling-detail-900.webp",
+       900
+      ]
+     ],
+     "robots": "noindex,nofollow",
+     "title": "칠링네일 | 양산 물금 1인샵 · 시술 가격과 예약 양식 한 페이지",
+     "status": "지금 영업 중 · 22:00까지",
+     "kmong": 1,
+     "faith": 10,
+     "ext": 7,
+     "h1": 1
+    },
+    "mob": {
+     "scroll": [
+      390,
+      390
+     ],
+     "height": 9130,
+     "imgs": [
+      [
+       "pv-chilling-1400.webp",
+       358
+      ],
+      [
+       "pv-chilling-detail-900.webp",
+       900
+      ]
+     ],
+     "robots": "noindex,nofollow",
+     "title": "칠링네일 | 양산 물금 1인샵 · 시술 가격과 예약 양식 한 페이지",
+     "status": "지금 영업 중 · 22:00까지",
+     "kmong": 1,
+     "faith": 10,
+     "ext": 7,
+     "h1": 1
+    }
+   },
+   "interactions": {
+    "tabs": "3/3",
+    "chips": {
+     "date": 7,
+     "time": 4
+    },
+    "sheet_open": true,
+    "sheet_done": true,
+    "message": "[칠링네일 예약 문의]\n문의: 손젤 (기본)\n희망: 12월 14일 (월) 18:00\n젤 제거: 타샵 젤 있음\n성함: 테스트\n연락처: 010-0000-0000",
+    "faq_open": true,
+    "toast": true
+   },
+   "errors": [],
+   "status_desk": 200,
+   "status_mob": 200
+  },
+  "nailmuda": {
+   "layouts": {
+    "desk": {
+     "scroll": [
+      1280,
+      1280
+     ],
+     "height": 6520,
+     "imgs": [
+      [
+       "pv-nailmuda-1400.webp",
+       520
+      ],
+      [
+       "pv-nailmuda-detail-900.webp",
+       900
+      ],
+      [
+       "pv-nailmuda-art-900.webp",
+       900
+      ]
+     ],
+     "robots": "noindex,nofollow",
+     "title": "네일무다 | 진주역·가좌동 네일 1인샵 · 9년차 케어와 쉐입",
+     "status": "지금 영업 중 · 20:00까지",
+     "kmong": 1,
+     "faith": 11,
+     "ext": 9,
+     "h1": 1
+    },
+    "mob": {
+     "scroll": [
+      390,
+      390
+     ],
+     "height": 9563,
+     "imgs": [
+      [
+       "pv-nailmuda-1400.webp",
+       358
+      ],
+      [
+       "pv-nailmuda-detail-900.webp",
+       900
+      ],
+      [
+       "pv-nailmuda-art-900.webp",
+       900
+      ]
+     ],
+     "robots": "noindex,nofollow",
+     "title": "네일무다 | 진주역·가좌동 네일 1인샵 · 9년차 케어와 쉐입",
+     "status": "지금 영업 중 · 20:00까지",
+     "kmong": 1,
+     "faith": 11,
+     "ext": 9,
+     "h1": 1
+    }
+   },
+   "interactions": {
+    "tabs": "4/4",
+    "chips": {
+     "date": 7,
+     "time": 2
+    },
+    "sheet_open": true,
+    "sheet_done": true,
+    "message": "[네일무다 예약 문의]\n문의: 무다아트\n희망: 12월 14일 (월) 18:00\n젤 제거: 타샵 젤 있음\n성함: 테스트\n연락처: 010-0000-0000",
+    "faq_open": true,
+    "toast": true
+   },
+   "errors": [],
+   "status_desk": 200,
+   "status_mob": 200
+  },
+  "kkomkkom": {
+   "layouts": {
+    "desk": {
+     "scroll": [
+      1280,
+      1280
+     ],
+     "height": 6977,
+     "imgs": [
+      [
+       "pv-kkomkkom-1400.webp",
+       520
+      ],
+      [
+       "pv-kkomkkom-detail-900.webp",
+       900
+      ],
+      [
+       "pv-kkomkkom-class-900.webp",
+       900
+      ]
+     ],
+     "robots": "noindex,nofollow",
+     "title": "꼼꼼하개 | 양산 물금 애견미용 · 반려견 마사지 · 보호자 원데이클래스",
+     "status": "지금 영업 중 · 19:00까지",
+     "kmong": 1,
+     "faith": 12,
+     "ext": 7,
+     "h1": 1
+    },
+    "mob": {
+     "scroll": [
+      390,
+      390
+     ],
+     "height": 10814,
+     "imgs": [
+      [
+       "pv-kkomkkom-1400.webp",
+       358
+      ],
+      [
+       "pv-kkomkkom-detail-900.webp",
+       900
+      ],
+      [
+       "pv-kkomkkom-class-900.webp",
+       900
+      ]
+     ],
+     "robots": "noindex,nofollow",
+     "title": "꼼꼼하개 | 양산 물금 애견미용 · 반려견 마사지 · 보호자 원데이클래스",
+     "status": "지금 영업 중 · 19:00까지",
+     "kmong": 1,
+     "faith": 12,
+     "ext": 7,
+     "h1": 1
+    }
+   },
+   "interactions": {
+    "tabs": "3/3",
+    "chips": {
+     "date": 6,
+     "time": 1
+    },
+    "sheet_open": true,
+    "sheet_done": true,
+    "message": "[꼼꼼하개 예약 문의]\n문의: 전체미용\n희망: 12월 14일 (월) 18:00\n아이 크기: 소형견\n성함: 테스트\n연락처: 010-0000-0000",
+    "faq_open": true,
+    "toast": true
+   },
+   "errors": [],
+   "status_desk": 200,
+   "status_mob": 200
+  }
+ }
+}
