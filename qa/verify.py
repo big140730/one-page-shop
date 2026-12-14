@@ -22,7 +22,7 @@ REPORT = ROOT / "qa" / "live_report.json"
 SHOT_DIR = pathlib.Path(os.environ.get("SHOT_DIR", ROOT / "qa" / "shots")).resolve()
 SHOT_DIR.mkdir(parents=True, exist_ok=True)
 
-PREVIEWS = ["soricha", "obong", "hairkwang", "muet", "jasanamu", "dasal"]
+PREVIEWS = ["soricha", "obong", "hairkwang", "muet", "jasanamu", "dasal", "somad"]
 
 PAGES = [
     ("landing", "/", "index.html"),
@@ -36,7 +36,8 @@ ASSETS = ["/assets/og.png", "/assets/img/salon-hero-800.webp", "/assets/img/pila
           "/assets/img/cafe-hero-800.webp", "/sitemap.xml", "/robots.txt",
           "/google1dc6e9bbed2558d9.html", "/salon.html", "/cafe.html", "/pilates.html"] \
     + [f"/assets/img/pv-{k}-800.webp" for k in PREVIEWS] \
-    + [f"/assets/img/pv-{k}-detail-900.webp" for k in PREVIEWS]
+    + [f"/assets/img/pv-{k}-detail-900.webp" for k in PREVIEWS] \
+    + ["/assets/img/pv-somad-collection-900.webp"]
 
 CHECK_TIMEOUT = 30000
 
