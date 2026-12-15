@@ -451,34 +451,34 @@
    "status_desk": 200,
    "status_mob": 200
   },
-  "nailonnew": {
+  "hengbok": {
    "layouts": {
     "desk": {
      "scroll": [
       1280,
       1280
      ],
-     "height": 6260,
+     "height": 6325,
      "imgs": [
       [
-       "pv-nailonnew-1400.webp",
+       "pv-hengbok-1400.webp",
        520
       ],
       [
-       "pv-nailonnew-detail-900.webp",
+       "pv-hengbok-detail-900.webp",
        900
       ],
       [
-       "pv-nailonnew-detail-900.webp",
+       "pv-hengbok-detail-900.webp",
        900
       ]
      ],
      "robots": "noindex,nofollow",
-     "title": "네일온뉴 | 김해 삼방 1인 네일샵 · 시술 안내와 예약 방법 한 페이지",
-     "status": "1인샵 · 카카오채널 예약",
+     "title": "행복펫 애견미용실 | 김해 봉황동 1인 애견미용 · 예약과 미용 안내",
+     "status": "1인샵 · 100% 예약제",
      "kmong": 1,
      "faith": 10,
-     "ext": 6,
+     "ext": 7,
      "h1": 1
     },
     "mob": {
@@ -486,27 +486,27 @@
       390,
       390
      ],
-     "height": 8846,
+     "height": 8979,
      "imgs": [
       [
-       "pv-nailonnew-1400.webp",
+       "pv-hengbok-1400.webp",
        358
       ],
       [
-       "pv-nailonnew-detail-900.webp",
+       "pv-hengbok-detail-900.webp",
        900
       ],
       [
-       "pv-nailonnew-detail-900.webp",
+       "pv-hengbok-detail-900.webp",
        900
       ]
      ],
      "robots": "noindex,nofollow",
-     "title": "네일온뉴 | 김해 삼방 1인 네일샵 · 시술 안내와 예약 방법 한 페이지",
-     "status": "1인샵 · 카카오채널 예약",
+     "title": "행복펫 애견미용실 | 김해 봉황동 1인 애견미용 · 예약과 미용 안내",
+     "status": "1인샵 · 100% 예약제",
      "kmong": 1,
      "faith": 10,
-     "ext": 6,
+     "ext": 7,
      "h1": 1
     }
    },
@@ -518,7 +518,7 @@
     },
     "sheet_open": true,
     "sheet_done": true,
-    "message": "[네일온뉴 예약 문의]\n문의: 손젤 기본\n희망: 12월 15일 (화) 오전\n젤 상태: 타샵 젤 있음\n성함: 테스트\n연락처: 010-0000-0000",
+    "message": "[행복펫 애견미용실 예약 문의]\n문의: 목욕\n희망: 12월 15일 (화) 오전\n아이 크기: 소형 (7kg 미만)\n성함: 테스트\n연락처: 010-0000-0000",
     "faq_open": true,
     "toast": true
    },
