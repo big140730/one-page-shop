@@ -4,7 +4,7 @@ import re, sys, pathlib
 from html.parser import HTMLParser
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
-SLUGS = ["mikikim","simplitax","withgh","sanmaru","hahahoho","muleung","clumsycake","monkit","k2math","u2m1"]
+SLUGS = ["mikikim","simplitax","withgh","sanmaru","hahahoho","muleung","clumsycake","monkit","k2math","u2m1","skylight"]
 REQ_IDS = ["status", "status-text", "date-chips", "time-chips", "booking-summary",
            "open-sheet", "sheet", "sum-box", "book-form", "sheet-done", "done-msg",
            "copy-msg", "sms-link", "toast", "progress"]
