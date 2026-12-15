@@ -15,7 +15,7 @@ ROOT = pathlib.Path("/workspace/repos/one-page-shop")
 OUT = pathlib.Path(os.environ.get("SHOT_OUT", "/workspace/documents/hanjang_20261215/preview6_shots"))
 OUT.mkdir(parents=True, exist_ok=True)
 BASE = (sys.argv[1] if len(sys.argv) > 1 else "").rstrip("/")
-PAGES = ["tory", "firstsol", "blossom", "moong9", "dogcat"]
+PAGES = ["tory", "firstsol", "blossom", "moong9", "dogcat", "nailbetter", "nailonnew"]
 KILL = "*,*::before,*::after{transition:none!important;animation:none!important}[data-reveal]{opacity:1!important;transform:none!important}"
 
 
