@@ -1,0 +1,380 @@
+{
+ "base": "file",
+ "pages": {
+  "tory": {
+   "layouts": {
+    "desk": {
+     "scroll": [
+      1280,
+      1280
+     ],
+     "height": 6350,
+     "imgs": [
+      [
+       "pv-tory-1400.webp",
+       520
+      ],
+      [
+       "pv-tory-detail-900.webp",
+       900
+      ],
+      [
+       "pv-tory-detail-900.webp",
+       900
+      ]
+     ],
+     "robots": "noindex,nofollow",
+     "title": "토리네일 | 김해 삼방동 1인 네일샵 · 시술 안내와 예약 방법 한 페이지",
+     "status": "1인샵 · 네이버 예약",
+     "kmong": 1,
+     "faith": 10,
+     "ext": 7,
+     "h1": 1
+    },
+    "mob": {
+     "scroll": [
+      390,
+      390
+     ],
+     "height": 9130,
+     "imgs": [
+      [
+       "pv-tory-1400.webp",
+       358
+      ],
+      [
+       "pv-tory-detail-900.webp",
+       900
+      ],
+      [
+       "pv-tory-detail-900.webp",
+       900
+      ]
+     ],
+     "robots": "noindex,nofollow",
+     "title": "토리네일 | 김해 삼방동 1인 네일샵 · 시술 안내와 예약 방법 한 페이지",
+     "status": "1인샵 · 네이버 예약",
+     "kmong": 1,
+     "faith": 10,
+     "ext": 7,
+     "h1": 1
+    }
+   },
+   "interactions": {
+    "tabs": "3/3",
+    "chips": {
+     "date": 7,
+     "time": 3
+    },
+    "sheet_open": true,
+    "sheet_done": true,
+    "message": "[토리네일 예약 문의]\n문의: 손젤 기본\n희망: 12월 15일 (화) 오전\n젤 상태: 타샵 젤 있음\n성함: 테스트\n연락처: 010-0000-0000",
+    "faq_open": true,
+    "toast": true
+   },
+   "errors": [],
+   "status_desk": 200,
+   "status_mob": 200
+  },
+  "firstsol": {
+   "layouts": {
+    "desk": {
+     "scroll": [
+      1280,
+      1280
+     ],
+     "height": 6284,
+     "imgs": [
+      [
+       "pv-firstsol-1400.webp",
+       520
+      ],
+      [
+       "pv-firstsol-detail-900.webp",
+       900
+      ],
+      [
+       "pv-firstsol-detail-900.webp",
+       900
+      ]
+     ],
+     "robots": "noindex,nofollow",
+     "title": "퍼스트솔헤어 | 김해 율하 1인 미용실 · 열펌·뿌리볼륨 상담과 예약",
+     "status": "1인 운영 · 네이버 예약",
+     "kmong": 1,
+     "faith": 9,
+     "ext": 7,
+     "h1": 1
+    },
+    "mob": {
+     "scroll": [
+      390,
+      390
+     ],
+     "height": 8861,
+     "imgs": [
+      [
+       "pv-firstsol-1400.webp",
+       358
+      ],
+      [
+       "pv-firstsol-detail-900.webp",
+       900
+      ],
+      [
+       "pv-firstsol-detail-900.webp",
+       900
+      ]
+     ],
+     "robots": "noindex,nofollow",
+     "title": "퍼스트솔헤어 | 김해 율하 1인 미용실 · 열펌·뿌리볼륨 상담과 예약",
+     "status": "1인 운영 · 네이버 예약",
+     "kmong": 1,
+     "faith": 9,
+     "ext": 7,
+     "h1": 1
+    }
+   },
+   "interactions": {
+    "tabs": "3/3",
+    "chips": {
+     "date": 7,
+     "time": 3
+    },
+    "sheet_open": true,
+    "sheet_done": true,
+    "message": "[퍼스트솔헤어 예약 문의]\n문의: 레이어드컷\n희망: 12월 15일 (화) 오전\n모발 상태: 손상모\n성함: 테스트\n연락처: 010-0000-0000",
+    "faq_open": true,
+    "toast": true
+   },
+   "errors": [],
+   "status_desk": 200,
+   "status_mob": 200
+  },
+  "blossom": {
+   "layouts": {
+    "desk": {
+     "scroll": [
+      1280,
+      1280
+     ],
+     "height": 6325,
+     "imgs": [
+      [
+       "pv-blossom-1400.webp",
+       520
+      ],
+      [
+       "pv-blossom-detail-900.webp",
+       900
+      ],
+      [
+       "pv-blossom-detail-900.webp",
+       900
+      ]
+     ],
+     "robots": "noindex,nofollow",
+     "title": "블라썸헤어 양산 증산점 | 레이어드·브라운 컬러 1:1 상담과 예약",
+     "status": "1:1 상담 · 예약제",
+     "kmong": 1,
+     "faith": 9,
+     "ext": 7,
+     "h1": 1
+    },
+    "mob": {
+     "scroll": [
+      390,
+      390
+     ],
+     "height": 8857,
+     "imgs": [
+      [
+       "pv-blossom-1400.webp",
+       358
+      ],
+      [
+       "pv-blossom-detail-900.webp",
+       900
+      ],
+      [
+       "pv-blossom-detail-900.webp",
+       900
+      ]
+     ],
+     "robots": "noindex,nofollow",
+     "title": "블라썸헤어 양산 증산점 | 레이어드·브라운 컬러 1:1 상담과 예약",
+     "status": "1:1 상담 · 예약제",
+     "kmong": 1,
+     "faith": 9,
+     "ext": 7,
+     "h1": 1
+    }
+   },
+   "interactions": {
+    "tabs": "3/3",
+    "chips": {
+     "date": 7,
+     "time": 3
+    },
+    "sheet_open": true,
+    "sheet_done": true,
+    "message": "[블라썸헤어 예약 문의]\n문의: 레이어드컷\n희망: 12월 15일 (화) 오전\n모발 상태: 손상모\n성함: 테스트\n연락처: 010-0000-0000",
+    "faq_open": true,
+    "toast": true
+   },
+   "errors": [],
+   "status_desk": 200,
+   "status_mob": 200
+  },
+  "moong9": {
+   "layouts": {
+    "desk": {
+     "scroll": [
+      1280,
+      1280
+     ],
+     "height": 6394,
+     "imgs": [
+      [
+       "pv-moong9-1400.webp",
+       520
+      ],
+      [
+       "pv-moong9-detail-900.webp",
+       900
+      ],
+      [
+       "pv-moong9-detail-900.webp",
+       900
+      ]
+     ],
+     "robots": "noindex,nofollow",
+     "title": "뭉구점 비건베이커리 | 부산 전포 비건 디저트 · 메뉴와 영업시간",
+     "status": "지금 영업 중 · 19:30까지",
+     "kmong": 1,
+     "faith": 10,
+     "ext": 7,
+     "h1": 1
+    },
+    "mob": {
+     "scroll": [
+      390,
+      390
+     ],
+     "height": 9070,
+     "imgs": [
+      [
+       "pv-moong9-1400.webp",
+       358
+      ],
+      [
+       "pv-moong9-detail-900.webp",
+       900
+      ],
+      [
+       "pv-moong9-detail-900.webp",
+       900
+      ]
+     ],
+     "robots": "noindex,nofollow",
+     "title": "뭉구점 비건베이커리 | 부산 전포 비건 디저트 · 메뉴와 영업시간",
+     "status": "지금 영업 중 · 19:30까지",
+     "kmong": 1,
+     "faith": 10,
+     "ext": 7,
+     "h1": 1
+    }
+   },
+   "interactions": {
+    "tabs": "3/3",
+    "chips": {
+     "date": 6,
+     "time": 5
+    },
+    "sheet_open": true,
+    "sheet_done": true,
+    "message": "[뭉구점 비건베이커리 주문·문의]\n문의: 매장 방문 문의\n희망: 12월 15일 (화) 15:00\n수령 방법: 매장 방문\n성함: 테스트\n연락처: 010-0000-0000",
+    "faq_open": true,
+    "toast": true
+   },
+   "errors": [],
+   "status_desk": 200,
+   "status_mob": 200
+  },
+  "dogcat": {
+   "layouts": {
+    "desk": {
+     "scroll": [
+      1280,
+      1280
+     ],
+     "height": 6348,
+     "imgs": [
+      [
+       "pv-dogcat-1400.webp",
+       520
+      ],
+      [
+       "pv-dogcat-detail-900.webp",
+       900
+      ],
+      [
+       "pv-dogcat-detail-900.webp",
+       900
+      ]
+     ],
+     "robots": "noindex,nofollow",
+     "title": "댕냥이살롱 | 김해 율하 애견·고양이 미용 · 가위컷과 예약 안내",
+     "status": "1:1 케어 · 예약제",
+     "kmong": 1,
+     "faith": 10,
+     "ext": 7,
+     "h1": 1
+    },
+    "mob": {
+     "scroll": [
+      390,
+      390
+     ],
+     "height": 9130,
+     "imgs": [
+      [
+       "pv-dogcat-1400.webp",
+       358
+      ],
+      [
+       "pv-dogcat-detail-900.webp",
+       900
+      ],
+      [
+       "pv-dogcat-detail-900.webp",
+       900
+      ]
+     ],
+     "robots": "noindex,nofollow",
+     "title": "댕냥이살롱 | 김해 율하 애견·고양이 미용 · 가위컷과 예약 안내",
+     "status": "1:1 케어 · 예약제",
+     "kmong": 1,
+     "faith": 10,
+     "ext": 7,
+     "h1": 1
+    }
+   },
+   "interactions": {
+    "tabs": "3/3",
+    "chips": {
+     "date": 7,
+     "time": 3
+    },
+    "sheet_open": true,
+    "sheet_done": true,
+    "message": "[댕냥이살롱 예약 문의]\n문의: 목욕 + 전신 가위컷\n희망: 12월 15일 (화) 오전\n아이 크기: 소형 (7kg 미만)\n성함: 테스트\n연락처: 010-0000-0000",
+    "faq_open": true,
+    "toast": true
+   },
+   "errors": [],
+   "status_desk": 200,
+   "status_mob": 200
+  }
+ }
+}
