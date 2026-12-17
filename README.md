@@ -2,7 +2,7 @@
 
 동네 가게(미용실·필라테스·카페 등)를 위한 한 장짜리 홈페이지 제작 서비스의 판매 페이지와 제작 예시입니다.
 
-- 판매 페이지: https://big140730.github.io/one-page-shop/
+- 판매 페이지: https://hanjangpage.kr/
 - 예시: [미용실](demo/salon/) · [필라테스](demo/pilates/) · [카페](demo/cafe/)
 - 납품 전 자동 검사: `qa/check.py` → 결과 `qa/report.json`
 - 브라우저 실측(가로 스크롤·콘솔 오류·인터랙션·HTTP 200): `qa/verify.py` → 결과 `qa/live_report.json`
@@ -34,7 +34,7 @@ python3 qa/check.py
 
 # 브라우저 실측 — 라이브
 pip install playwright && playwright install chromium
-BASE_URL=https://big140730.github.io/one-page-shop python3 qa/verify.py
+BASE_URL=https://hanjangpage.kr python3 qa/verify.py
 
 # 브라우저 실측 — 로컬 파일
 SHOT_DIR=qa/shots python3 qa/verify.py

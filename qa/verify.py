@@ -9,7 +9,7 @@ qa/check.py 가 HTML을 정적으로 검사하는 것과 별개로, 실제 브�
 을 확인하고 qa/live_report.json 에 기록한다.
 
 사용법:
-  BASE_URL=https://big140730.github.io/one-page-shop python3 qa/verify.py
+  BASE_URL=https://hanjangpage.kr python3 qa/verify.py
   (BASE_URL 을 주지 않으면 로컬 파일(file://)로 검사)
 """
 import asyncio, json, os, pathlib, sys
