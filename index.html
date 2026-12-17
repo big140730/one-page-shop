@@ -284,8 +284,11 @@ section{position:relative;padding:clamp(60px,8vw,108px) 0}
 .case-frame img{display:block;width:100%;height:auto}
 .case-shot .phone{position:absolute;right:-8px;bottom:-26px;width:128px;border-radius:14px;overflow:hidden;border:1px solid rgba(251,242,238,.3);box-shadow:0 28px 48px -26px rgba(0,0,0,.92)}
 .case-shot .phone img{display:block;width:100%;height:auto}
-.case-badge{position:absolute;left:-10px;top:20px;z-index:3;background:var(--accent);color:#fff;font-size:11.5px;font-weight:800;letter-spacing:.05em;padding:8px 13px;border-radius:999px;box-shadow:0 16px 30px -18px rgba(0,0,0,.8)}
-@media(max-width:900px){.case-grid{grid-template-columns:1fr;gap:26px}.case-shot .phone{width:100px;right:0;bottom:-18px}.case-badge{left:0;top:-12px}}
+.case-badge{display:inline-flex;align-items:center;gap:7px;margin-bottom:14px;background:var(--accent);color:#fff;font-size:11.5px;font-weight:800;letter-spacing:.05em;padding:8px 13px;border-radius:999px;box-shadow:0 16px 30px -18px rgba(0,0,0,.55)}
+.case-cap{display:flex;align-items:center;gap:13px;margin-top:16px;font-size:12.5px;line-height:1.55;color:rgba(247,243,235,.72)}
+.case-cap .mthumb{width:44px;flex:0 0 44px;border-radius:7px;overflow:hidden;border:1px solid rgba(251,242,238,.28);display:block}
+.case-cap .mthumb img{display:block;width:100%;height:auto}
+@media(max-width:900px){.case-grid{grid-template-columns:1fr;gap:26px}}
 @media(max-width:880px){.work-grid{grid-template-columns:1fr}}
 /* quote */
 .quote{background:linear-gradient(180deg,var(--paper) 0%,var(--paper-2) 100%);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -586,12 +589,15 @@ body::after{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opac
         </div>
       </div>
       <div class="case-shot" data-reveal data-delay="1">
-        <span class="case-badge">유료 납품 1호</span>
+        <span class="case-badge">유료 납품 1호 · 2026. 12. 17.</span>
         <div class="case-frame">
           <div class="bar"><i></i><i></i><i></i><span>big140730.github.io/one-page-shop/mggym/</span></div>
           <img src="assets/img/case-mggym-desktop-1400.webp" srcset="assets/img/case-mggym-desktop-640.webp 640w, assets/img/case-mggym-desktop-900.webp 900w, assets/img/case-mggym-desktop-1400.webp 1280w" sizes="(max-width:900px) 92vw, 600px" width="1280" height="820" loading="lazy" alt="미래가그려짐 PT&헬스 봉천역점 납품 페이지의 첫 화면">
         </div>
-        <div class="phone"><img src="assets/img/case-mggym-mobile-390.webp" width="390" height="820" loading="lazy" alt="같은 페이지의 휴대폰 화면"></div>
+        <div class="case-cap">
+          <span class="mthumb"><img src="assets/img/case-mggym-mobile-390.webp" width="390" height="820" loading="lazy" alt="같은 페이지의 휴대폰 화면"></span>
+          <span>휴대폰에서도 같은 한 장 — 아래 고정 버튼으로 전화·무료체험 신청이 바로 됩니다.</span>
+        </div>
       </div>
     </div>
   </section>
