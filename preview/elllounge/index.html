@@ -97,7 +97,7 @@ body.lang-en .strip span{font-size:13px}
   <div class="wrap nav">
     <a class="brand" href="#top" aria-label="엘 라운지 스파 &amp;amp; 호텔 처음으로">
       <span class="b-mark" aria-hidden="true">L</span>
-      <span class="b-txt" data-en="ELL Lounge Spa &amp;amp; Hotel · Nha Trang">엘 라운지 스파 &amp; 호텔<small>NHA TRANG · STAY · SPA · NAIL</small></span>
+      <span class="b-txt"><span data-en="ELL Lounge Spa &amp;amp; Hotel · Nha Trang">엘 라운지 스파 &amp; 호텔</span><small>NHA TRANG · STAY · SPA · NAIL</small></span>
     </a>
     <nav class="nav-links" aria-label="주요 메뉴">
       <a href="#about" data-en="About">소개</a>
@@ -118,7 +118,7 @@ body.lang-en .strip span{font-size:13px}
   <section class="hero" id="top">
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <span class="status" id="status"><i aria-hidden="true"></i><span id="status-text" data-en="Check-in 14:00 · spa &amp;amp; nails by KakaoTalk">체크인 14:00 · 스파·네일은 카카오톡 문의</span></span>
+        <span class="status" id="status"><i aria-hidden="true"></i><span id="status-text" data-en="Check-in 14:00 · spa &amp;amp; nails by KakaoTalk" data-status-ko="체크인 14:00 · 스파·네일은 카카오톡 문의">체크인 14:00 · 스파·네일은 카카오톡 문의</span></span>
         <h1 data-en="Stay, spa and nails&lt;br&gt;&lt;em&gt;in one building&lt;/em&gt;">숙소와 스파와 네일을<br><em>한 건물에서</em></h1>
         <p class="lead" data-en="114 Hùng Vương, Nha Trang — a lounge, restaurant, half-day rooms, massage and nails in one building. Check-in is at 14:00.">나트랑 114 Hùng Vương. 라운지·식당·하프호텔(0.5박)·마사지·네일이 한곳에 있는 복합 공간입니다. 체크인은 14:00입니다.</p>
         <div class="actions">
@@ -215,6 +215,7 @@ body.lang-en .strip span{font-size:13px}
         <div class="field">
           <label id="time-label" data-en="Preferred time">희망 시간</label>
           <div class="chips" id="time-chips" role="group" aria-labelledby="time-label"></div>
+          <p class="chip-note" data-en="Times are local time in Vietnam (GMT+7).">시간은 매장 현지 시간(베트남, GMT+7) 기준입니다.</p>
         </div>
         <div class="summary-line" id="booking-summary" aria-live="polite"></div>
         <button class="btn btn-primary" type="button" id="open-sheet" data-en="Create the message">이 내용으로 문의 문장 만들기</button>
@@ -276,7 +277,7 @@ body.lang-en .strip span{font-size:13px}
   <div class="wrap">
     <div class="foot-top">
       <div>
-        <div class="foot-brand">엘 라운지 스파 &amp; 호텔 · NHA TRANG · STAY · SPA · NAIL</div>
+        <div class="foot-brand" data-en="ELL Lounge Spa &amp;amp; Hotel · Nha Trang">엘 라운지 스파 &amp; 호텔 · NHA TRANG · STAY · SPA · NAIL</div>
         <p style="margin-top:6px" data-en="114 Hùng Vương, Nha Trang · +84 258 3525 448">114 Hùng Vương, Nha Trang · +84 258 3525 448</p>
       </div>
       <a href="#top" data-en="Back to top">맨 위로</a>
@@ -408,6 +409,23 @@ body.lang-en .strip span{font-size:13px}
   }
   var en = false;
   btn.addEventListener('click', function(){ en = !en; apply(en); });
+
+  /* 상태 칩은 매장 현지 시간과 무관하게 고정 문구 사용 */
+  var stt = document.getElementById('status-text');
+  if(stt && stt.dataset.statusKo){
+    stt.textContent = stt.dataset.statusKo;
+    var se = document.getElementById('status');
+    if(se){ se.classList.remove('closed'); se.classList.add('neutral'); }
+  }
+  /* 오늘 남은 시간이 없으면 다음 날짜를 자동 선택 */
+  window.setTimeout(function(){
+    var chips = document.querySelectorAll('#time-chips .chip');
+    var avail = document.querySelectorAll('#time-chips .chip:not([disabled])');
+    if(chips.length && !avail.length){
+      var ds = document.querySelectorAll('#date-chips .chip:not([disabled])');
+      if(ds[1]) ds[1].click();
+    }
+  }, 140);
   var obs = new MutationObserver(function(){ if(en) localizeNode(document, true); });
   ['booking-summary','date-chips'].forEach(function(id){
     var el = document.getElementById(id);
