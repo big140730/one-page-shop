@@ -105,4 +105,14 @@
     <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
   </url>
+  <url>
+    <loc>https://hanjangpage.kr/terms/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://hanjangpage.kr/privacy/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.3</priority>
+  </url>
 </urlset>

@@ -69,6 +69,11 @@ th{background:var(--paper-2);font-size:12.5px;letter-spacing:.02em}
 @media(max-width:700px){.related{grid-template-columns:1fr}}
 footer{padding:34px 0 54px;border-top:1px solid var(--line);font-size:12.5px;color:var(--soft);margin-top:40px}
 footer a{text-decoration:none;border-bottom:1px solid var(--line)}
+.biz{margin-top:14px;padding-top:12px;border-top:1px solid rgba(23,19,15,.08);font-size:11.5px;line-height:1.85;color:#8a8075}
+.biz p{margin:0}
+.biz b{color:var(--soft);font-weight:700}
+.biz a{color:#8a8075;border-bottom:1px solid rgba(23,19,15,.08)}
+.biz a:hover{color:var(--ink);border-color:var(--ink)}
 .list-page .card{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:14px 0}
 .list-page .card h2{font-size:20px;border:0;padding:0;margin:0 0 6px}
 .list-page .card p{font-size:14px;color:var(--soft);margin:0}
