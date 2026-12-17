@@ -13,10 +13,10 @@
 - 판매 페이지: https://kmong.com/gig/913871
 - 문의: big140730@gmail.com
 
-## 무료 가이드 12편 (소상공인이 직접 하는 가게 홍보)
+## 무료 가이드 13편 (소상공인이 직접 하는 가게 홍보)
 
 - 가이드 목록: https://hanjangpage.kr/guide/
-- 네이버 플레이스에 홈페이지 링크 넣는 법: https://hanjangpage.kr/guide/naver-place-homepage-link/
+- 네이버 플레이스에 홈페이지 링크 넣는 법 + 예약 전환율 높이는 3가지: https://hanjangpage.kr/guide/naver-place-homepage-link/
 - 가게 홈페이지 없이 손님 부르는 법 5가지: https://hanjangpage.kr/guide/no-website-promotion/
 - 미용실·카페 메뉴판 QR코드 만들기: https://hanjangpage.kr/guide/menu-qr-code/
 - 가게 홈페이지 비용·견적 확인법: https://hanjangpage.kr/guide/homepage-cost/
@@ -28,8 +28,15 @@
 - 공방·원데이클래스 홈페이지 (클래스·재료비·완성품): https://hanjangpage.kr/guide/craft-workshop-homepage/
 - 피부관리실·왁싱샵 홈페이지 (시술표·예약·첫 방문): https://hanjangpage.kr/guide/skin-care-homepage/
 - 학원·교습소 홈페이지 (교습비·시간표·상담): https://hanjangpage.kr/guide/academy-homepage/
+- 네이버 블로그·인스타만 있을 때 손님이 이탈하는 이유 (원페이지 비교): https://hanjangpage.kr/guide/one-page-vs-blog/
 
 ## 업종별로 자주 받는 질문
+
+### 납품한 사례가 있나요?
+있습니다. 서울 관악구 봉천역의 미래가그려짐 PT&헬스 봉천역점 — https://hanjangpage.kr/mggym/ (체형교정·통증 PT, 가격표·운영시간·무료체험 신청·오시기 길·FAQ를 한 화면에). 검색등록 포함 옵션으로 납품했습니다.
+
+### 블로그·인스타가 있는데 홈페이지가 필요한가요?
+역할이 다릅니다. 블로그·인스타는 발견(유입)에, 한 장과 페이지는 확인·결정(가격·시간·예약)에 강합니다. 블로그를 그만두라는 것이 아니라 프로필·블로그 첫 화면 링크를 페이지 한 곳으로 모으는 것이 권장 방식입니다. 자세한 비교는 https://hanjangpage.kr/guide/one-page-vs-blog/ 에 있습니다.
 
 ### 가게 홈페이지는 얼마가 적당한가요?
 한장은 베이직 39,000원(부가세 포함)에 한 장짜리 페이지를 만듭니다. 월 이용료가 없고, 시안을 먼저 보고 결정합니다. 여러 장짜리 사이트·예약 시스템 연동·다국어는 범위가 다르므로 별도로 안내합니다.
