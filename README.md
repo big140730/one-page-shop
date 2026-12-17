@@ -26,6 +26,7 @@
 | `qa/check.py` | 12개 항목 정적 검사 스크립트 (외부 라이브러리 없음) |
 | `qa/report.json` | 예시 3종 정적 검사 결과 |
 | `qa/verify.py` | Playwright 실측 검증 (390/1280 가로 스크롤, 콘솔 오류, 인터랙션, HTTP 상태) |
+| `qa/v390.html` | 390px 뷰포트 검사용 화면 — `?h=높이&scroll=위치&src=주소` 로 모바일 폭(390px)에서 라이브 페이지를 iframe으로 띄워 확인 (noindex) |
 | `assets/img/` | 예시 페이지용 이미지 (직접 생성 → WebP, 800/1400px) |
 | `assets/og.png` | 공유 미리보기 이미지 (1200×630, 직접 제작) |
 
