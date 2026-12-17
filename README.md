@@ -20,6 +20,7 @@
 | `guide/` | 소상공인 검색 유입 가이드 12편 + 목록 (`style.css` 공용) — 업종별: 네일샵·필라테스·카페·애견미용·미용실·공방·피부관리실·학원 |
 | `sitemap.xml` · `robots.txt` · `llms.txt` | 검색엔진·AI 검색용 (preview/는 robots에서 차단, llms.txt에 서비스·가이드 요약) |
 | `terms/` · `privacy/` | 이용약관 · 개인정보처리방침 (전자상거래법 제10조·제13조 표시, PG 심사용). 스타일은 `assets/legal.css` 공용 |
+| `assets/payapp.js` | 페이앱(PayApp) 직접결제 스위치 — 아래 「페이앱 직접결제 켜기」 참고 |
 | `7cd68c3b13792b4fc22fa8776817f31b.txt` | IndexNow 키 파일 (네이버·Bing에 변경 URL 통보) |
 | `qa/check.py` | 12개 항목 정적 검사 스크립트 (외부 라이브러리 없음) |
 | `qa/report.json` | 예시 3종 정적 검사 결과 |
@@ -42,6 +43,18 @@ SHOT_DIR=qa/shots python3 qa/verify.py
 ```
 
 `verify.py`는 메인·예시 3종·가이드·맞춤 시안을 390px/1280px로 열어 가로 스크롤·콘솔 오류·깨진 이미지를 확인하고, 업종 전환·검색 시뮬레이터·견적 계산·메뉴 필터·예약 시트·맞춤 시안 문의 시트/필터/주소 복사를 실제로 클릭해 검증합니다. 결과는 `qa/live_report.json`에 남습니다. 시안 3차 4곳은 `qa/verify_previews4.py`(결과 `qa/preview4_report.json`), 5차 3곳(칠링네일·네일무다·꼼꼼하개)은 `qa/verify_previews5.py`(결과 `qa/preview5_report.json`)로 따로 검증합니다.
+
+## 페이앱(PayApp) 직접결제 켜기
+
+`assets/payapp.js` 맨 위 두 곳만 고치면 됩니다.
+
+1. `PAYAPP_LIVE: false` → `true`
+2. `PAYAPP_LINKS` 의 `basic` · `standard` · `premium` 칸에 페이앱에서 받은 결제 링크(`https://`)를 붙여넣기
+
+- 기본값은 `false` 이고 링크가 비어 있어, 지금 라이브에는 결제 버튼이 **전혀 나오지 않습니다**(블록이 `hidden` 상태).
+- 켜면 가격 섹션에 「카드·간편결제로 바로 주문」 블록과 베이직 39,000원 · 스탠다드 69,000원 · 프리미엄 119,000원 버튼, 이용약관(`terms/`)·개인정보처리방침(`privacy/`) 동의 체크가 나옵니다. 동의 전에는 버튼을 눌러도 결제 페이지로 넘어가지 않습니다.
+- 링크가 비어 있는 상품만 버튼에서 빠지고, 셋 다 비면 블록 전체가 숨습니다. 크몽 동선(가격 카드 CTA · `kpay` 블록)은 그대로 유지됩니다.
+- 검증: `tmp/payapp_test/payapp_test.py` 패턴(꺼짐·켜짐 두 상태를 각각 렌더링)으로 콘솔 오류 0 · 가로 스크롤 0 · 동의 게이트 동작을 확인했습니다(2026-12-18).
 
 ## 원칙
 
