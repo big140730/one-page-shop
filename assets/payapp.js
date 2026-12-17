@@ -11,11 +11,11 @@
  * - https 주소만 결제 링크로 인정합니다.
  */
 window.HANJANG_PAYAPP = {
-  PAYAPP_LIVE: false,
+  PAYAPP_LIVE: true,
   PAYAPP_LINKS: {
-    basic: "",      /* 베이직 39,000원 — 페이앱 결제 링크 */
-    standard: "",   /* 스탠다드 69,000원 — 페이앱 결제 링크 */
-    premium: ""     /* 프리미엄 119,000원 — 페이앱 결제 링크 */
+    basic: "https://www.payapp.kr/L/z4qeR9",      /* 베이직 39,000원 — 페이앱 결제 링크 */
+    standard: "https://www.payapp.kr/L/z4qeSF",   /* 스탠다드 69,000원 — 페이앱 결제 링크 */
+    premium: "https://www.payapp.kr/L/z4qeTD"     /* 프리미엄 119,000원 — 페이앱 결제 링크 */
   }
 };
 
