@@ -1,7 +1,31 @@
 User-agent: *
 Allow: /
 
+# 생성형 AI 검색·답변 크롤러 허용 (GEO/AEO)
+# llms.txt: https://big140730.github.io/one-page-shop/llms.txt
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: Bingbot
+User-agent: Yeti
+User-agent: Daumoa
+User-agent: Meta-ExternalAgent
+User-agent: cohere-ai
+User-agent: Amazonbot
+Allow: /
+
 # 실제 매장 맞춤 시안(preview/)은 해당 매장의 공개 정보로 만든 예시 페이지라 검색에 올리지 않습니다.
 Disallow: /preview/
 
 Sitemap: https://big140730.github.io/one-page-shop/sitemap.xml
+
+# IndexNow (네이버·Bing 등 페이지 갱신 통보) 키 파일
+# https://big140730.github.io/one-page-shop/7cd68c3b13792b4fc22fa8776817f31b.txt
