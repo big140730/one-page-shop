@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>한장 · 390px 뷰포트 검사</title>
+<style>
+  html,body{margin:0;background:#d9d4ca;font:13px/1.5 system-ui,sans-serif;color:#333}
+  .bar{padding:6px 10px;background:#fffdf7;border-bottom:1px solid #cfc7b9}
+  iframe{display:block;width:390px;height:900px;border:0;background:#fff;margin:0 auto}
+</style>
+</head>
+<body>
+<div class="bar">한장 390px 뷰포트 검사용 화면 — 주소 뒤에 <code>?h=900&amp;scroll=0&amp;src=/</code> (높이·스크롤 위치·대상 주소)</div>
+<iframe id="frame" src="/" title="한장 390px 미리보기"></iframe>
+<script>
+(function(){
+  var q = new URLSearchParams(location.search);
+  var f = document.getElementById('frame');
+  if (q.get('src')) f.src = q.get('src');
+  if (q.get('h')) f.style.height = Math.max(200, parseInt(q.get('h'), 10) || 900) + 'px';
+  if (q.get('scroll')){
+    var y = parseInt(q.get('scroll'), 10) || 0;
+    f.addEventListener('load', function(){ try { f.contentWindow.scrollTo(0, y); } catch(e){} });
+  }
+})();
+</script>
+</body>
+</html>

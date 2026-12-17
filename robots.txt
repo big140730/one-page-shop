@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
+# 검사용 화면(qa/)은 검색에 올리지 않습니다.
+Disallow: /qa/
 
 # 생성형 AI 검색·답변 크롤러 허용 (GEO/AEO)
 # llms.txt: https://hanjangpage.kr/llms.txt
