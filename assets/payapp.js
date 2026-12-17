@@ -57,16 +57,21 @@ window.HANJANG_PAYAPP = {
     if (!usable) return;
 
     var agree = document.getElementById("payapp-agree");
+    var agreeLabel = document.getElementById("payapp-agree-label");
     var hint = document.getElementById("payapp-hint");
     var ready = box.querySelectorAll("[data-payapp][data-ready]");
 
+    /* 동의 전에도 결제 버튼은 살아 있는 모습 그대로 둔다.
+       (죽은 회색 버튼은 누를 수 있는지조차 판단되지 않아 전환을 막는다.)
+       누르는 순간에만 약관 체크박스를 강조하고 안내한다. */
     function syncGate() {
       var on = !!(agree && agree.checked);
       Array.prototype.forEach.call(ready, function (btn) {
-        btn.classList.toggle("is-off", !on);
-        btn.setAttribute("aria-disabled", on ? "false" : "true");
+        if (on) btn.removeAttribute("data-gated");
+        else btn.setAttribute("data-gated", "1");
       });
       if (on && hint) { hint.hidden = true; hint.textContent = ""; }
+      if (on && agreeLabel) agreeLabel.classList.remove("is-alert");
     }
 
     box.addEventListener("click", function (e) {
@@ -75,10 +80,14 @@ window.HANJANG_PAYAPP = {
       if (agree && !agree.checked) {
         e.preventDefault();
         if (hint) {
-          hint.textContent = "결제를 진행하려면 아래 ‘이용약관·개인정보처리방침 동의’에 먼저 체크해 주세요.";
+          hint.textContent = "먼저 위 약관 동의에 체크해 주세요.";
           hint.hidden = false;
         }
-        agree.focus();
+        if (agreeLabel) {
+          agreeLabel.classList.add("is-alert");
+          agreeLabel.scrollIntoView({ block: "center", behavior: "smooth" });
+        }
+        try { agree.focus({ preventScroll: true }); } catch (err) { agree.focus(); }
       }
     });
 

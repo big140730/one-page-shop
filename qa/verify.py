@@ -34,7 +34,8 @@ PAGES = [
 
 ASSETS = ["/assets/og.png", "/assets/img/salon-hero-800.webp", "/assets/img/pilates-hero-800.webp",
           "/assets/img/cafe-hero-800.webp", "/sitemap.xml", "/robots.txt",
-          "/google1dc6e9bbed2558d9.html", "/salon.html", "/cafe.html", "/pilates.html"] \
+          "/google1dc6e9bbed2558d9.html", "/salon.html", "/cafe.html", "/pilates.html",
+          "/salon/", "/pilates/", "/cafe/"] \
     + [f"/assets/img/pv-{k}-800.webp" for k in PREVIEWS] \
     + [f"/assets/img/pv-{k}-detail-900.webp" for k in PREVIEWS] \
     + ["/assets/img/pv-somad-collection-900.webp"]
@@ -124,7 +125,7 @@ async def run():
             await land.wait_for_timeout(350)
             web = (await land.text_content('#place-web')).strip()
             vis = await land.is_visible('#serp-organic')
-            ok("메인: 검색 시뮬레이터(구글·적용 후)", 'hanjang.site' in web and vis, web)
+            ok("메인: 검색 시뮬레이터(구글·적용 후)", 'hanjangpage.kr/salon' in web and vis, web)
 
             for box in ['#opt-search', '#opt-booking', '#opt-global']:
                 if await land.is_checked(box):

@@ -101,6 +101,8 @@ header.scrolled{box-shadow:0 12px 30px -28px rgba(22,18,14,.8);background:rgba(2
 .hero h1 em{font-style:normal;white-space:nowrap;color:var(--accent);text-decoration:underline;text-decoration-color:rgba(194,71,42,.32);text-decoration-thickness:.075em;text-underline-offset:.12em;text-decoration-skip-ink:none}
 .hero .lead{max-width:34em}
 .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+/* 모바일에서도 핵심 2개 CTA가 한 줄에 서도록 */
+@media(max-width:560px){.hero-actions{display:grid;grid-template-columns:1fr auto;gap:8px;margin-top:26px}.hero-actions .btn{min-height:52px;padding:0 14px;font-size:13.5px;letter-spacing:-.03em}}
 .hero-proof{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin-top:20px;font-size:12.5px;color:var(--muted)}
 .hero-proof span{display:inline-flex;align-items:center;gap:7px}
 .hero-proof i{width:5px;height:5px;border-radius:50%;background:var(--accent);display:inline-block}
@@ -147,7 +149,7 @@ header.scrolled{box-shadow:0 12px 30px -28px rgba(22,18,14,.8);background:rgba(2
 .trust span{display:block;margin-top:7px;font-size:12.5px;color:var(--muted);letter-spacing:.01em}
 @media(max-width:760px){.trust ul{grid-template-columns:1fr 1fr}.trust li:nth-child(2){border-right:0}.trust li:nth-child(-n+2){border-bottom:1px solid var(--line-2)}.trust li:nth-child(3){border-bottom:0}}
 /* sections */
-section{position:relative;padding:clamp(60px,8vw,108px) 0}
+section{position:relative;padding:clamp(50px,6.6vw,94px) 0}
 .sec-head{max-width:760px;margin-bottom:clamp(30px,4vw,54px)}
 .sec-head h2{margin:18px 0 16px}
 .sec-head .lead{max-width:44em}
@@ -277,17 +279,20 @@ section{position:relative;padding:clamp(60px,8vw,108px) 0}
 .case-cta .btn-ghost{border-color:rgba(251,242,238,.34);color:#f7f3eb}
 .case-cta .btn-ghost:hover{border-color:rgba(251,242,238,.72)}
 .case-shot{position:relative}
+.case-view{position:relative}
 .case-frame{position:relative;border-radius:14px;overflow:hidden;border:1px solid rgba(251,242,238,.22);box-shadow:0 46px 86px -46px rgba(0,0,0,.85);background:#0f1a14}
 .case-frame .bar{display:flex;align-items:center;gap:6px;padding:9px 12px;background:#24392d}
 .case-frame .bar i{display:block;width:8px;height:8px;border-radius:50%;background:rgba(251,242,238,.32)}
 .case-frame .bar span{margin-left:8px;font-size:11px;color:rgba(251,242,238,.62);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .case-frame img{display:block;width:100%;height:auto}
-.case-shot .phone{position:absolute;right:-8px;bottom:-26px;width:128px;border-radius:14px;overflow:hidden;border:1px solid rgba(251,242,238,.3);box-shadow:0 28px 48px -26px rgba(0,0,0,.92)}
-.case-shot .phone img{display:block;width:100%;height:auto}
+/* 데스크톱 화면 우측 하단에 겹쳐 올리는 휴대폰 (납품 1호) */
+.case-view .phone{position:absolute;right:-18px;bottom:-30px;width:clamp(104px,21%,138px);padding:4px;border-radius:22px;background:#0b1410;border:1px solid rgba(251,242,238,.45);box-shadow:0 42px 70px -26px rgba(0,0,0,.95),0 16px 26px -18px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.07) inset;overflow:hidden;z-index:3}
+.case-view .phone img{display:block;width:100%;height:auto;border-radius:18px}
+@media(max-width:560px){.case-view .phone{right:-6px;bottom:-16px;width:25%;padding:3px;border-radius:16px}.case-view .phone img{border-radius:13px}}
 .case-badge{display:inline-flex;align-items:center;gap:7px;margin-bottom:14px;background:var(--accent);color:#fff;font-size:11.5px;font-weight:800;letter-spacing:.05em;padding:8px 13px;border-radius:999px;box-shadow:0 16px 30px -18px rgba(0,0,0,.55)}
-.case-cap{display:flex;align-items:center;gap:13px;margin-top:16px;font-size:12.5px;line-height:1.55;color:rgba(247,243,235,.72)}
-.case-cap .mthumb{width:44px;flex:0 0 44px;border-radius:7px;overflow:hidden;border:1px solid rgba(251,242,238,.28);display:block}
-.case-cap .mthumb img{display:block;width:100%;height:auto}
+.case-cap{display:flex;align-items:flex-start;gap:9px;margin-top:46px;font-size:12.5px;line-height:1.55;color:rgba(247,243,235,.72);max-width:34em}
+.case-cap::before{content:"";flex:none;width:6px;height:6px;margin-top:6px;border-radius:50%;background:rgba(232,180,158,.9)}
+@media(max-width:560px){.case-cap{margin-top:34px;font-size:11.8px}}
 @media(max-width:900px){.case-grid{grid-template-columns:1fr;gap:26px}}
 @media(max-width:880px){.work-grid{grid-template-columns:1fr}}
 /* quote */
@@ -325,12 +330,12 @@ section{position:relative;padding:clamp(60px,8vw,108px) 0}
 /* included */
 .inc-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(26px,4vw,56px);align-items:start}
 .inclist{display:grid;grid-template-columns:1fr 1fr;gap:0 32px}
-.inclist li{padding:14px 0;border-bottom:1px solid var(--line);font-size:14.5px;display:flex;gap:10px;align-items:flex-start;line-height:1.6}
+.inclist li{padding:11px 0;border-bottom:1px solid var(--line);font-size:14px;display:flex;gap:10px;align-items:flex-start;line-height:1.55}
 .inclist li i{color:var(--forest);font-style:normal;font-weight:900;line-height:1.6;font-size:12px}
-.notbox{background:var(--ink);color:#f7f3eb;border-radius:var(--r-lg);padding:30px 28px}
+.notbox{background:var(--ink);color:#f7f3eb;border-radius:var(--r-lg);padding:24px 22px}
 .notbox h3{color:#fff;font-size:17px;margin-bottom:8px}
 .notbox ul{margin-top:12px}
-.notbox li{border-bottom:1px solid rgba(247,243,235,.14);color:rgba(247,243,235,.78);font-size:14px;padding:12px 0;display:flex;gap:10px;line-height:1.6}
+.notbox li{border-bottom:1px solid rgba(247,243,235,.14);color:rgba(247,243,235,.78);font-size:13.5px;padding:10px 0;display:flex;gap:10px;line-height:1.55}
 .notbox li:last-child{border-bottom:0}
 .notbox li i{color:#e0a08c;font-style:normal;font-size:12px;line-height:1.7}
 @media(max-width:900px){.inc-grid{grid-template-columns:1fr}.inclist{grid-template-columns:1fr}}
@@ -340,7 +345,7 @@ section{position:relative;padding:clamp(60px,8vw,108px) 0}
 .checks .lead{color:rgba(238,243,238,.72)}
 .checks-table{border:1px solid rgba(255,255,255,.16);border-radius:18px;overflow:hidden;background:rgba(255,255,255,.04)}
 .checks table{width:100%;border-collapse:collapse;font-size:14px}
-.checks th,.checks td{text-align:left;padding:14px 18px;border-bottom:1px solid rgba(255,255,255,.1);vertical-align:top}
+.checks th,.checks td{text-align:left;padding:12px 16px;border-bottom:1px solid rgba(255,255,255,.1);vertical-align:top}
 .checks thead th{font-size:11px;letter-spacing:.12em;color:rgba(238,243,238,.55);font-weight:800;text-transform:uppercase}
 .checks tbody tr:last-child td{border-bottom:0}
 .checks td:first-child{width:34%;font-weight:700;color:#fff}
@@ -348,7 +353,7 @@ section{position:relative;padding:clamp(60px,8vw,108px) 0}
 .checks td .val{color:#bfe3cd;font-weight:800;font-variant-numeric:tabular-nums}
 .checks-foot{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;margin-top:20px;font-size:12.5px;color:rgba(238,243,238,.6)}
 .checks-foot a{color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.35);padding-bottom:2px}
-@media(max-width:640px){.checks td:nth-child(2){display:none}.checks td:first-child{width:auto}.checks th:nth-child(2){display:none}}
+@media(max-width:640px){.checks td:nth-child(2){display:none}.checks td:first-child{width:auto}.checks th:nth-child(2){display:none}.checks th,.checks td{padding:11px 13px}}
 /* price */
 .price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
 .tier{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:32px 26px 30px;display:flex;flex-direction:column;position:relative}
@@ -366,10 +371,10 @@ section{position:relative;padding:clamp(60px,8vw,108px) 0}
 .tier li:last-child{border-bottom:0}
 .tier li::before{content:"✓";position:absolute;left:0;color:var(--forest);font-weight:900;font-size:11px;top:11px}
 .tier .btn{width:100%}
-.offer{display:grid;grid-template-columns:auto 1fr;gap:6px 20px;align-items:start;margin:0 0 26px;padding:22px 26px;background:rgba(194,71,42,.055);border:1px solid rgba(194,71,42,.26);border-radius:18px;font-size:14.5px;line-height:1.72}
+.offer{display:grid;grid-template-columns:auto 1fr;gap:6px 20px;align-items:start;margin:0 0 20px;padding:20px 24px;background:rgba(194,71,42,.055);border:1px solid rgba(194,71,42,.26);border-radius:18px;font-size:14.5px;line-height:1.7}
 .offer b{white-space:nowrap;font-size:17px;letter-spacing:-.02em;display:block}
 .offer .lbl{font-family:var(--serif);font-size:12px;letter-spacing:.2em;color:var(--accent);display:block;margin-bottom:4px}
-.price-foot{margin-top:22px;font-size:12.5px;color:var(--muted);max-width:860px;line-height:1.75}
+.price-foot{margin-top:16px;font-size:12.5px;color:var(--muted);max-width:860px;line-height:1.7}
 .topbar-link{color:inherit;text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(244,239,230,.5)}
 .topbar-link:hover{text-decoration-color:rgba(244,239,230,.9)}
 .kpay{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 30px;margin-top:26px;padding:26px 30px;background:var(--forest);color:#f4efe4;border-radius:20px;box-shadow:0 24px 50px -34px rgba(20,47,36,.75)}
@@ -382,7 +387,7 @@ section{position:relative;padding:clamp(60px,8vw,108px) 0}
 .kpay .btn-accent{background:var(--accent-2);color:#fff}
 @media (max-width:620px){.kpay{padding:22px 20px}.kpay .btn{width:100%}}
 /* payapp — 카드·간편결제 직접결제. assets/payapp.js 의 PAYAPP_LIVE 가 켤 때만 보임 */
-.payapp{margin-top:26px;padding:26px 30px;border:1px solid rgba(194,71,42,.3);background:rgba(194,71,42,.05);border-radius:20px}
+.payapp{margin-top:20px;padding:24px 28px;border:1px solid rgba(194,71,42,.3);background:rgba(194,71,42,.05);border-radius:20px}
 .payapp[hidden]{display:none}
 .payapp .lbl{font-family:var(--serif);font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);display:block;margin-bottom:7px}
 .payapp h3{font-size:20px;letter-spacing:-.025em}
@@ -394,8 +399,10 @@ section{position:relative;padding:clamp(60px,8vw,108px) 0}
 .payapp-btn em{font-style:normal;font-size:12px;color:rgba(247,243,235,.72)}
 .payapp-btn:hover{transform:translateY(-1px);box-shadow:0 16px 30px -22px rgba(22,18,14,.9);background:var(--forest)}
 .payapp-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-.payapp-btn.is-off{opacity:.45}
-.payapp-agree{display:flex;align-items:flex-start;gap:9px;margin-top:15px;font-size:12.5px;color:var(--ink-2);line-height:1.65;cursor:pointer}
+.payapp-step{margin:16px 0 0;font-size:12.5px;color:var(--muted);font-weight:700}
+.payapp-agree{display:flex;align-items:flex-start;gap:9px;border-radius:12px;padding:10px 12px;margin:14px -12px 0;font-size:12.5px;color:var(--ink-2);line-height:1.65;cursor:pointer;transition:background .2s ease,box-shadow .2s ease}
+.payapp-agree.is-alert{background:rgba(194,71,42,.13);box-shadow:0 0 0 2px rgba(194,71,42,.5)}
+.payapp-agree.is-alert input{outline:2px solid var(--accent);outline-offset:2px}
 .payapp-agree input{margin-top:3px;width:16px;height:16px;accent-color:var(--accent);flex:none}
 .payapp-agree a{text-decoration:underline;text-underline-offset:2px;text-decoration-color:rgba(22,18,14,.35)}
 .payapp-hint{margin-top:8px;font-size:12px;color:var(--accent);font-weight:700}
@@ -403,7 +410,7 @@ section{position:relative;padding:clamp(60px,8vw,108px) 0}
 .payapp-consent{margin-top:9px;font-size:11.5px;color:var(--muted-2);line-height:1.7}
 .payapp-consent a{text-decoration:underline;text-underline-offset:2px}
 @media(max-width:700px){.payapp{padding:22px 20px}.payapp-grid{grid-template-columns:1fr}}
-.cmp{margin-top:26px;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--card)}
+.cmp{margin-top:16px;border:1px solid var(--line);border-radius:0 0 18px 18px;border-top:0;overflow:hidden;background:var(--card)}
 .cmp table{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}
 .cmp th,.cmp td{padding:12px 14px;border-bottom:1px solid var(--line-2);text-align:center;vertical-align:middle}
 .cmp th:first-child,.cmp td:first-child{text-align:left;font-weight:700;color:var(--ink-2)}
@@ -436,6 +443,19 @@ section{position:relative;padding:clamp(60px,8vw,108px) 0}
 .guide-card p{font-size:13.5px;color:var(--muted);flex:1}
 .guide-card .more{font-size:12.5px;font-weight:800;color:var(--forest);margin-top:4px}
 @media(max-width:880px){.guide-grid{grid-template-columns:1fr}}
+/* 더 보기 / 접기 토글 (가이드 15편 → 4편, FAQ 12개 → 5개) */
+.more-toggle{display:inline-flex;align-items:center;justify-content:center;gap:9px;margin-top:22px;min-height:52px;padding:0 24px;border:1px solid rgba(22,18,14,.24);border-radius:999px;background:var(--card);font-weight:800;font-size:14px;letter-spacing:-.01em;cursor:pointer;transition:border-color .18s ease,background .18s ease}
+.more-toggle:hover{border-color:var(--ink);background:#fffdf7}
+.more-toggle .n{color:var(--accent)}
+.more-toggle::after{content:"";width:8px;height:8px;border-right:1.6px solid currentColor;border-bottom:1.6px solid currentColor;transform:rotate(45deg) translate(-2px,-2px);transition:transform .2s ease}
+.more-toggle[aria-expanded="true"]::after{transform:rotate(-135deg) translate(-3px,-3px)}
+.guide-grid[data-expanded="false"] .guide-extra{display:none}
+.faq-list[data-expanded="false"] .faq-extra{display:none}
+/* 접어 둔 구성 비교표 */
+.cmp-wrap{margin-top:18px;padding:0;border-bottom:0}
+.cmp-wrap>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 20px;border:1px solid var(--line);border-radius:14px;background:var(--card);font-weight:800;font-size:14.5px;letter-spacing:-.01em;min-height:52px;list-style:none}
+.cmp-wrap>summary .sub{font-weight:600;font-size:12px;color:var(--muted-2);letter-spacing:0}
+.cmp-wrap[open]>summary{border-radius:14px 14px 0 0;border-bottom-color:transparent;background:rgba(239,231,218,.55)}
 /* faq */
 .faq-list{max-width:840px}
 details{border-bottom:1px solid var(--line);padding:20px 0}
@@ -492,7 +512,7 @@ footer a:hover{border-color:var(--ink)}
 body::after{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.045;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='.6'/%3E%3C/svg%3E")}
 @media(prefers-reduced-motion:reduce){body::after{display:none}}
 </style>
-<script src="assets/payapp.js?v=20261218" defer></script>
+<script src="assets/payapp.js?v=20261218b" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">본문으로 바로 가기</a>
@@ -546,7 +566,6 @@ body::after{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opac
         <div class="hero-actions">
           <a class="btn btn-accent" href="https://docs.google.com/forms/d/e/1FAIpQLSe8q9HvCglHQ_gXNljJ95USjIn0YFREj9d_k82PB6bi7VyWCw/viewform" target="_blank" rel="noopener">무료로 시안 받기 <span aria-hidden="true">→</span></a>
           <a class="btn btn-ghost" href="#work">예시 3종 열어보기</a>
-          <a class="btn btn-ghost" href="https://kmong.com/gig/913871" target="_blank" rel="noopener">크몽에서 안전결제</a>
         </div>
         <div class="hero-proof">
           <span><i aria-hidden="true"></i>신청서 <b>3분</b></span>
@@ -560,7 +579,7 @@ body::after{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opac
           <div class="device">
             <div class="device-screen" style="--mc:#a9613f">
               <div class="mini" id="mini">
-                <div class="mini-bar"><span class="lock" aria-hidden="true"></span><span class="url" id="mini-url">salon-yuha.hanjang.site</span></div>
+                <div class="mini-bar"><span class="lock" aria-hidden="true"></span><span class="url" id="mini-url">hanjangpage.kr/salon/</span></div>
                 <div class="mini-img"><img id="mini-img" src="assets/img/salon-hero-800.webp" width="800" height="600" alt="미용실 예시 페이지의 첫 화면 사진" fetchpriority="high"></div>
                 <div class="mini-body">
                   <span class="mini-tag" id="mini-tag">미용실 · 1인 샵</span>
@@ -618,12 +637,14 @@ body::after{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opac
       </div>
       <div class="case-shot" data-reveal data-delay="1">
         <span class="case-badge">유료 납품 1호 · 2026. 12. 17.</span>
-        <div class="case-frame">
-          <div class="bar"><i></i><i></i><i></i><span>hanjangpage.kr/mggym/</span></div>
-          <img src="assets/img/case-mggym-desktop-1400.webp" srcset="assets/img/case-mggym-desktop-640.webp 640w, assets/img/case-mggym-desktop-900.webp 900w, assets/img/case-mggym-desktop-1400.webp 1280w" sizes="(max-width:900px) 92vw, 600px" width="1280" height="820" loading="lazy" alt="미래가그려짐 PT&헬스 봉천역점 납품 페이지의 첫 화면">
+        <div class="case-view">
+          <div class="case-frame">
+            <div class="bar"><i></i><i></i><i></i><span>hanjangpage.kr/mggym/</span></div>
+            <img src="assets/img/case-mggym-desktop-1400.webp" srcset="assets/img/case-mggym-desktop-640.webp 640w, assets/img/case-mggym-desktop-900.webp 900w, assets/img/case-mggym-desktop-1400.webp 1280w" sizes="(max-width:900px) 92vw, 600px" width="1280" height="820" loading="lazy" alt="미래가그려짐 PT&헬스 봉천역점 납품 페이지의 첫 화면">
+          </div>
+          <div class="phone"><img src="assets/img/case-mggym-mobile-390.webp" width="390" height="820" loading="lazy" alt="같은 페이지의 휴대폰 화면 — 아래 고정 버튼으로 전화·무료체험 신청"></div>
         </div>
         <div class="case-cap">
-          <span class="mthumb"><img src="assets/img/case-mggym-mobile-390.webp" width="390" height="820" loading="lazy" alt="같은 페이지의 휴대폰 화면"></span>
           <span>휴대폰에서도 같은 한 장 — 아래 고정 버튼으로 전화·무료체험 신청이 바로 됩니다.</span>
         </div>
       </div>
@@ -716,7 +737,7 @@ body::after{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opac
             </div>
           </div>
           <div class="serp-organic" id="serp-organic">
-            <div class="org-url" id="org-url">salon-yuha.hanjang.site</div>
+            <div class="org-url" id="org-url">hanjangpage.kr/salon/</div>
             <div class="org-title" id="org-title">살롱 유하 | 김해 율하 1인 미용실 · 시술 가격과 예약</div>
             <div class="org-desc">컷 25,000원 · 펌 79,000원부터. 하루 예약제로 한 분씩 모십니다. 시술 가격표, 영업시간, 오시는 길을 한 페이지에.</div>
             <div class="org-links"><span>시술·가격</span><span>예약 안내</span><span>오시는 길</span><span>자주 묻는 질문</span></div>
@@ -998,23 +1019,24 @@ body::after{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opac
           <a class="btn btn-ghost" href="https://docs.google.com/forms/d/e/1FAIpQLSe8q9HvCglHQ_gXNljJ95USjIn0YFREj9d_k82PB6bi7VyWCw/viewform" target="_blank" rel="noopener">프리미엄으로 신청</a>
         </article>
       </div>
-      <p class="price-foot" data-reveal>모든 구성이 <b>무료 시안</b>으로 먼저 시작합니다.<br>결제는 <b>첫 시안을 보시고 나서</b> 하시면 됩니다. 시안만 보고 그만두셔도 비용은 없습니다. 결제 수단은 <span id="pay-methods">크몽 또는 계좌이체</span> 중 편한 쪽으로 안내드리고, <b>입금 계좌는 시안을 확인하신 뒤 문자·카카오톡으로</b> 보내 드립니다.</p>
       <div class="payapp" id="payapp" hidden aria-labelledby="payapp-title">
         <span class="lbl">Card · Easy pay</span>
         <h3 id="payapp-title">카드·간편결제로 바로 주문</h3>
         <p class="payapp-lead">구성이 정해졌다면 아래에서 바로 결제하실 수 있습니다. 결제는 페이앱(PayApp)을 거쳐 카드·카카오페이·네이버페이 등으로 진행됩니다. 결제 뒤에도 첫 시안을 3시간 안에 열어 드리고, 작업을 시작하기 전에는 전액 환불해 드립니다.</p>
+        <label class="payapp-agree" id="payapp-agree-label">
+          <input type="checkbox" id="payapp-agree">
+          <span><b>[필수]</b> <a href="terms/">이용약관</a>과 <a href="privacy/">개인정보처리방침</a>을 확인했고 이에 동의합니다. 결제 정보는 결제대행사(페이앱)가 처리하며 한장은 카드번호를 저장하지 않습니다.</span>
+        </label>
+        <p class="payapp-hint" id="payapp-hint" role="status" aria-live="polite" hidden></p>
+        <p class="payapp-step">동의하셨으면 아래에서 결제할 구성을 누르면 됩니다.</p>
         <div class="payapp-grid">
           <a class="payapp-btn" data-payapp="basic"><b>베이직</b><span>39,000원</span><em>부가세 포함 · 결제하기 →</em></a>
           <a class="payapp-btn" data-payapp="standard"><b>스탠다드</b><span>69,000원</span><em>부가세 포함 · 결제하기 →</em></a>
           <a class="payapp-btn" data-payapp="premium"><b>프리미엄</b><span>119,000원</span><em>부가세 포함 · 결제하기 →</em></a>
         </div>
-        <label class="payapp-agree">
-          <input type="checkbox" id="payapp-agree">
-          <span><b>[필수]</b> <a href="terms/">이용약관</a>과 <a href="privacy/">개인정보처리방침</a>을 확인했고 이에 동의합니다. 결제 정보는 결제대행사(페이앱)가 처리하며 한장은 카드번호를 저장하지 않습니다.</span>
-        </label>
-        <p class="payapp-hint" id="payapp-hint" role="status" aria-live="polite" hidden></p>
         <p class="payapp-consent">표시 금액은 부가세 포함입니다. 결제 후 작업 착수 전에는 전액 환불되고, 착수 후에는 진행한 만큼을 빼고 돌려 드립니다. 자세한 기준은 <a href="terms/">이용약관</a>에 있습니다.</p>
       </div>
+      <p class="price-foot" data-reveal>모든 구성이 <b>무료 시안</b>으로 먼저 시작합니다.<br>결제는 <b>첫 시안을 보시고 나서</b> 하시면 됩니다. 시안만 보고 그만두셔도 비용은 없습니다. 결제 수단은 <span id="pay-methods">크몽 또는 계좌이체</span> 중 편한 쪽으로 안내드리고, <b>입금 계좌는 시안을 확인하신 뒤 문자·카카오톡으로</b> 보내 드립니다.</p>
       <div class="kpay" data-reveal>
         <div class="txt">
           <span class="lbl">Safe payment · 크몽</span>
@@ -1023,7 +1045,9 @@ body::after{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opac
         </div>
         <a class="btn btn-accent" href="https://kmong.com/gig/913871" target="_blank" rel="noopener">크몽에서 안전결제하기 <span aria-hidden="true">→</span></a>
       </div>
-      <div class="cmp" data-reveal>
+      <details class="cmp-wrap" data-reveal>
+        <summary>구성 비교표 펼쳐보기 <span class="sub">베이직 · 스탠다드 · 프리미엄 한눈에</span></summary>
+        <div class="cmp">
         <table>
           <thead><tr><th scope="col">구성 비교</th><th scope="col">베이직</th><th scope="col" class="hot">스탠다드</th><th scope="col">프리미엄</th></tr></thead>
           <tbody>
@@ -1039,7 +1063,8 @@ body::after{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opac
           </tbody>
         </table>
         <p class="cap">모든 구성에 모바일 최적화 · 전화·지도 버튼 · 무료 호스팅 연결 · HTML 소스 파일 전체가 포함됩니다. 부가세 포함 금액입니다.</p>
-      </div>
+        </div>
+      </details>
     </div>
   </section>
 
@@ -1069,7 +1094,7 @@ body::after{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opac
         <h2>직접 하실 때<br>막히는 곳만 적었습니다</h2>
         <p class="lead">돈을 쓰지 않고 사장님이 직접 할 수 있는 일을, 화면 경로와 확인 방법까지 정리했습니다. 읽고 직접 하셔도 되고, 손이 안 가면 저에게 맡기셔도 됩니다.</p>
       </div>
-      <div class="guide-grid">
+      <div class="guide-grid" id="guide-grid" data-expanded="false">
         <a class="guide-card" href="guide/naver-place-homepage-link/" data-reveal>
           <span class="tag">네이버 플레이스</span>
           <h3>홈페이지 링크 넣고 예약까지</h3>
@@ -1094,72 +1119,75 @@ body::after{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opac
           <p>견적서에서 확인할 8가지와 월 이용료 3년 총액 계산.</p>
           <span class="more">가이드 읽기 →</span>
         </a>
-        <a class="guide-card" href="guide/nail-salon-homepage/" data-reveal data-delay="4">
+        <a class="guide-card guide-extra" href="guide/nail-salon-homepage/" data-reveal data-delay="4">
           <span class="tag">네일샵</span>
           <h3>가격표·예약·오시는 길</h3>
           <p>시술 가격표 항목, 네이버 예약 뷰티형 설정, 인스타 첫 링크.</p>
           <span class="more">가이드 읽기 →</span>
         </a>
-        <a class="guide-card" href="guide/pilates-studio-homepage/" data-reveal data-delay="5">
+        <a class="guide-card guide-extra" href="guide/pilates-studio-homepage/" data-reveal data-delay="5">
           <span class="tag">필라테스</span>
           <h3>수강료·시간표·체험 신청</h3>
           <p>횟수권·기간권 표기, 정원제 시간표, 체험 예약 받는 법.</p>
           <span class="more">가이드 읽기 →</span>
         </a>
-        <a class="guide-card" href="guide/cafe-homepage/" data-reveal data-delay="6">
+        <a class="guide-card guide-extra" href="guide/cafe-homepage/" data-reveal data-delay="6">
           <span class="tag">카페·디저트</span>
           <h3>메뉴·영업시간·자리</h3>
           <p>지도와 홈페이지 값을 같게 맞추는 3단계, 영업시간 설정에서 틀리는 것.</p>
           <span class="more">가이드 읽기 →</span>
         </a>
-        <a class="guide-card" href="guide/pet-grooming-homepage/" data-reveal data-delay="7">
+        <a class="guide-card guide-extra" href="guide/pet-grooming-homepage/" data-reveal data-delay="7">
           <span class="tag">애견미용·펫샵</span>
           <h3>가격표에서 예약까지</h3>
           <p>체중 구간별 가격표, 2~3시간 소요, 네이버 예약과 노쇼 규칙.</p>
           <span class="more">가이드 읽기 →</span>
         </a>
-        <a class="guide-card" href="guide/hair-salon-homepage/" data-reveal data-delay="8">
+        <a class="guide-card guide-extra" href="guide/hair-salon-homepage/" data-reveal data-delay="8">
           <span class="tag">미용실·헤어샵</span>
           <h3>요금표·디자이너·예약</h3>
           <p>법정 최종지불요금표 항목, 디자이너 등급·지정비, 시술사진 노출 조건.</p>
           <span class="more">가이드 읽기 →</span>
         </a>
-        <a class="guide-card" href="guide/craft-workshop-homepage/" data-reveal data-delay="9">
+        <a class="guide-card guide-extra" href="guide/craft-workshop-homepage/" data-reveal data-delay="9">
           <span class="tag">공방·원데이클래스</span>
           <h3>클래스·재료비·완성품 수령</h3>
           <p>네이버 프로그램 노출 조건, 재료비 포함 여부, 수령 기간과 취소 규정.</p>
           <span class="more">가이드 읽기 →</span>
         </a>
-        <a class="guide-card" href="guide/skin-care-homepage/" data-reveal data-delay="10">
+        <a class="guide-card guide-extra" href="guide/skin-care-homepage/" data-reveal data-delay="10">
           <span class="tag">피부관리실·왁싱</span>
           <h3>시술표·예약·첫 방문 안내</h3>
           <p>법정 최종지불요금표, 회차권 해지 기준, 네이버 예약 뷰티형과 예약금.</p>
           <span class="more">가이드 읽기 →</span>
         </a>
-        <a class="guide-card" href="guide/academy-homepage/" data-reveal data-delay="11">
+        <a class="guide-card guide-extra" href="guide/academy-homepage/" data-reveal data-delay="11">
           <span class="tag">학원·교습소</span>
           <h3>교습비·시간표·상담</h3>
           <p>광고에 교습비 표시 의무, 기타경비 분리, 환불 기준 표, 상담 폼 동의.</p>
           <span class="more">가이드 읽기 →</span>
         </a>
-        <a class="guide-card" href="guide/one-page-vs-blog/" data-reveal data-delay="12">
+        <a class="guide-card guide-extra" href="guide/one-page-vs-blog/" data-reveal data-delay="12">
           <span class="tag">블로그·인스타</span>
           <h3>손님이 이탈하는 이유</h3>
           <p>이탈 지점 5곳과 블로그/인스타/원페이지 비교표, 역할 나누는 법.</p>
           <span class="more">가이드 읽기 →</span>
         </a>
-        <a class="guide-card" href="guide/restaurant-homepage/" data-reveal data-delay="13">
+        <a class="guide-card guide-extra" href="guide/restaurant-homepage/" data-reveal data-delay="13">
           <span class="tag">음식점·식당</span>
           <h3>메뉴 가격표·원산지·단체예약</h3>
           <p>법정 가격표와 처분 강화(1차 영업정지 5일), 원산지 29종, 예약금·노쇼 기준.</p>
           <span class="more">가이드 읽기 →</span>
         </a>
-        <a class="guide-card" href="guide/gym-pt-homepage/" data-reveal data-delay="14">
+        <a class="guide-card guide-extra" href="guide/gym-pt-homepage/" data-reveal data-delay="14">
           <span class="tag">헬스장·PT</span>
           <h3>회원권 가격·환불·무료체험</h3>
           <p>환불 기준 세 겹, PT 횟수 계약, 휴업·폐업 통지에 홈페이지 쓰는 법.</p>
           <span class="more">가이드 읽기 →</span>
         </a>
+      </div>
+      <div class="guide-more-row">
+        <button class="more-toggle" type="button" id="guide-toggle" aria-expanded="false" aria-controls="guide-grid">나머지 <span class="n">11편</span> 더 보기</button>
       </div>
       <p class="work-note" data-reveal><a href="guide/" style="border-bottom:1px solid var(--line);text-decoration:none">가이드 15편 한 번에 보기 →</a></p>
     </div>
@@ -1171,19 +1199,22 @@ body::after{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opac
         <span class="eyebrow">FAQ</span>
         <h2>자주 묻는 질문</h2>
       </div>
-      <div class="faq-list">
+      <div class="faq-list" id="faq-list" data-expanded="false">
         <details data-reveal><summary>도메인(주소)이 없는데 괜찮나요?</summary><p>괜찮습니다. 기본은 무료 주소로 열어 드립니다. 원하시면 도메인 구입부터 연결까지 대신 해 드리는데, 도메인 비용(연 1~2만 원)은 사장님 명의로 직접 결제하시면 됩니다.</p></details>
         <details data-reveal><summary>매달 나가는 돈이 있나요?</summary><p>없습니다. 정적 페이지라서 무료 호스팅에 올리고, 서버비나 관리비가 나가지 않습니다. 도메인을 쓰실 때만 1년에 한 번 갱신 비용이 있습니다.</p></details>
-        <details data-reveal><summary>검색에 1등으로 나오게 해 주시나요?</summary><p>보장하지 않습니다. 대신 구글·네이버에 페이지를 등록하고, 검색이 읽을 수 있는 구조(제목·설명·가게 정보)를 갖추는 것까지 합니다. 상위 노출은 광고나 블로그 운영이 함께 필요합니다.</p></details>
-        <details data-reveal><summary>사진이 없어도 만들 수 있나요?</summary><p>네. 처음에는 무료 상업용 사진으로 만들고, 사장님이 사진을 보내주시면 교체합니다. 폰으로 찍는 각도와 밝기도 간단히 알려드립니다.</p></details>
-        <details data-reveal><summary>예약이나 결제 기능도 되나요?</summary><p>예약은 네이버 예약·카카오톡 채널로 연결하는 방식까지 됩니다. 결제·회원가입·쇼핑몰은 이 상품에 없습니다. 스마트스토어가 있으시면 링크로 연결해 드립니다.</p></details>
-        <details data-reveal><summary>수정은 몇 번까지 되나요?</summary><p>베이직 1회, 스탠다드 2회, 프리미엄은 1년간 3회입니다. 한 번에 모아 주시면 횟수를 아낄 수 있습니다. 오탈자나 잘못된 정보 수정은 횟수와 상관없이 고쳐 드립니다.</p></details>
         <details data-reveal><summary>무료로 만들어 주는 경우가 있나요?</summary><p><b>첫 시안은 무료</b>입니다. 시안을 보시고 마음에 드실 때만 결제하시면 되고, 시안만 보고 그만두셔도 비용은 없습니다. 사례를 만들던 단계에 드렸던 ‘첫 2곳 무료 제작’은 유료 납품 1호가 나오면서 마감했습니다. 실제 진행은 베이직 39,000원(부가세 포함)부터입니다.</p></details>
-        <details data-reveal><summary>크몽에서 결제할 수 있나요?</summary><p>네. <a href="https://kmong.com/gig/913871" target="_blank" rel="noopener"><b>크몽 서비스 페이지</b></a>에서 카드로 결제하실 수 있습니다. 결제 대금은 작업이 끝나 구매를 확정하실 때까지 크몽이 보관(에스크로)하고, 크몽의 취소·환불 규정이 함께 적용됩니다. 크몽 안내상 결제 시 수수료 4.5%(부가세 포함)가 더해지고, 수수료 없이 진행하려면 계좌이체로 안내해 드립니다.</p></details>
         <details data-reveal><summary>마음에 안 들면 어떻게 되나요?</summary><p>첫 시안은 무료입니다. 마음에 안 드시면 그 자리에서 끝내시면 되고, 결제는 없습니다. 결제 후에는 작업 시작 전까지 취소하실 수 있습니다.</p></details>
-        <details data-reveal><summary>만든 페이지는 제 것인가요?</summary><p>네. HTML 파일 전체와 사진을 그대로 드립니다. 나중에 다른 곳에 맡기셔도 되고, 직접 고치셔도 됩니다. 저희 이름을 페이지에 넣지 않습니다.</p></details>
         <details data-reveal><summary>얼마나 걸리나요?</summary><p>자료를 주신 뒤 베이직은 3시간 안에 첫 시안, 스탠다드는 하루, 프리미엄은 이틀 안에 완성합니다. 사진과 문구가 준비되어 있을수록 빠릅니다.</p></details>
-        <details data-reveal><summary>위의 검색 화면은 실제인가요?</summary><p>실제 네이버·구글 검색 화면을 재현한 <b>예시</b>입니다. ‘살롱 유하’는 가상의 업체이고, 노출 순위나 결과를 보장하지 않습니다. 등록과 구조를 갖추는 것까지가 제가 하는 일입니다.</p></details>
+        <details data-reveal class="faq-extra"><summary>검색에 1등으로 나오게 해 주시나요?</summary><p>보장하지 않습니다. 대신 구글·네이버에 페이지를 등록하고, 검색이 읽을 수 있는 구조(제목·설명·가게 정보)를 갖추는 것까지 합니다. 상위 노출은 광고나 블로그 운영이 함께 필요합니다.</p></details>
+        <details data-reveal class="faq-extra"><summary>사진이 없어도 만들 수 있나요?</summary><p>네. 처음에는 무료 상업용 사진으로 만들고, 사장님이 사진을 보내주시면 교체합니다. 폰으로 찍는 각도와 밝기도 간단히 알려드립니다.</p></details>
+        <details data-reveal class="faq-extra"><summary>예약이나 결제 기능도 되나요?</summary><p>예약은 네이버 예약·카카오톡 채널로 연결하는 방식까지 됩니다. 결제·회원가입·쇼핑몰은 이 상품에 없습니다. 스마트스토어가 있으시면 링크로 연결해 드립니다.</p></details>
+        <details data-reveal class="faq-extra"><summary>수정은 몇 번까지 되나요?</summary><p>베이직 1회, 스탠다드 2회, 프리미엄은 1년간 3회입니다. 한 번에 모아 주시면 횟수를 아낄 수 있습니다. 오탈자나 잘못된 정보 수정은 횟수와 상관없이 고쳐 드립니다.</p></details>
+        <details data-reveal class="faq-extra"><summary>크몽에서 결제할 수 있나요?</summary><p>네. <a href="https://kmong.com/gig/913871" target="_blank" rel="noopener"><b>크몽 서비스 페이지</b></a>에서 카드로 결제하실 수 있습니다. 결제 대금은 작업이 끝나 구매를 확정하실 때까지 크몽이 보관(에스크로)하고, 크몽의 취소·환불 규정이 함께 적용됩니다. 크몽 안내상 결제 시 수수료 4.5%(부가세 포함)가 더해지고, 수수료 없이 진행하려면 계좌이체로 안내해 드립니다.</p></details>
+        <details data-reveal class="faq-extra"><summary>만든 페이지는 제 것인가요?</summary><p>네. HTML 파일 전체와 사진을 그대로 드립니다. 나중에 다른 곳에 맡기셔도 되고, 직접 고치셔도 됩니다. 저희 이름을 페이지에 넣지 않습니다.</p></details>
+        <details data-reveal class="faq-extra"><summary>위의 검색 화면은 실제인가요?</summary><p>실제 네이버·구글 검색 화면을 재현한 <b>예시</b>입니다. ‘살롱 유하’는 가상의 업체이고, 노출 순위나 결과를 보장하지 않습니다. 등록과 구조를 갖추는 것까지가 제가 하는 일입니다.</p></details>
+      </div>
+      <div class="faq-more-row">
+        <button class="more-toggle" type="button" id="faq-toggle" aria-expanded="false" aria-controls="faq-list">자주 묻는 질문 <span class="n">7개</span> 더 보기</button>
       </div>
     </div>
   </section>
@@ -1275,9 +1306,9 @@ body::after{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opac
 
   /* industry phone preview */
   var DATA = {
-    salon:{url:'salon-yuha.hanjang.site', tag:'미용실 · 1인 샵', name:'살롱 유하', line:'머리 모양보다 오래 가는 결을 봅니다', cta:'카카오톡으로 예약', color:'#a9613f', img:'assets/img/salon-hero-800.webp', alt:'미용실 예시 페이지의 첫 화면 사진', link:'demo/salon/', linkText:'살롱 유하 페이지 열어보기 →', m:[['여성 컷','25,000'],['펌 (기본)','79,000~'],['염색 (뿌리)','55,000']]},
-    pilates:{url:'balance-pilates.hanjang.site', tag:'필라테스 · 4인 소수정예', name:'밸런스 스튜디오', line:'한 명이 빠지면 수업이 달라집니다', cta:'체험 수업 신청', color:'#54684a', img:'assets/img/pilates-hero-800.webp', alt:'필라테스 예시 페이지의 첫 화면 사진', link:'demo/pilates/', linkText:'밸런스 스튜디오 페이지 열어보기 →', m:[['그룹 4주 (주2회)','180,000'],['1:1 개인 1회','60,000'],['체험 수업','20,000']]},
-    cafe:{url:'cafe-3pm.hanjang.site', tag:'카페 · 베이커리', name:'카페 오후 세시', line:'세 시쯤, 한 번 쉬어 가는 동네 카페', cta:'메뉴 보기', color:'#b07a45', img:'assets/img/cafe-hero-800.webp', alt:'카페 예시 페이지의 첫 화면 사진', link:'demo/cafe/', linkText:'카페 오후 세시 페이지 열어보기 →', m:[['크림라떼','6,500'],['바닐라 스콘','4,500'],['당근 케이크','6,000']]}
+    salon:{url:'hanjangpage.kr/salon/', tag:'미용실 · 1인 샵', name:'살롱 유하', line:'머리 모양보다 오래 가는 결을 봅니다', cta:'카카오톡으로 예약', color:'#a9613f', img:'assets/img/salon-hero-800.webp', alt:'미용실 예시 페이지의 첫 화면 사진', link:'demo/salon/', linkText:'살롱 유하 페이지 열어보기 →', m:[['여성 컷','25,000'],['펌 (기본)','79,000~'],['염색 (뿌리)','55,000']]},
+    pilates:{url:'hanjangpage.kr/pilates/', tag:'필라테스 · 4인 소수정예', name:'밸런스 스튜디오', line:'한 명이 빠지면 수업이 달라집니다', cta:'체험 수업 신청', color:'#54684a', img:'assets/img/pilates-hero-800.webp', alt:'필라테스 예시 페이지의 첫 화면 사진', link:'demo/pilates/', linkText:'밸런스 스튜디오 페이지 열어보기 →', m:[['그룹 4주 (주2회)','180,000'],['1:1 개인 1회','60,000'],['체험 수업','20,000']]},
+    cafe:{url:'hanjangpage.kr/cafe/', tag:'카페 · 베이커리', name:'카페 오후 세시', line:'세 시쯤, 한 번 쉬어 가는 동네 카페', cta:'메뉴 보기', color:'#b07a45', img:'assets/img/cafe-hero-800.webp', alt:'카페 예시 페이지의 첫 화면 사진', link:'demo/cafe/', linkText:'카페 오후 세시 페이지 열어보기 →', m:[['크림라떼','6,500'],['바닐라 스콘','4,500'],['당근 케이크','6,000']]}
   };
   var mini = document.getElementById('mini');
   var screen = document.querySelector('.device-screen');
@@ -1325,8 +1356,8 @@ body::after{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opac
   var orgTitle = document.getElementById('org-title');
   var orgUrl = document.getElementById('org-url');
   var ENGINES = {
-    naver:{url:'salon-yuha.hanjang.site', title:'살롱 유하 | 김해 율하 1인 미용실 · 시술 가격과 예약'},
-    google:{url:'salon-yuha.hanjang.site', title:'살롱 유하 - 김해 율하 1인 미용실 | 시술 가격 · 예약 안내'}
+    naver:{url:'hanjangpage.kr/salon/', title:'살롱 유하 | 김해 율하 1인 미용실 · 시술 가격과 예약'},
+    google:{url:'hanjangpage.kr/salon/', title:'살롱 유하 - 김해 율하 1인 미용실 | 시술 가격 · 예약 안내'}
   };
   function applySerp(){
     var eng = serp.dataset.engine, st = serp.dataset.state;
@@ -1379,6 +1410,26 @@ body::after{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opac
   }
   opts.forEach(function(o){ o.addEventListener('change', calc); });
   calc();
+
+  /* 접기 · 펼치기 (가이드 11편 · FAQ 7개) */
+  function bindMore(btnId, listId, moreLabel, lessLabel){
+    var btn = document.getElementById(btnId), list = document.getElementById(listId);
+    if(!btn || !list) return;
+    btn.addEventListener('click', function(){
+      var open = list.getAttribute('data-expanded') !== 'true';
+      list.setAttribute('data-expanded', open ? 'true' : 'false');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.innerHTML = open ? lessLabel : moreLabel;
+      if(open){
+        var items = list.querySelectorAll('[data-reveal]');
+        Array.prototype.forEach.call(items, function(el){ el.classList.add('in'); });
+      } else {
+        btn.scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block:'center'});
+      }
+    });
+  }
+  bindMore('guide-toggle', 'guide-grid', '나머지 <span class="n">11편</span> 더 보기', '접기');
+  bindMore('faq-toggle', 'faq-list', '자주 묻는 질문 <span class="n">7개</span> 더 보기', '접기');
 })();
 </script>
 </body>
