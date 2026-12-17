@@ -1,7 +1,8 @@
 /* 미리보기 시안 — 한국어/영어 전환 보조 스크립트 (pv.js 뒤에 로드)
    1) 상태 칩을 매장 현지 시간과 무관한 고정 문구로 표시
    2) 오늘 남은 예약 시간이 없으면 다음 날짜를 자동 선택
-   3) [data-en] 속성 기반 한국어/영어 전환 (날짜 칩·예약 요약 포함)
+   3) [data-en] 속성 기반 한국어/영어 전환 + 날짜 칩·예약 요약 번역
+   ※ MutationObserver를 쓰지 않는다. 날짜/시간 칩을 누를 때만 한 번씩 다시 번역한다.
 */
 (function () {
   var btn = document.getElementById('lang-toggle');
@@ -28,7 +29,7 @@
 
   var DAY = { '일': 'Sun', '월': 'Mon', '화': 'Tue', '수': 'Wed', '목': 'Thu', '금': 'Fri', '토': 'Sat' };
   var en = false;
-  var obs = null;
+  var busy = false;
 
   function toEn(t) {
     t = t.split('오늘 ').join('Today ')
@@ -39,41 +40,43 @@
   }
 
   function localizeDynamic() {
+    if (busy) return;
+    busy = true;
     var chips = document.querySelectorAll('#date-chips .chip');
     for (var i = 0; i < chips.length; i++) {
       var c = chips[i];
       if (c.getAttribute('data-ko') === null) c.setAttribute('data-ko', c.textContent);
       var next = en ? toEn(c.getAttribute('data-ko')) : c.getAttribute('data-ko');
-      if (c.textContent !== next) c.textContent = next;   /* 같은 값이면 쓰지 않는다(무한 반복 방지) */
+      if (c.textContent !== next) c.textContent = next;
+    }
+    var tchips = document.querySelectorAll('#time-chips .chip');
+    for (var j = 0; j < tchips.length; j++) {
+      var t = tchips[j];
+      if (t.getAttribute('data-ko') === null) t.setAttribute('data-ko', t.textContent);
+      var tv = t.getAttribute('data-ko');
+      var nv = tv;
+      if (en) {
+        if (tv === '오전') nv = 'Morning';
+        else if (tv === '오후') nv = 'Afternoon';
+        else if (tv === '저녁') nv = 'Evening';
+      }
+      if (t.textContent !== nv) t.textContent = nv;
     }
     var sum = document.getElementById('booking-summary');
-    if (!sum) return;
-    if (!en) {
-      var back = sum.getAttribute('data-ko');
-      if (back !== null && sum.innerHTML !== back) sum.innerHTML = back;
-      return;
+    if (sum) {
+      if (!en) {
+        var back = sum.getAttribute('data-ko');
+        if (back !== null && sum.innerHTML !== back) sum.innerHTML = back;
+      } else {
+        var cur = sum.innerHTML;
+        var conv = cur.split('시간을 골라 주세요').join('choose a time')
+                      .split('월 ').join('/')
+                      .split('일 (').join(' (');
+        for (var k2 in DAY) conv = conv.split('(' + k2 + ')').join('(' + DAY[k2] + ')');
+        if (conv !== cur) sum.innerHTML = conv;
+      }
     }
-    var cur = sum.innerHTML;
-    if (!cur || cur.indexOf('한국어') > -1) return;
-    var conv = cur.split('시간을 골라 주세요').join('choose a time')
-                  .split('월 ').join('/')
-                  .split('일 (').join(' (');
-    for (var k in DAY) conv = conv.split('(' + k + ')').join('(' + DAY[k] + ')');
-    if (conv !== cur && sum.innerHTML === cur) sum.innerHTML = conv;
-  }
-
-  function arm() {
-    if (obs) return;
-    obs = new MutationObserver(function () {
-      if (!en || !obs) return;
-      obs.disconnect();
-      obs = null;
-      window.setTimeout(function () { localizeDynamic(); arm(); }, 0);
-    });
-    ['booking-summary', 'date-chips'].forEach(function (id) {
-      var el = document.getElementById(id);
-      if (el) obs.observe(el, { childList: true, subtree: true, characterData: true });
-    });
+    busy = false;
   }
 
   function apply() {
@@ -95,13 +98,21 @@
     btn.setAttribute('aria-pressed', en ? 'true' : 'false');
   }
 
-  /* 예약 요약은 pv.js가 innerHTML을 다시 쓰므로, 전환 직전 값을 보관한다 */
-  var sumEl = document.getElementById('booking-summary');
   btn.addEventListener('click', function () {
-    if (!en && sumEl) sumEl.setAttribute('data-ko', sumEl.innerHTML);
+    var sum = document.getElementById('booking-summary');
+    if (!en && sum) sum.setAttribute('data-ko', sum.innerHTML);
     en = !en;
     apply();
     localizeDynamic();
-    if (en) arm(); else if (obs) { obs.disconnect(); obs = null; }
+  });
+
+  /* 날짜·시간을 고르면 pv.js가 목록을 다시 그린다 → 그때 한 번만 다시 번역 */
+  ['date-chips', 'time-chips'].forEach(function (id) {
+    var box = document.getElementById(id);
+    if (!box) return;
+    box.addEventListener('click', function () {
+      if (!en) return;
+      window.setTimeout(localizeDynamic, 0);
+    });
   });
 })();
