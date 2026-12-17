@@ -63,6 +63,8 @@ ul,ol{margin:0;padding:0;list-style:none}
 .btn-ghost:hover{border-color:var(--ink);background:#fffdf7}
 .btn-sm{min-height:46px;padding:0 20px;font-size:14px}
 .btn-light{background:#f8f4ec;color:var(--ink)}
+.btn-kakao{background:#fee500;color:#191600;box-shadow:0 18px 30px -22px rgba(0,0,0,.6)}
+.btn-kakao:hover{background:#ffe93d}
 .btn-line-light{border-color:rgba(248,244,236,.4);color:#f8f4ec}
 /* announcement */
 .topbar{background:var(--ink);color:#f4efe6;font-size:12.5px;letter-spacing:.01em;text-align:center;padding:10px 16px;position:relative;z-index:60}
@@ -485,6 +487,8 @@ footer{padding:44px 0 56px;border-top:1px solid var(--line);font-size:13px;color
 .foot-brand .mark{width:28px;height:28px;border-radius:9px;background:var(--ink);display:grid;place-items:center;color:#f7f3eb;font-size:15px}
 footer a{text-decoration:none;border-bottom:1px solid var(--line)}
 footer a:hover{border-color:var(--ink)}
+footer a.kakao-link{background:#fee500;color:#191600;border:1px solid #e8d100;border-radius:999px;padding:4px 11px;font-weight:800;white-space:nowrap}
+footer a.kakao-link:hover{background:#ffe93d;border-color:#d6c100}
 .biz{margin-top:18px;padding-top:14px;border-top:1px solid var(--line-2);font-size:11.5px;line-height:1.85;color:var(--muted-2);max-width:860px}
 .biz p{margin:0}
 .biz b{color:var(--muted);font-weight:700}
@@ -1227,6 +1231,7 @@ body::after{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opac
         <p>신청서는 3분이면 끝납니다. 가게 이름과 업종만 적어 주세요. 나머지는 제가 여쭙겠습니다.</p>
         <div class="actions">
           <a class="btn btn-light" href="https://docs.google.com/forms/d/e/1FAIpQLSe8q9HvCglHQ_gXNljJ95USjIn0YFREj9d_k82PB6bi7VyWCw/viewform" target="_blank" rel="noopener">무료 시안 신청서 열기</a>
+          <a class="btn btn-kakao" href="https://open.kakao.com/o/sYOQ5U1i" target="_blank" rel="noopener">카톡으로 바로 상담</a>
           <a class="btn btn-line-light" href="mailto:big140730@gmail.com?subject=%5B%ED%95%9C%EC%9E%A5%5D%20%EA%B0%80%EA%B2%8C%20%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80%20%EB%AC%B8%EC%9D%98">메일로 문의</a>
           <a class="btn btn-line-light" href="https://kmong.com/gig/913871" target="_blank" rel="noopener">크몽으로 안전결제</a>
         </div>
@@ -1248,7 +1253,7 @@ body::after{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opac
   <div class="wrap">
     <div class="foot-row">
       <div class="foot-brand"><span class="mark" aria-hidden="true">한</span>한장 <span style="font-family:var(--sans);font-size:12.5px;color:var(--muted);margin-left:2px">동네 가게 원페이지</span></div>
-      <div><a href="guide/">가게 홍보 가이드</a> · <a href="mailto:big140730@gmail.com">big140730@gmail.com</a></div>
+      <div><a href="guide/">가게 홍보 가이드</a> · <a href="mailto:big140730@gmail.com">big140730@gmail.com</a> · <a class="kakao-link" href="https://open.kakao.com/o/sYOQ5U1i" target="_blank" rel="noopener">카카오톡 1:1 상담</a></div>
     </div>
     <div class="biz">
       <p><b>컴퍼니(jun)</b> · 대표 김민준 · 사업자등록번호 106-40-74733</p>
