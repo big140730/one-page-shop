@@ -38,6 +38,24 @@
   }
   relabelDates();
 
+  /* 예약 요약(12월 18일 (금) · 10:00)도 영어로 */
+  function relabelSummary() {
+    if (!isEn) return;
+    var sum = document.getElementById('booking-summary');
+    if (!sum) return;
+    var cur = sum.innerHTML;
+    var conv = cur.split('시간을 골라 주세요').join('choose a time')
+                  .split('월 ').join('/')
+                  .split('일 (').join(' (');
+    for (var k in DAY) conv = conv.split('(' + k + ')').join('(' + DAY[k] + ')');
+    if (conv !== cur) sum.innerHTML = conv;
+  }
+  relabelSummary();
+  ['date-chips', 'time-chips'].forEach(function (id) {
+    var box = document.getElementById(id);
+    if (box) box.addEventListener('click', function () { window.setTimeout(function () { relabelDates(); relabelSummary(); }, 0); });
+  });
+
   /* 2) 오늘 남은 시간이 없으면 다음 날짜 자동 선택 */
   window.setTimeout(function () {
     var chips = document.querySelectorAll('#time-chips .chip');
@@ -47,5 +65,6 @@
       if (ds[1]) ds[1].click();
     }
     relabelDates();
+    relabelSummary();
   }, 180);
 })();
