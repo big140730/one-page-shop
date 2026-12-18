@@ -77,3 +77,20 @@ footer a{text-decoration:none;border-bottom:1px solid var(--line)}
 .list-page .card{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:14px 0}
 .list-page .card h2{font-size:20px;border:0;padding:0;margin:0 0 6px}
 .list-page .card p{font-size:14px;color:var(--soft);margin:0}
+
+/* 한장 노트(/note/)·가격표 가이드에서 추가 (2026-12-18) */
+figure.shot{margin:22px 0}
+figure.shot img{display:block;width:100%;max-width:540px;height:auto;border-radius:14px;border:1px solid var(--line);background:var(--card)}
+figure.shot.wide img{max-width:100%}
+figure.shot figcaption{margin-top:8px;font-size:12.5px;color:var(--soft)}
+.faq-box{margin:8px 0 4px}
+.faq-box details{border-bottom:1px solid var(--line);padding:14px 0}
+.faq-box details summary{cursor:pointer;font-weight:700;font-size:15px;list-style:none}
+.faq-box details summary::-webkit-details-marker{display:none}
+.faq-box details summary::before{content:"Q. ";color:var(--accent);font-weight:800}
+.faq-box details p{margin:9px 0 0;color:var(--soft);font-size:14px}
+.checks{list-style:none;padding:0;margin:14px 0}
+.checks li{position:relative;padding-left:26px;margin:10px 0;font-size:14.5px}
+.checks li::before{content:"✔";position:absolute;left:0;top:0;color:var(--accent);font-size:13px}
+.checks li b{color:var(--ink)}
+.srcbox{margin-top:12px}

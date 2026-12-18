@@ -446,7 +446,7 @@ section{position:relative;padding:clamp(50px,6.6vw,94px) 0}
 .guide-card p{font-size:13.5px;color:var(--muted);flex:1}
 .guide-card .more{font-size:12.5px;font-weight:800;color:var(--forest);margin-top:4px}
 @media(max-width:880px){.guide-grid{grid-template-columns:1fr}}
-/* 더 보기 / 접기 토글 (가이드 15편 → 4편, FAQ 12개 → 5개) */
+/* 더 보기 / 접기 토글 (가이드 16편 → 4편, FAQ 12개 → 5개) */
 .more-toggle{display:inline-flex;align-items:center;justify-content:center;gap:9px;margin-top:22px;min-height:52px;padding:0 24px;border:1px solid rgba(22,18,14,.24);border-radius:999px;background:var(--card);font-weight:800;font-size:14px;letter-spacing:-.01em;cursor:pointer;transition:border-color .18s ease,background .18s ease}
 .more-toggle:hover{border-color:var(--ink);background:#fffdf7}
 .more-toggle .n{color:var(--accent)}
@@ -1191,11 +1191,17 @@ body::after{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opac
           <p>환불 기준 세 겹, PT 횟수 계약, 휴업·폐업 통지에 홈페이지 쓰는 법.</p>
           <span class="more">가이드 읽기 →</span>
         </a>
+        <a class="guide-card guide-extra" href="guide/price-label/" data-reveal data-delay="15">
+          <span class="tag">가격표 게시</span>
+          <h3>음식점 vs 미용업, 2026년 9월 처분</h3>
+          <p>식품위생법 별표 17(1차 영업정지 5일)과 공중위생관리법 별표 4 최종지불요금표, 점검 전 체크리스트.</p>
+          <span class="more">가이드 읽기 →</span>
+        </a>
       </div>
       <div class="guide-more-row">
-        <button class="more-toggle" type="button" id="guide-toggle" aria-expanded="false" aria-controls="guide-grid">나머지 <span class="n">11편</span> 더 보기</button>
+        <button class="more-toggle" type="button" id="guide-toggle" aria-expanded="false" aria-controls="guide-grid">나머지 <span class="n">12편</span> 더 보기</button>
       </div>
-      <p class="work-note" data-reveal><a href="guide/" style="border-bottom:1px solid var(--line);text-decoration:none">가이드 15편 한 번에 보기 →</a></p>
+      <p class="work-note" data-reveal><a href="guide/" style="border-bottom:1px solid var(--line);text-decoration:none">가이드 16편 한 번에 보기 →</a> · <a href="note/" style="border-bottom:1px solid var(--line);text-decoration:none">한장 노트 3편 →</a></p>
     </div>
   </section>
 
@@ -1255,7 +1261,7 @@ body::after{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opac
   <div class="wrap">
     <div class="foot-row">
       <div class="foot-brand"><span class="mark" aria-hidden="true">한</span>한장 <span style="font-family:var(--sans);font-size:12.5px;color:var(--muted);margin-left:2px">동네 가게 원페이지</span></div>
-      <div><a href="guide/">가게 홍보 가이드</a> · <a href="mailto:big140730@gmail.com">big140730@gmail.com</a> · <a class="kakao-link" href="https://open.kakao.com/o/sCN37U1i" target="_blank" rel="noopener">카카오톡 1:1 상담</a></div>
+      <div><a href="guide/">가게 홍보 가이드</a> · <a href="note/">한장 노트</a> · <a href="mailto:big140730@gmail.com">big140730@gmail.com</a> · <a class="kakao-link" href="https://open.kakao.com/o/sCN37U1i" target="_blank" rel="noopener">카카오톡 1:1 상담</a></div>
     </div>
     <div class="biz">
       <p><b>컴퍼니(jun)</b> · 대표 김민준 · 사업자등록번호 106-40-74733</p>
@@ -1435,7 +1441,7 @@ body::after{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opac
       }
     });
   }
-  bindMore('guide-toggle', 'guide-grid', '나머지 <span class="n">11편</span> 더 보기', '접기');
+  bindMore('guide-toggle', 'guide-grid', '나머지 <span class="n">12편</span> 더 보기', '접기');
   bindMore('faq-toggle', 'faq-list', '자주 묻는 질문 <span class="n">7개</span> 더 보기', '접기');
 })();
 </script>
