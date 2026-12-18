@@ -50,3 +50,18 @@ python3 work_intl2/verify_intl2.py         # 5곳: 브랜드 0/0, noindex, 초�
 ```
 
 두 검증기 모두 시안 페이지의 `한장` 문자열 0건을 조건으로 하므로, 앞으로 페이지를 고칠 때 본문·주석에 `한장`을 넣으면 발송 전 검증이 실패한다.
+
+## 6. 저녁 보완 — 결제 경로 분리 문구 (2026-12-18 19시)
+
+해외 발급 카드로는 페이앱이 결제되지 않는데 배너의 가격 줄이 `199,000원 · 해외 결제 US$149`로 한 줄에 붙어 있어 오해가 남을 수 있었다. 20페이지(10곳 × 한·영) 배너를 두 경로로 나눠 고쳤다.
+
+- **한국어판**
+  - `국내 카드 199,000원` — 한국 발급 카드 · PayApp 바로 결제 · 부가세 포함
+  - `해외 결제 US$149` — 해외 발급 카드(VISA·Mastercard·AMEX)는 PayApp 결제 불가 — 메일·카톡으로 회신 주시면 PayPal 인보이스 또는 해외송금을 안내
+  - 버튼 아래: `국내 카드 결제(PayApp): 199,000원 결제 페이지` / `해외 카드 결제(US$149): 메일·카톡 회신 → PayPal 인보이스 또는 해외송금 안내`
+- **영문판**
+  - `US$149` — card issued outside Korea — reply by email or KakaoTalk and we send a PayPal invoice or bank-transfer details
+  - `₩199,000` — card issued in Korea — pay on PayApp · VAT included
+  - 버튼 아래: `Card issued in Korea only — pay on PayApp: pay ₩199,000` / `Card issued outside Korea (US$149): VISA, Mastercard and AMEX cannot be used on PayApp — reply by email or KakaoTalk for a PayPal invoice or bank transfer`
+- 메일 버튼에 자동으로 채워지는 `결제 방법` 줄도 `국내 카드(PayApp) / 해외 카드(PayPal 인보이스) / 해외송금 중 ( )`(영문 `Korean card (PayApp) / PayPal invoice / bank transfer ( )`)로 바꿨다.
+- 판매자 관점의 수취 방법 비교는 `documents/hanjang_20261218/intl_payment_options_20261218.md`에 정리했다.
