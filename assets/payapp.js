@@ -13,6 +13,7 @@
 window.HANJANG_PAYAPP = {
   PAYAPP_LIVE: true,
   PAYAPP_LINKS: {
+    bundle: "https://www.payapp.kr/L/z4qjs9",     /* 홈페이지 + 홍보 릴스 1편 묶음 89,000원 — 페이앱 결제 링크 */
     basic: "https://www.payapp.kr/L/z4qeR9",      /* 베이직 39,000원 — 페이앱 결제 링크 */
     standard: "https://www.payapp.kr/L/z4qeSF",   /* 스탠다드 69,000원 — 페이앱 결제 링크 */
     premium: "https://www.payapp.kr/L/z4qeTD"     /* 프리미엄 119,000원 — 페이앱 결제 링크 */
@@ -22,7 +23,7 @@ window.HANJANG_PAYAPP = {
 (function () {
   "use strict";
 
-  var PLAN_LABEL = { basic: "베이직", standard: "스탠다드", premium: "프리미엄" };
+  var PLAN_LABEL = { bundle: "홈페이지+릴스 묶음", basic: "베이직", standard: "스탠다드", premium: "프리미엄" };
 
   function isHttps(url) {
     return typeof url === "string" && /^https:\/\/[^\s"'<>]+$/i.test(url.trim());

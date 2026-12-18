@@ -65,3 +65,13 @@ python3 work_intl2/verify_intl2.py         # 5곳: 브랜드 0/0, noindex, 초�
   - 버튼 아래: `Card issued in Korea only — pay on PayApp: pay ₩199,000` / `Card issued outside Korea (US$149): VISA, Mastercard and AMEX cannot be used on PayApp — reply by email or KakaoTalk for a PayPal invoice or bank transfer`
 - 메일 버튼에 자동으로 채워지는 `결제 방법` 줄도 `국내 카드(PayApp) / 해외 카드(PayPal 인보이스) / 해외송금 중 ( )`(영문 `Korean card (PayApp) / PayPal invoice / bank transfer ( )`)로 바꿨다.
 - 판매자 관점의 수취 방법 비교는 `documents/hanjang_20261218/intl_payment_options_20261218.md`에 정리했다.
+
+## 7. 밤 보완 — PayPal 비즈니스 계정 개설 후 배너 문구 (2026-12-18 23시)
+
+2026-12-18 22:16 KST PayPal 비즈니스 계정(`big140730@gmail.com`, 상호 `컴퍼니(jun)`, 사업자번호 106-40-74733, 기본 통화 USD)을 개설하고 카카오뱅크(`3333-03-9048385`) 계좌 연결을 신청했다(소액입금 확인은 2026-12-23 10:00 예약 — 계좌 인증은 아직 완료 전).
+
+- 20페이지 배너의 「해외 결제 US$149」 줄을 **PayPal 비즈니스 인보이스 즉시 발송**으로 바꿨다 — 메일 big140730@gmail.com 또는 카톡(open.kakao.com/o/sCN37U1i)으로 요청하면 PayPal 비즈니스 인보이스(카드·PayPal 결제 링크)를 바로 보낸다.
+- 한국어·영어 모두 해외 결제 항목을 첫 줄로 올리고, 국내 카드 199,000원(PayApp `z4qfCC`)은 그 아래에 두었다.
+- 메일 버튼의 자동완성 본문 결제 방법 줄도 `해외 카드(PayPal 비즈니스 인보이스 즉시 발송) / 국내 카드(PayApp) / 해외송금 중`(영문 `PayPal business invoice (sent immediately) / Korean card (PayApp) / bank transfer`)으로 바꿨다.
+- **paypal.me 링크는 만들지 않았다**(확인된 것이 없음). 페이지에는 `paypal.com` 링크를 넣지 않고, 계정 메일과 카톡으로 요청받아 인보이스를 보내는 동선만 둔다.
+- `한장` 브랜드 문자열은 20페이지 모두 0건 유지. `verify_intl.py` / `verify_intl2.py`의 브랜드 0건·noindex·언어링크 조건은 그대로다.
