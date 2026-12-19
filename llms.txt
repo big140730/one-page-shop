@@ -26,7 +26,7 @@
 - 페이앱 결제: 베이직 https://www.payapp.kr/L/z4qjw1 · 스탠다드 https://www.payapp.kr/L/z4qjxE · 프리미엄 https://www.payapp.kr/L/z4qjyB
 - 신청·문의: 카카오톡 1:1 오픈채팅 https://open.kakao.com/o/sCN37U1i · big140730@gmail.com
 - 샘플 3종(이름·장소·계좌·사진 모두 가상의 예시): 웨딩 https://hanjangpage.kr/invite/wedding/ · 돌잔치 https://hanjangpage.kr/invite/dol/ · 개업 https://hanjangpage.kr/invite/open/
-- 초대장 가이드: 4편 모바일 청첩장에 꼭 넣어야 할 6가지 https://hanjangpage.kr/note/mobile-wedding-invitation-checklist/ · 5편 돌잔치·개업 초대장, 카톡 이미지 대신 링크로 보내야 하는 이유 https://hanjangpage.kr/note/dol-opening-invitation-guide/
+- 초대장 가이드: 4편 모바일 청첩장에 꼭 넣어야 할 6가지 https://hanjangpage.kr/note/mobile-wedding-invitation-checklist/ · 5편 돌잔치·개업 초대장, 카톡 이미지 대신 링크로 보내야 하는 이유 https://hanjangpage.kr/note/dol-opening-invitation-guide/ · 8편 모바일 초대장 만들기 https://hanjangpage.kr/note/mobile-invitation-one-link/ · 9편 개업식 초대장·안내장 문구와 보내는 순서 https://hanjangpage.kr/note/opening-invitation-message-guide/ · 10편 돌잔치 초대장 만들기 https://hanjangpage.kr/note/dol-invitation-guide/ · 11편 행사·동창회·동호회 초대장 https://hanjangpage.kr/note/event-invitation-rsvp-guide/
 
 ## 무료 가이드 16편 (소상공인이 직접 하는 가게 홍보)
 
@@ -48,7 +48,7 @@
 - 헬스장·PT 홈페이지 (회원권 가격·환불 규정·무료체험): https://hanjangpage.kr/guide/gym-pt-homepage/
 - 가격표 게시 — 음식점 vs 미용업, 2026년 9월 1일 처분 기준 비교: https://hanjangpage.kr/guide/price-label/
 
-## 한장 노트 (사장님이 읽기 좋게 줄인 7편)
+## 한장 노트 (사장님이 읽기 좋게 줄인 15편)
 
 - 한장 노트 목록: https://hanjangpage.kr/note/
 - 1편 네이버 플레이스 ‘홈페이지’ 칸이 비어 있을 때 — 넣는 순서와 반영 시간: https://hanjangpage.kr/note/naver-place-homepage-link/
@@ -58,6 +58,14 @@
 - 5편 돌잔치·개업 초대장, 카톡 이미지 대신 링크로 보내야 하는 이유: https://hanjangpage.kr/note/dol-opening-invitation-guide/
 - 6편 미용실·네일샵 인스타 프로필 링크, 링크트리 대신 1페이지 홈페이지로 매출 올리는 법 (예약 버튼·가격표·오시는 길·30초 릴스, 홈페이지+릴스 묶음 89,000원): https://hanjangpage.kr/note/instagram-link-in-bio-onepage/
 - 7편 스마트스토어 없이 동네 가게 홈페이지에서 바로 카드결제·예약 받는 법 (페이앱 결제 링크·계좌 안내·네이버 예약·카카오톡 채널·네이버·카카오맵 연결, 스탠다드 69,000원): https://hanjangpage.kr/note/small-shop-online-payment-without-store/
+- 8편 모바일 초대장 만들기 — 카톡 링크 한 장으로 초대하고 참석 신청까지 받는 법: https://hanjangpage.kr/note/mobile-invitation-one-link/
+- 9편 개업식 초대장·안내장 문구와 보내는 순서 — 오픈 기념 방문 예약까지: https://hanjangpage.kr/note/opening-invitation-message-guide/
+- 10편 돌잔치 초대장 만들기 — 사진·오시는 길·참석 조사·답례품 인원까지 한 장으로: https://hanjangpage.kr/note/dol-invitation-guide/
+- 11편 행사·동창회·동호회 초대장 만들기 — 참석 신청과 회비 계좌를 한 장으로: https://hanjangpage.kr/note/event-invitation-rsvp-guide/
+- 12편 가게 카카오톡 채널 만들기 — 개설부터 1:1 채팅·친구 추가·소식까지: https://hanjangpage.kr/note/kakao-channel-open-guide/
+- 13편 네이버 예약 설정 방법 — 스마트플레이스 예약 상품 등록·검수·플레이스 버튼 연결: https://hanjangpage.kr/note/naver-booking-setup-guide/
+- 14편 가게 오시는 길·주차 안내 만들기 — 네이버지도·카카오맵 버튼과 주소 공유: https://hanjangpage.kr/note/store-directions-parking-guide/
+- 15편 가게 홍보 30초 릴스 만들기 — 사진 5~10장으로 만드는 순서와 인스타 올리기: https://hanjangpage.kr/note/shop-promo-reel-30s-guide/
 
 ## 업종별로 자주 받는 질문
 
