@@ -1,6 +1,6 @@
 # 한장 (HANJANG) — 동네 가게 원페이지 홈페이지 제작
 
-> 소상공인(미용실·네일샵·피부관리실·필라테스·헬스장·카페·음식점·애견미용·공방·학원·교습소)을 위한 한 장짜리 홈페이지를 만들어 주는 서비스입니다. 사진 몇 장과 가게 정보를 받아 3시간 안에 시안을 열고, 손님이 확인한 뒤 결제합니다. 월 이용료가 없고, 네이버 플레이스·인스타그램 프로필에 붙일 링크 한 곳으로 쓰는 것을 기준으로 만듭니다. 제작·운영: 김민준 (big140730@gmail.com). 기준일 2026-12-18.
+> 소상공인(미용실·네일샵·피부관리실·필라테스·헬스장·카페·음식점·애견미용·공방·학원·교습소)을 위한 한 장짜리 홈페이지를 만들어 주는 서비스입니다. 사진 몇 장과 가게 정보를 받아 3시간 안에 시안을 열고, 손님이 확인한 뒤 결제합니다. 월 이용료가 없고, 네이버 플레이스·인스타그램 프로필에 붙일 링크 한 곳으로 쓰는 것을 기준으로 만듭니다. 제작·운영: 김민준 (big140730@gmail.com). 기준일 2026-12-19.
 
 ## 서비스 요약
 
@@ -26,6 +26,7 @@
 - 페이앱 결제: 베이직 https://www.payapp.kr/L/z4qjw1 · 스탠다드 https://www.payapp.kr/L/z4qjxE · 프리미엄 https://www.payapp.kr/L/z4qjyB
 - 신청·문의: 카카오톡 1:1 오픈채팅 https://open.kakao.com/o/sCN37U1i · big140730@gmail.com
 - 샘플 3종(이름·장소·계좌·사진 모두 가상의 예시): 웨딩 https://hanjangpage.kr/invite/wedding/ · 돌잔치 https://hanjangpage.kr/invite/dol/ · 개업 https://hanjangpage.kr/invite/open/
+- 초대장 가이드: 4편 모바일 청첩장에 꼭 넣어야 할 6가지 https://hanjangpage.kr/note/mobile-wedding-invitation-checklist/ · 5편 돌잔치·개업 초대장, 카톡 이미지 대신 링크로 보내야 하는 이유 https://hanjangpage.kr/note/dol-opening-invitation-guide/
 
 ## 무료 가이드 16편 (소상공인이 직접 하는 가게 홍보)
 
@@ -47,12 +48,14 @@
 - 헬스장·PT 홈페이지 (회원권 가격·환불 규정·무료체험): https://hanjangpage.kr/guide/gym-pt-homepage/
 - 가격표 게시 — 음식점 vs 미용업, 2026년 9월 1일 처분 기준 비교: https://hanjangpage.kr/guide/price-label/
 
-## 한장 노트 (사장님이 읽기 좋게 줄인 3편)
+## 한장 노트 (사장님이 읽기 좋게 줄인 5편)
 
 - 한장 노트 목록: https://hanjangpage.kr/note/
 - 1편 네이버 플레이스 ‘홈페이지’ 칸이 비어 있을 때 — 넣는 순서와 반영 시간: https://hanjangpage.kr/note/naver-place-homepage-link/
 - 2편 사장님이 직접 만드는 무료 QR 메뉴판·안내판 — 인쇄 전 점검 7가지: https://hanjangpage.kr/note/menu-qr-code/
 - 3편 가격표 게시 — 2026년에 달라진 것과 점검 전 체크리스트: https://hanjangpage.kr/guide/price-label/
+- 4편 모바일 청첩장에 꼭 넣어야 할 6가지 — 계좌 복사·길찾기·참석 조사: https://hanjangpage.kr/note/mobile-wedding-invitation-checklist/
+- 5편 돌잔치·개업 초대장, 카톡 이미지 대신 링크로 보내야 하는 이유: https://hanjangpage.kr/note/dol-opening-invitation-guide/
 
 ## 업종별로 자주 받는 질문
 
