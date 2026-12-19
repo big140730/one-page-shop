@@ -4,17 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>미래가그려짐 PT&헬스 봉천역점 | 관악 봉천 체형교정·통증 PT</title>
-<meta name="description" content="서울 관악구 봉천로 37(은천로 37) 정암빌딩 7층, 미래가그려짐 PT&헬스 봉천역점. 체형교정·통증관리·초보 PT. PT 10회 + 헬스 3개월 55만 원, 첫 등록 이벤트 PT 회당 4만 원. 평일 07:00~24:00, 주말·공휴일 10:00~18:00. 무료체험 신청은 전화 010-2429-6772.">
+<meta name="description" content="서울 관악구 봉천로 37(은천로 37) 정암빌딩 7층, 미래가그려짐 PT&헬스 봉천역점. 체형교정·통증관리·초보 PT. 첫 등록 이벤트 헬스 1개월 + PT 2회. 평일 07:00~24:00, 주말·공휴일 10:00~18:00. 무료체험 신청은 전화 010-2429-6772.">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://hanjangpage.kr/mggym/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="미래가그려짐 PT&헬스 봉천역점 | 관악 봉천 · 체형교정·통증 PT">
-<meta property="og:description" content="서울 관악구 봉천로 37(은천로 37) 정암빌딩 7층, 미래가그려짐 PT&헬스 봉천역점. 체형교정·통증관리·초보 PT. PT 10회 + 헬스 3개월 55만 원, 첫 등록 이벤트 PT 회당 4만 원. 평일 07:00~24:00, 주말·공휴일 10:00~18:00. 무료체험 신청은 전화 010-2429-6772.">
+<meta property="og:description" content="서울 관악구 봉천로 37(은천로 37) 정암빌딩 7층, 미래가그려짐 PT&헬스 봉천역점. 체형교정·통증관리·초보 PT. 첫 등록 이벤트 헬스 1개월 + PT 2회. 평일 07:00~24:00, 주말·공휴일 10:00~18:00. 무료체험 신청은 전화 010-2429-6772.">
 <meta property="og:url" content="https://hanjangpage.kr/mggym/">
 <meta property="og:image" content="https://hanjangpage.kr/mggym/images/hero-center-1500.webp">
 <meta name="theme-color" content="#f7f7f4">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ExerciseGym", "name": "미래가그려짐 PT&헬스 봉천역점", "description": "서울 관악구 봉천동의 체형교정·통증 전문 PT 센터. 체형교정·통증관리·초보 PT, PT 10회 + 헬스 3개월 55만 원.", "address": {"@type": "PostalAddress", "addressLocality": "서울 관악구", "streetAddress": "봉천로 37 (은천로 37), 정암빌딩 7층", "addressCountry": "KR"}, "telephone": "+82-10-2429-6772", "openingHours": "Mo-Fr 07:00-24:00, Sa-Su 10:00-18:00", "hasMap": "https://map.naver.com/p/entry/place/1914913731"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ExerciseGym", "name": "미래가그려짐 PT&헬스 봉천역점", "description": "서울 관악구 봉천동의 체형교정·통증 전문 PT 센터. 체형교정·통증관리·초보 PT, 첫 등록 이벤트 헬스 1개월 + PT 2회.", "address": {"@type": "PostalAddress", "addressLocality": "서울 관악구", "streetAddress": "봉천로 37 (은천로 37), 정암빌딩 7층", "addressCountry": "KR"}, "telephone": "+82-10-2429-6772", "openingHours": "Mo-Fr 07:00-24:00, Sa-Su 10:00-18:00", "hasMap": "https://map.naver.com/p/entry/place/1914913731"}</script>
 <link rel="stylesheet" href="_assets/base.css">
+<link rel="stylesheet" href="_assets/leaflet/leaflet.css">
 <link rel="preload" as="image" href="images/hero-center-1500.webp" imagesrcset="images/hero-center-800.webp 800w, images/hero-center-1500.webp 1500w" imagesizes="(max-width:900px) 92vw, 520px" fetchpriority="high">
 <style>
 /* 센터 페이지 스타일 */
@@ -130,6 +131,23 @@ footer .foot-brand{letter-spacing:.3em}
 .teach-points li{display:flex;align-items:baseline;gap:10px;border:1px solid var(--line);border-radius:var(--radius-lg);background:var(--card);padding:10px 14px;font-size:12.5px;color:var(--ink2);line-height:1.45}
 .teach-points .no{font-family:var(--head);font-size:11px;color:var(--accent);white-space:nowrap}
 .teach-points b{font-weight:600}
+
+/* 실제 지도 (Leaflet + OpenStreetMap) */
+.map-live{height:240px;background:var(--bg2);z-index:0}
+.map-live .leaflet-container{font-family:var(--sans);background:var(--bg2)}
+.map-live .leaflet-control-attribution{font-size:9.5px;line-height:1.5;background:rgba(253,253,250,.86);color:var(--muted);padding:1px 6px}
+.map-live .leaflet-control-attribution a{color:var(--ink2)}
+.map-live .leaflet-bar{border-color:var(--line);box-shadow:0 4px 12px -6px rgba(21,24,21,.35)}
+.map-live .leaflet-bar a{color:var(--ink);border-bottom-color:var(--line);background:var(--card)}
+.map-live .leaflet-control-zoom{margin:10px}
+.pin-store{display:block;position:relative;width:34px;height:34px;background:var(--accent);border:2px solid #fffdf9;border-radius:50% 50% 50% 0;transform:rotate(-45deg);box-shadow:0 7px 14px -5px rgba(21,24,21,.5)}
+.pin-store::after{content:"";position:absolute;left:50%;top:50%;width:10px;height:10px;margin:-5px 0 0 -5px;background:#fffdf9;border-radius:50%}
+.pin-station{display:block;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--accent);box-shadow:0 2px 6px -2px rgba(21,24,21,.5)}
+.map-live .map-tip{font-family:var(--sans);font-weight:700;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;box-shadow:0 6px 16px -8px rgba(21,24,21,.4);padding:4px 10px;font-size:11.5px;line-height:1.5;white-space:nowrap}
+.map-live .map-tip b{color:var(--accent);font-weight:800}
+.map-live .map-tip::before{display:none}
+.map-live .map-tip-station{font-weight:700;color:var(--ink2);font-size:11px;padding:3px 8px}
+@media(max-width:520px){.side-card dd{white-space:normal}}
 </style>
 </head>
 <body>
@@ -200,17 +218,17 @@ footer .foot-brand{letter-spacing:.3em}
     <div class="wrap">
       <div class="sec-head" data-reveal>
         <div><span class="eyebrow">Program</span><h2>프로그램</h2></div>
-        <p>체형교정·통증관리·초보 PT 세 가지 프로그램 모두 PT 10회 + 헬스 3개월 기준입니다.</p>
+        <p>체형교정·통증관리·초보 PT 세 가지 프로그램 모두 첫 등록 이벤트로 헬스 1개월 + PT 2회 혜택을 드립니다. 세부 금액과 일정은 무료체험 상담에서 안내합니다.</p>
       </div>
       <div class="ctabs" role="tablist" aria-label="구분" data-reveal><button class="ctab" type="button" role="tab" data-course="posture" aria-selected="true" aria-controls="p-posture"><em>01</em>체형교정</button>
 <button class="ctab" type="button" role="tab" data-course="pain" aria-selected="false" aria-controls="p-pain"><em>02</em>통증관리</button>
 <button class="ctab" type="button" role="tab" data-course="beginner" aria-selected="false" aria-controls="p-beginner"><em>03</em>초보 PT</button>
 </div>
       <div class="price-grid">
-        <div><article class="cpanel" data-course="posture" id="p-posture" role="tabpanel"><div class="prog"><figure class="prog-photo"><img src="images/program-posture-700.webp" width="700" height="875" loading="lazy" alt="트레이너가 회원의 어깨와 등 자세를 직접 잡아 교정하는 모습"><figcaption>체형교정 티칭</figcaption></figure><div class="prog-body"><span class="kind">POSTURE</span><h3 class="name">체형교정 프로그램</h3><p>체형 불균형을 확인하고 교정 운동을 설계합니다.</p><div class="plist"><div class="prow"><div><span class="nm">PT 10회 + 헬스 3개월 <span class="pick">대표</span></span><span class="ds">1:1 퍼스널 트레이닝 10회 · 헬스장 3개월 이용</span></div><div class="pr">55만 원</div></div><div class="prow"><div><span class="nm">첫 등록 이벤트</span><span class="ds">첫 등록 시 PT 회당</span></div><div class="pr">4만 원</div></div></div><p class="vat">체형교정·통증관리·초보 PT 모두 같은 금액 기준입니다. 세부 일정은 무료체험 상담에서 안내합니다.</p></div></div></article><article class="cpanel" data-course="pain" id="p-pain" role="tabpanel" hidden><div class="prog"><figure class="prog-photo"><img src="images/program-pain-700.webp" width="700" height="875" loading="lazy" alt="트레이너가 벽에 기댄 회원의 팔과 어깨를 잡아 통증 관리 동작을 지도하는 모습"><figcaption>통증관리 티칭</figcaption></figure><div class="prog-body"><span class="kind">PAIN</span><h3 class="name">통증관리 프로그램</h3><p>통증 부위와 원인을 확인하고 운동으로 접근합니다.</p><div class="plist"><div class="prow"><div><span class="nm">PT 10회 + 헬스 3개월 <span class="pick">대표</span></span><span class="ds">1:1 퍼스널 트레이닝 10회 · 헬스장 3개월 이용</span></div><div class="pr">55만 원</div></div><div class="prow"><div><span class="nm">첫 등록 이벤트</span><span class="ds">첫 등록 시 PT 회당</span></div><div class="pr">4만 원</div></div></div><p class="vat">통증이 심한 경우 운동 전 상담이 필요합니다. 진단이 필요한 경우 병원 진료를 먼저 권합니다.</p></div></div></article><article class="cpanel" data-course="beginner" id="p-beginner" role="tabpanel" hidden><div class="prog"><figure class="prog-photo"><img src="images/program-beginner-700.webp" width="700" height="875" loading="lazy" alt="트레이너가 벤치에 누운 회원의 덤벨 프레스 동작을 지도하는 모습"><figcaption>초보 PT 티칭</figcaption></figure><div class="prog-body"><span class="kind">PT</span><h3 class="name">운동초보 1:1 PT</h3><p>운동이 처음인 분을 위한 1:1 수업입니다.</p><div class="plist"><div class="prow"><div><span class="nm">PT 10회 + 헬스 3개월 <span class="pick">대표</span></span><span class="ds">1:1 퍼스널 트레이닝 10회 · 헬스장 3개월 이용</span></div><div class="pr">55만 원</div></div><div class="prow"><div><span class="nm">첫 등록 이벤트</span><span class="ds">첫 등록 시 PT 회당</span></div><div class="pr">4만 원</div></div></div><p class="vat">운동이 처음이어도 기초 동작부터 차근차근 안내합니다. 무료체험에서 운동 방향과 관리 계획을 함께 정합니다.</p></div></div></article></div>
+        <div><article class="cpanel" data-course="posture" id="p-posture" role="tabpanel"><div class="prog"><figure class="prog-photo"><img src="images/program-posture-700.webp" width="700" height="875" loading="lazy" alt="트레이너가 회원의 어깨와 등 자세를 직접 잡아 교정하는 모습"><figcaption>체형교정 티칭</figcaption></figure><div class="prog-body"><span class="kind">POSTURE</span><h3 class="name">체형교정 프로그램</h3><p>체형 불균형을 확인하고 교정 운동을 설계합니다.</p><div class="plist"><div class="prow"><div><span class="nm">첫 등록 이벤트 <span class="pick">혜택</span></span><span class="ds">첫 등록하시면 헬스 1개월 이용과 1:1 PT 2회를 드립니다.</span></div><div class="pr">헬스 1개월<br>+ PT 2회</div></div></div><p class="vat">체형교정·통증관리·초보 PT 모두 같은 첫 등록 혜택이 적용됩니다. 세부 금액과 일정은 무료체험 상담에서 안내합니다.</p></div></div></article><article class="cpanel" data-course="pain" id="p-pain" role="tabpanel" hidden><div class="prog"><figure class="prog-photo"><img src="images/program-pain-700.webp" width="700" height="875" loading="lazy" alt="트레이너가 벽에 기댄 회원의 팔과 어깨를 잡아 통증 관리 동작을 지도하는 모습"><figcaption>통증관리 티칭</figcaption></figure><div class="prog-body"><span class="kind">PAIN</span><h3 class="name">통증관리 프로그램</h3><p>통증 부위와 원인을 확인하고 운동으로 접근합니다.</p><div class="plist"><div class="prow"><div><span class="nm">첫 등록 이벤트 <span class="pick">혜택</span></span><span class="ds">첫 등록하시면 헬스 1개월 이용과 1:1 PT 2회를 드립니다.</span></div><div class="pr">헬스 1개월<br>+ PT 2회</div></div></div><p class="vat">통증이 심한 경우 운동 전 상담이 필요합니다. 진단이 필요한 경우 병원 진료를 먼저 권합니다.</p></div></div></article><article class="cpanel" data-course="beginner" id="p-beginner" role="tabpanel" hidden><div class="prog"><figure class="prog-photo"><img src="images/program-beginner-700.webp" width="700" height="875" loading="lazy" alt="트레이너가 벤치에 누운 회원의 덤벨 프레스 동작을 지도하는 모습"><figcaption>초보 PT 티칭</figcaption></figure><div class="prog-body"><span class="kind">PT</span><h3 class="name">운동초보 1:1 PT</h3><p>운동이 처음인 분을 위한 1:1 수업입니다.</p><div class="plist"><div class="prow"><div><span class="nm">첫 등록 이벤트 <span class="pick">혜택</span></span><span class="ds">첫 등록하시면 헬스 1개월 이용과 1:1 PT 2회를 드립니다.</span></div><div class="pr">헬스 1개월<br>+ PT 2회</div></div></div><p class="vat">운동이 처음이어도 기초 동작부터 차근차근 안내합니다. 무료체험에서 운동 방향과 관리 계획을 함께 정합니다.</p></div></div></article></div>
         <aside class="side-card" data-reveal style="position:sticky;top:86px">
           <h3>한눈에 보기</h3>
-          <dl><dt>PT 10회+헬스 3개월</dt><dd>55만 원</dd><dt>첫 등록 이벤트</dt><dd>PT 회당 4만 원</dd><dt>평일</dt><dd>07:00–24:00</dd><dt>주말·공휴일</dt><dd>10:00–18:00</dd><dt>휴무</dt><dd>매월 1·3주 일요일</dd><dt>문의</dt><dd>010-2429-6772</dd></dl>
+          <dl><dt>첫 등록 이벤트</dt><dd>헬스 1개월 + PT 2회</dd><dt>평일</dt><dd>07:00–24:00</dd><dt>주말·공휴일</dt><dd>10:00–18:00</dd><dt>휴무</dt><dd>매월 1·3주 일요일</dd><dt>문의</dt><dd>010-2429-6772</dd></dl>
           <a class="btn btn-primary btn-sm" href="#book">무료체험 신청</a>
           <p class="fine">주차는 불가해 대중교통 이용을 권합니다. 무료체험은 네이버 예약으로 신청합니다.</p>
         </aside>
@@ -378,7 +396,7 @@ footer .foot-brand{letter-spacing:.3em}
           <a class="btn btn-ghost btn-sm" href="tel:+821024296772">전화하기</a>
         </div>
         <div class="map-card">
-          <div class="map-draw" role="img" aria-label="봉천동 인근 약도(실제 지도 아님)"></div>
+          <div id="map-live" class="map-live" role="region" aria-label="미래가그려짐 PT&amp;헬스 봉천역점 위치 지도 — 서울 관악구 은천로 37 정암빌딩 7층, 봉천역 인근"></div>
           <div class="map-foot"><span><b>미래가그려짐 PT&amp;헬스 봉천역점</b> · 봉천동</span><span>서울 관악구</span></div>
         </div>
       </div>
@@ -396,7 +414,7 @@ footer .foot-brand{letter-spacing:.3em}
   <section class="sec tight paper faq" id="faq">
     <div class="wrap">
       <div class="sec-head" data-reveal><div><span class="eyebrow">FAQ</span><h2>예약 전에 자주 묻는 것</h2></div></div>
-      <div data-reveal><details><summary>무료체험은 무엇을 하나요?</summary><p>바디닷 AI 체형분석, 통증·자세 확인, 근력검사와 맞춤 운동 체험, 운동 솔루션 안내까지 5단계로 진행됩니다.</p></details><details><summary>수강료는 얼마인가요?</summary><p>체형교정·통증관리·초보 PT 모두 PT 10회 + 헬스 3개월 55만 원입니다. 첫 등록 이벤트로 PT 회당 4만 원에 진행합니다.</p></details><details><summary>운영 시간은 어떻게 되나요?</summary><p>평일 07:00~24:00, 주말·공휴일 10:00~18:00이고 매월 1·3주 일요일은 휴무입니다.</p></details><details><summary>주차할 수 있나요?</summary><p>주차가 불가해 대중교통 이용을 권합니다. 서울 관악구 봉천로 37(은천로 37), 정암빌딩 7층입니다.</p></details></div>
+      <div data-reveal><details><summary>무료체험은 무엇을 하나요?</summary><p>바디닷 AI 체형분석, 통증·자세 확인, 근력검사와 맞춤 운동 체험, 운동 솔루션 안내까지 5단계로 진행됩니다.</p></details><details><summary>수강료는 얼마인가요?</summary><p>체형교정·통증관리·초보 PT 모두 첫 등록 이벤트로 헬스 1개월 + PT 2회 혜택을 드립니다. 정확한 수강료와 일정은 무료체험 상담에서 안내합니다.</p></details><details><summary>운영 시간은 어떻게 되나요?</summary><p>평일 07:00~24:00, 주말·공휴일 10:00~18:00이고 매월 1·3주 일요일은 휴무입니다.</p></details><details><summary>주차할 수 있나요?</summary><p>주차가 불가해 대중교통 이용을 권합니다. 서울 관악구 봉천로 37(은천로 37), 정암빌딩 7층입니다.</p></details></div>
     </div>
   </section>
 
@@ -498,6 +516,28 @@ footer .foot-brand{letter-spacing:.3em}
     });
   }, {rootMargin:'160px 0px'});
   vids.forEach(function(v){ io.observe(v); });
+})();
+</script>
+
+<script src="_assets/leaflet/leaflet.js"></script>
+<script>
+(function(){
+  var el = document.getElementById('map-live');
+  if(!el || !window.L) return;
+  var store = [37.4863545, 126.9395881];
+  var station = [37.482476, 126.941574];
+  var map = L.map(el, {scrollWheelZoom:false, minZoom:14, maxZoom:18, zoomControl:true});
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    maxZoom:19,
+    attribution:'&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> 기여자'
+  }).addTo(map);
+  var storeIcon = L.divIcon({className:'', html:'<span class="pin-store"></span>', iconSize:[34,34], iconAnchor:[17,34]});
+  L.marker(store, {icon:storeIcon, title:'미래가그려짐 PT&헬스 봉천역점', alt:'미래가그려짐 PT&헬스 봉천역점 위치'}).addTo(map)
+    .bindTooltip('<b>미래가그려짐</b> PT&amp;헬스 봉천역점', {permanent:true, direction:'top', className:'map-tip', offset:[0,-36]});
+  var stIcon = L.divIcon({className:'', html:'<span class="pin-station"></span>', iconSize:[12,12], iconAnchor:[6,6]});
+  L.marker(station, {icon:stIcon, title:'봉천역 2호선', alt:'봉천역 위치'}).addTo(map)
+    .bindTooltip('봉천역 <b>2호선</b>', {permanent:true, direction:'bottom', className:'map-tip map-tip-station', offset:[0,10]});
+  map.fitBounds([store, station], {paddingTopLeft:[46, 68], paddingBottomRight:[46, 46]});
 })();
 </script>
 </body>
