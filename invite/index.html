@@ -100,6 +100,7 @@ header.scrolled{box-shadow:0 12px 30px -28px rgba(22,18,14,.8);background:rgba(2
 .nav-links a:hover{color:var(--ink)}
 .nav-links a::after{content:"";position:absolute;left:0;right:100%;bottom:-2px;height:1.5px;background:var(--accent);transition:right .22s ease}
 .nav-links a:hover::after{right:0}
+.nav-links a.nav-check{color:var(--accent);font-weight:800}
 .nav-right{display:flex;align-items:center;gap:10px}
 .nav-toggle{display:none;width:46px;height:46px;border:1px solid var(--line);background:transparent;border-radius:12px;align-items:center;justify-content:center;cursor:pointer}
 .nav-toggle span{display:block;width:18px;height:1.5px;background:var(--ink);position:relative}
@@ -310,7 +311,7 @@ footer{padding:34px 0 54px;border-top:1px solid var(--line);font-size:12.5px;col
       <a href="#features">담기는 것</a>
       <a href="#pricing">요금제</a>
       <a href="#process">제작 과정</a>
-      <a href="../check/">무료 가게 진단</a>
+      <a href="../check/" class="nav-check">무료 가게 진단</a>
       <a href="../partner/">소개 파트너</a>
       <a href="#faq">자주 묻는 질문</a>
     </nav>

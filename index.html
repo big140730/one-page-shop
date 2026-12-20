@@ -81,6 +81,7 @@ header.scrolled{box-shadow:0 12px 30px -28px rgba(22,18,14,.8);background:rgba(2
 .logo .txt small{display:block;font-family:var(--sans);font-size:9.5px;letter-spacing:.28em;color:var(--muted-2);margin-top:1px;font-weight:700}
 .nav-links{display:flex;gap:clamp(14px,1.7vw,24px);font-size:14px;font-weight:600;color:var(--muted)}
 .nav-links a.nav-check{color:var(--accent);font-weight:800}
+.nav-links a.nav-partner{display:none}
 .nav-links a{text-decoration:none;padding:4px 0;position:relative}
 .nav-links a:hover{color:var(--ink)}
 .nav-links a::after{content:"";position:absolute;left:0;right:100%;bottom:-2px;height:1.5px;background:var(--accent);transition:right .22s ease}
@@ -91,6 +92,7 @@ header.scrolled{box-shadow:0 12px 30px -28px rgba(22,18,14,.8);background:rgba(2
 .nav-toggle span::before,.nav-toggle span::after{content:"";position:absolute;left:0;width:18px;height:1.5px;background:var(--ink)}
 .nav-toggle span::before{top:-6px}.nav-toggle span::after{top:6px}
 @media(max-width:960px){.nav-links{display:none}.nav-toggle{display:inline-flex}.nav-right .btn{display:none}}
+@media(min-width:1121px){.nav-links a.nav-partner{display:inline-block}}
 .mnav{display:none;border-top:1px solid var(--line-2);background:rgba(247,243,235,.98)}
 .mnav.open{display:block}
 .mnav ul{padding:10px 0 18px}
@@ -175,6 +177,7 @@ section{position:relative;padding:clamp(50px,6.6vw,94px) 0}
 .pcard::after{content:"";position:absolute;right:-40px;top:-40px;width:120px;height:120px;border:1px solid var(--line-2);border-radius:50%}
 .problem .band{margin-top:22px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;background:rgba(29,70,54,.06);border:1px solid rgba(29,70,54,.16);border-radius:var(--r-md);padding:22px 26px;font-size:15px}
 .problem .band b{font-weight:800}
+.problem .band-acts{display:flex;flex-wrap:wrap;gap:8px}
 @media(max-width:900px){.problem .cards{grid-template-columns:1fr}}
 /* place mock (inside problem) */
 .placeshot{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;display:flex;gap:14px;align-items:flex-start;margin-bottom:18px;max-width:560px}
@@ -544,6 +547,8 @@ details p + p{margin-top:8px}
 .final .actions{display:grid;grid-template-columns:repeat(2,max-content);gap:12px;margin-top:28px}
 @media(max-width:560px){.final .actions{grid-template-columns:1fr}.final .actions .btn{width:100%}}
 .final .actions .btn-wide{grid-column:1/-1}
+.final .final-partner{margin-top:18px;font-size:13px;color:rgba(247,243,235,.72)}
+.final .final-partner a{color:#f0b9a5;font-weight:700;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
 .final .box{background:rgba(255,255,255,.055);border:1px solid rgba(247,243,235,.18);border-radius:20px;padding:28px}
 .final .box h3{color:#fff;font-size:15px;margin-bottom:14px}
 .final .box ol{counter-reset:f;display:grid;gap:12px}
@@ -608,6 +613,7 @@ body::after{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opac
       <a href="#price">가격</a>
       <a href="#bundle">묶음 89,000</a>
       <a href="check/" class="nav-check">무료 진단</a>
+      <a href="partner/" class="nav-partner">소개 파트너</a>
       <a href="#faq">질문</a>
     </nav>
     <div class="nav-right">
@@ -766,7 +772,10 @@ body::after{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opac
       </div>
       <div class="band" data-reveal>
         <span>크게 만들 필요 없습니다. 손님이 <b>찾아오고, 전화하고, 예약하는 데 필요한 것</b>만 한 장에 담습니다.</span>
-        <a class="btn btn-ghost btn-sm" href="#work">완성된 예시 보기</a>
+        <div class="band-acts">
+          <a class="btn btn-accent btn-sm" href="check/">1분 무료 가게 진단 <span aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost btn-sm" href="#work">완성된 예시 보기</a>
+        </div>
       </div>
     </div>
   </section>
@@ -1387,6 +1396,7 @@ body::after{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opac
           <a class="btn btn-line-light" href="mailto:big140730@gmail.com?subject=%5B%ED%95%9C%EC%9E%A5%5D%20%EA%B0%80%EA%B2%8C%20%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80%20%EB%AC%B8%EC%9D%98">메일로 문의</a>
           <a class="btn btn-line-light" href="https://kmong.com/gig/913871" target="_blank" rel="noopener">크몽으로 안전결제</a>
         </div>
+        <p class="final-partner">지인 가게를 소개해 주시면 건당 20~30% 수수료를 드립니다. <a href="partner/">소개 파트너 안내 →</a></p>
       </div>
       <div class="box" data-reveal data-delay="1">
         <h3>신청서에 적으실 것</h3>
