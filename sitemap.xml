@@ -97,7 +97,7 @@
   </url>
   <url>
     <loc>https://hanjangpage.kr/note/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -198,6 +198,11 @@
   <url>
     <loc>https://hanjangpage.kr/note/shop-promo-reel-30s-guide/</loc>
     <lastmod>2026-12-19</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://hanjangpage.kr/note/naver-modoo-alternative-onepage/</loc>
+    <lastmod>2026-12-20</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>
