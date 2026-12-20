@@ -95,7 +95,7 @@ header.scrolled{box-shadow:0 12px 30px -28px rgba(22,18,14,.8);background:rgba(2
 .logo .txt{font-family:var(--serif);font-size:22px;letter-spacing:-.02em;line-height:1.05}
 .logo .txt small{display:block;font-family:var(--sans);font-size:10px;letter-spacing:.22em;color:var(--muted-2);margin-top:3px;font-weight:700}
 .logo .sub{font-size:12px;font-weight:700;color:var(--accent);border-left:1px solid var(--line);padding-left:11px;margin-left:3px;letter-spacing:-.01em}
-.nav-links{display:flex;gap:26px;font-size:14px;font-weight:600;color:var(--muted)}
+.nav-links{display:flex;gap:clamp(14px,1.6vw,22px);font-size:14px;font-weight:600;color:var(--muted)}
 .nav-links a{text-decoration:none;padding:4px 0;position:relative}
 .nav-links a:hover{color:var(--ink)}
 .nav-links a::after{content:"";position:absolute;left:0;right:100%;bottom:-2px;height:1.5px;background:var(--accent);transition:right .22s ease}
@@ -105,7 +105,7 @@ header.scrolled{box-shadow:0 12px 30px -28px rgba(22,18,14,.8);background:rgba(2
 .nav-toggle span{display:block;width:18px;height:1.5px;background:var(--ink);position:relative}
 .nav-toggle span::before,.nav-toggle span::after{content:"";position:absolute;left:0;width:18px;height:1.5px;background:var(--ink)}
 .nav-toggle span::before{top:-6px}.nav-toggle span::after{top:6px}
-@media(max-width:960px){.nav-links{display:none}.nav-toggle{display:inline-flex}.nav-right .btn{display:none}.logo .sub{display:none}}
+@media(max-width:1080px){.nav-links{display:none}.nav-toggle{display:inline-flex}.nav-right .btn{display:none}.logo .sub{display:none}}
 .mnav{display:none;border-top:1px solid var(--line-2);background:rgba(247,243,235,.98)}
 .mnav.open{display:block}
 .mnav ul{padding:8px 0 18px}
@@ -310,6 +310,8 @@ footer{padding:34px 0 54px;border-top:1px solid var(--line);font-size:12.5px;col
       <a href="#features">담기는 것</a>
       <a href="#pricing">요금제</a>
       <a href="#process">제작 과정</a>
+      <a href="../check/">무료 가게 진단</a>
+      <a href="../partner/">소개 파트너</a>
       <a href="#faq">자주 묻는 질문</a>
     </nav>
     <div class="nav-right">
@@ -325,6 +327,8 @@ footer{padding:34px 0 54px;border-top:1px solid var(--line);font-size:12.5px;col
         <li><a href="#pricing">요금제</a></li>
         <li><a href="#payapp">바로 결제</a></li>
         <li><a href="#process">제작 과정</a></li>
+        <li><a href="../check/">무료 가게 진단 (1분)</a></li>
+        <li><a href="../partner/">소개 파트너 (건당 20~30%)</a></li>
         <li><a href="#faq">자주 묻는 질문</a></li>
         <li><a class="btn btn-kakao" href="https://open.kakao.com/o/sCN37U1i" target="_blank" rel="noopener">카카오톡으로 상담하기</a></li>
       </ul>
@@ -669,7 +673,7 @@ footer{padding:34px 0 54px;border-top:1px solid var(--line);font-size:12.5px;col
   <div class="wrap">
     <div class="foot-row">
       <div class="foot-brand"><span class="mark" aria-hidden="true">한</span>한장 <span style="font-family:var(--sans);font-size:12.5px;color:var(--muted);margin-left:2px">초대장 한 장</span></div>
-      <div><a href="../">한장 홈</a> · <a href="../guide/">가게 홍보 가이드</a> · <a href="../note/">한장 노트</a> · <a href="mailto:big140730@gmail.com">big140730@gmail.com</a> · <a href="https://open.kakao.com/o/sCN37U1i" target="_blank" rel="noopener">카카오톡 1:1 상담</a></div>
+      <div><a href="../">한장 홈</a> · <a href="../check/">무료 가게 진단</a> · <a href="../partner/">소개 파트너</a> · <a href="../guide/">가게 홍보 가이드</a> · <a href="../note/">한장 노트</a> · <a href="mailto:big140730@gmail.com">big140730@gmail.com</a> · <a href="https://open.kakao.com/o/sCN37U1i" target="_blank" rel="noopener">카카오톡 1:1 상담</a></div>
     </div>
     <div class="biz">
       <p><b>컴퍼니(jun)</b> · 대표 김민준 · 사업자등록번호 106-40-74733</p>
