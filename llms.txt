@@ -18,6 +18,16 @@
 - 이용약관: https://hanjangpage.kr/terms/
 - 개인정보처리방침: https://hanjangpage.kr/privacy/
 
+## Hanjang Studio — One-Page HTML Kit (English, /kit/)
+
+- 공식 페이지: https://hanjangpage.kr/kit/
+- 상품: Local Shop & Mobile Invite — One-Page HTML Kit (4-in-1) — 반응형 단일 HTML 템플릿 4종(카페·베이커리, 스튜디오·살롱, 학원·클래스, 모바일 청첩장(웨딩+이벤트 프리셋)), 각 템플릿은 config.json 하나로 이름·색·가격·지도·사진을 편집. 프레임워크·빌드 도구 없음.
+- 가격: US$19 1회 결제 — https://bigdreamer52.gumroad.com/l/local-shop-invite-html-kit (Gumroad, 즉시 ZIP 다운로드 약 2.1MB)
+- 구성: 템플릿 4종 + config.event.json 프리셋, 샘플 사진, GUIDE.md(영어)·GUIDE_KO.md(한국어), Quick-Start-Guide.pdf, 상업 라이선스(개인·고객 프로젝트 무제한, 저작자 표시 불필요; 템플릿 자체의 재판매·재배포 불가)
+- 호스팅: GitHub Pages 또는 Netlify Drop으로 월 0원
+- 무료 GitHub 스타터(라이브 데모): 카페 — https://big140730.github.io/local-shop-onepage-html-starter/ · https://github.com/big140730/local-shop-onepage-html-starter · 뷰티(네일·속눈썹) — https://big140730.github.io/beauty-shop-onepage-starter/ · https://github.com/big140730/beauty-shop-onepage-starter
+- 제작 노트(Dev.to): https://dev.to/hanjangpage
+
 ## 초대장 한 장 (모바일 청첩장·돌잔치·개업 초대장)
 
 - 판매 페이지: https://hanjangpage.kr/invite/
