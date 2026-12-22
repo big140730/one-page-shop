@@ -511,6 +511,61 @@ body::after{display:none}
 @media(max-width:560px){.hero h1{font-size:clamp(27px,7.2vw,34px)}.hero-actions{gap:8px}.btn{font-size:14.5px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
 
+/* ===== 실제 납품 사례 · 무료 자료 (2026-12-22) ===== */
+.cases-sect{background:var(--bg-2)}
+.cs-main{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(22px,3.4vw,48px);align-items:center;background:#fff;border:1px solid var(--line);border-radius:20px;padding:clamp(22px,3vw,40px);margin-bottom:20px}
+.cs-tag{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;letter-spacing:-.01em;color:var(--blue);background:var(--blue-tint);border-radius:6px;padding:5px 10px}
+.cs-main h3{font-size:clamp(22px,2.4vw,29px);font-weight:700;letter-spacing:-.035em;line-height:1.36;margin:16px 0 12px}
+.cs-main h3 em{font-style:normal;color:var(--blue)}
+.cs-main p{font-size:14.5px;color:var(--sub);line-height:1.7}
+.cs-facts{display:flex;flex-direction:column;gap:8px;margin:18px 0 20px;padding-top:18px;border-top:1px solid var(--line)}
+.cs-facts li{display:flex;gap:12px;line-height:1.55;font-size:13.5px}
+.cs-facts b{flex:none;width:62px;color:var(--ink);font-weight:600;white-space:nowrap}
+.cs-facts span{color:var(--sub);min-width:0}
+.cs-links{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;font-size:13.5px;font-weight:600}
+.cs-links .textlink{color:var(--blue);text-decoration:none}
+.cs-links .textlink:hover{text-decoration:underline;text-underline-offset:3px}
+.cs-shots{display:flex;align-items:flex-end;justify-content:center;gap:12px;min-width:0}
+.cs-desk{flex:1;min-width:0;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:#fff;box-shadow:var(--shadow-2)}
+.cs-desk .bar{display:flex;align-items:center;gap:6px;padding:9px 12px;background:var(--bg-2);border-bottom:1px solid var(--line)}
+.cs-desk .bar i{display:block;width:8px;height:8px;border-radius:50%;background:#d1d6db}
+.cs-desk .bar span{margin-left:8px;font-size:11px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cs-desk img{display:block;width:100%;height:auto}
+.cs-phone{flex:none;width:clamp(92px,21%,128px);border-radius:18px;padding:4px;background:#191f28;margin-bottom:12px;overflow:hidden}
+.cs-phone img{display:block;width:100%;height:auto;border-radius:14px}
+.cs-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.cs-card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;min-width:0}
+.cs-shot{position:relative;background:var(--bg-3);padding:20px 20px 0;display:flex;justify-content:center;overflow:hidden}
+.cs-shot img{display:block;width:auto;max-width:100%;max-height:300px;border-radius:10px 10px 0 0;border:1px solid var(--line);border-bottom:0;object-fit:cover;object-position:top center}
+.cs-shot.wide img{width:100%;max-height:none;object-fit:contain}
+.cs-chip{position:absolute;top:14px;left:14px;z-index:2;display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:600;color:var(--sub);background:#fff;border:1px solid var(--line);padding:5px 10px;border-radius:6px;max-width:calc(100% - 28px)}
+.cs-body{padding:22px 24px 26px;display:flex;flex-direction:column;gap:8px;flex:1}
+.cs-kicker{font-size:12.5px;font-weight:700;color:var(--blue)}
+.cs-card h3{font-weight:700;font-size:21px;letter-spacing:-.03em;line-height:1.36}
+.cs-card p{font-size:14px;color:var(--sub);line-height:1.7}
+.cs-card .cs-links{margin-top:auto;padding-top:16px;border-top:1px solid var(--line)}
+.cs-card .cs-links a{color:var(--blue);text-decoration:none}
+.cs-card .cs-links a:hover{text-decoration:underline;text-underline-offset:3px}
+.cs-note{margin-top:16px;font-size:12.5px;color:var(--muted);line-height:1.7}
+.res-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:16px}
+.res-card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;min-width:0}
+.res-card.pdf{background:var(--blue);border-color:var(--blue);color:#fff}
+.res-tag{align-self:flex-start;font-size:12px;font-weight:600;letter-spacing:-.01em;color:var(--blue-h);background:var(--blue-tint);border-radius:6px;padding:5px 10px}
+.res-card.pdf .res-tag{background:rgba(255,255,255,.18);color:#fff}
+.res-card h3{margin:14px 0 10px;font-size:20px;line-height:1.36;letter-spacing:-.03em;font-weight:700}
+.res-card p{font-size:14px;color:var(--sub);line-height:1.68;flex:1}
+.res-card.pdf p{color:rgba(255,255,255,.88)}
+.res-card ul{display:grid;gap:6px;margin-top:12px;font-size:13px;color:var(--ink-2);line-height:1.55}
+.res-card ul li{display:flex;gap:8px;align-items:flex-start}
+.res-card ul li::before{content:"✓";font-weight:800;color:var(--blue);flex:none}
+.res-card.pdf ul{color:#fff}
+.res-card.pdf ul li::before{color:#fff}
+.res-card .btn{margin-top:18px;width:100%;min-height:48px;font-size:14px}
+.res-card.pdf .btn{background:#fff;color:var(--blue-h);font-weight:700;box-shadow:none}
+.res-card.pdf .btn:hover{background:#f2f4f6}
+@media(max-width:900px){.cs-main{grid-template-columns:1fr;gap:20px}.cs-shots{order:-1}.cs-grid{grid-template-columns:1fr}.res-grid{grid-template-columns:1fr 1fr}.res-card.pdf{grid-column:1 / -1}}
+@media(max-width:560px){.cs-main{padding:18px 16px 22px;border-radius:16px}.cs-phone{width:86px}.cs-card .cs-shot img{max-height:250px}.res-grid{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
@@ -526,6 +581,7 @@ body::after{display:none}
     </a>
     <nav class="nav-links" aria-label="주요 메뉴">
       <a href="#quiz">진단하기</a>
+      <a href="#cases">납품 사례</a>
       <a href="#items">5가지 항목</a>
       <a href="#plans">점수별 처방</a>
       <a href="#pricing">요금</a>
@@ -540,6 +596,8 @@ body::after{display:none}
     <div class="wrap">
       <ul>
         <li><a href="#quiz">무료 진단 시작</a></li>
+        <li><a href="#cases">실제 납품 사례</a></li>
+        <li><a href="#res">무료 자료 &amp; 상품</a></li>
         <li><a href="#items">왜 5가지를 보나요</a></li>
         <li><a href="#plans">점수대별 처방</a></li>
         <li><a href="#pricing">한장 요금</a></li>
@@ -570,6 +628,7 @@ body::after{display:none}
           <p><b>“우리 가게, 검색하면 뭐가 나오지?”</b> 손님이 검색·인스타·카톡에서 우리 가게를 찾는 길을 다섯 눈으로 점검합니다. 답은 아는 대로 편하게 고르시면 됩니다.</p>
         </div>
         <div class="hero-links">
+          <a href="#cases">실제 납품 사례 보기</a>
           <a href="#items">5가지 항목 먼저 보기</a>
           <a href="#pricing">한장 요금 보기</a>
           <a href="../invite/">초대장 한 장</a>
@@ -593,6 +652,75 @@ body::after{display:none}
         <section class="result-card" id="result" hidden aria-live="polite" aria-label="진단 결과"></section>
         <noscript><p style="margin-top:14px;font-size:13px;color:var(--muted)">진단기는 자바스크립트를 켜야 동작합니다. 아래 5가지 항목을 직접 확인하시거나 <a href="../#price" style="text-decoration:underline">한장 요금</a>을 봐 주세요.</p></noscript>
       </div>
+    </div>
+  </section>
+
+  <section class="sect cases-sect" id="cases">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Real work · 실제 납품 사례</span>
+        <h2>말이 아니라,<br>실제로 납품한 페이지와 계정</h2>
+        <p class="lead">실제로 결제해 납품한 페이지와 직접 운영 중인 계정입니다. 아래 화면은 지금 열리는 실제 페이지와 게시물입니다.</p>
+      </div>
+
+      <article class="cs-main">
+        <div>
+          <span class="cs-tag">유료 고객 1호 · 2026. 12. 17.</span>
+          <h3>미래가그려짐 PT&amp;헬스 봉천역점<br><em>아임웹 6개 메뉴를 한 페이지로</em></h3>
+          <p>서울 관악 봉천역의 1:1 PT·체형교정 센터입니다. 12/17 크몽 69,000원 결제 후, 아임웹 6개 메뉴와 네이버 플레이스로 넘기던 상담 동선을 한 페이지로 정리했습니다. 12/19 요청한 수정 3건은 같은 날 반영했습니다.</p>
+          <ul class="cs-facts">
+            <li><b>납품물</b><span>대표 PT 영상 34초 · 티칭 클립 5개 · 무료체험 신청 폼 · 프로그램 가격표 · 실제 지도 · FAQ</span></li>
+            <li><b>진행</b><span>무료 시안 → 크몽 결제(2026. 12. 17.) → 수정 3건 당일 반영(12. 19.)</span></li>
+            <li><b>공개 범위</b><span>센터가 공개한 정보와 공개 동의(기존 모자이크 유지) 범위 안에서만 소개합니다</span></li>
+          </ul>
+          <div class="cs-links">
+            <a class="btn btn-primary btn-sm" href="../mggym/" target="_blank" rel="noopener">제작 페이지 열어보기 →</a>
+            <a class="btn btn-ghost btn-sm" href="../note/pt-gym-renewal-case/">전→후 사례 글</a>
+            <a class="textlink" href="https://www.instagram.com/p/DhMhwTEEjyw/" target="_blank" rel="noopener">인스타 카드뉴스 보기</a>
+          </div>
+        </div>
+        <div class="cs-shots">
+          <div class="cs-desk">
+            <div class="bar"><i></i><i></i><i></i><span>hanjangpage.kr/mggym/</span></div>
+            <img src="../assets/img/case-mggym-desktop-900.webp" width="900" height="580" loading="lazy" alt="미래가그려짐 PT&amp;헬스 봉천역점 한장 페이지의 데스크톱 화면">
+          </div>
+          <div class="cs-phone"><img src="../assets/img/case-mggym-mobile-390.webp" width="390" height="820" loading="lazy" alt="같은 페이지의 휴대폰 화면 — 아래 고정 버튼으로 전화·무료체험 신청"></div>
+        </div>
+      </article>
+
+      <div class="cs-grid">
+        <article class="cs-card">
+          <div class="cs-shot wide">
+            <span class="cs-chip">@kimminjuntkd · 2026-12-19~25 7일치</span>
+            <img src="../assets/manage/case-tkd-week.webp" width="1400" height="920" loading="lazy" alt="김민준태권도장 인스타그램 @kimminjuntkd에 하루 1건씩 게시한 7일치 피드 15장 미리보기 — 실사 사진, 학부모 Q&amp;A 캐러셀, 성인반 카드, 휴무·크리스마스 안내">
+          </div>
+          <div class="cs-body">
+            <span class="cs-kicker">매일 1건 · 7일치 세트 제작</span>
+            <h3>김민준태권도장 @kimminjuntkd<br>하루 1건, 7일치 피드를 통째로</h3>
+            <p>실사 수업 사진·학부모 Q&amp;A 캐러셀 7장·성인반 카드·휴무 안내·인사 카드까지 한 주 세트 15장. 원생 얼굴은 전부 블러 처리하고, 가격·시간·위치는 확인된 사실만 적습니다.</p>
+            <div class="cs-links">
+              <a href="https://www.instagram.com/p/DhMa6_eJ4fq/" target="_blank" rel="noopener">12/21 게시물 보기 →</a>
+              <a href="https://www.instagram.com/kimminjuntkd/" target="_blank" rel="noopener">계정 열기</a>
+            </div>
+          </div>
+        </article>
+        <article class="cs-card">
+          <div class="cs-shot">
+            <span class="cs-chip">@hanjang.page · 12/21 카드뉴스</span>
+            <img src="../assets/manage/case-beforeafter-after.webp" width="780" height="975" loading="lazy" alt="한장 인스타그램 @hanjang.page에 게시한 미래가그려짐 납품 전→후 카드뉴스 3장 — 한 페이지에서 전부 보입니다">
+          </div>
+          <div class="cs-body">
+            <span class="cs-kicker">납품 전→후 · 카드뉴스</span>
+            <h3>한장 @hanjang.page<br>납품 전→후를 카드뉴스로</h3>
+            <p>서비스를 말로만 설명하지 않고, 실제 납품 전→후와 결제·예약 흐름을 카드뉴스로 만들어 매일 올리고 있습니다.</p>
+            <div class="cs-links">
+              <a href="https://www.instagram.com/p/DhMhwTEEjyw/" target="_blank" rel="noopener">전→후 카드뉴스 보기 →</a>
+              <a href="https://www.instagram.com/hanjang.page/" target="_blank" rel="noopener">계정 열기</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="cs-note">사례는 운영자가 직접 운영하는 계정(@kimminjuntkd, @hanjang.page)과 첫 유료 고객의 공개 동의 범위 안에서 소개합니다. 게시물 수·수치는 2026-12-21 기준입니다. 사례 노출을 원치 않으시면 요청 한 줄로 바로 내립니다.</p>
     </div>
   </section>
 
@@ -742,6 +870,51 @@ body::after{display:none}
         <a class="btn btn-ghost btn-sm" href="../invite/">초대장 한 장 보기 →</a>
       </div>
       <p class="price-note">※ 요금·구성은 2026년 12월 20일 기준입니다. 결제는 페이앱(PayApp) 직접결제 또는 크몽 안전결제를 이용하실 수 있으며, 무료 시안 신청 후 마음에 드실 때만 결제하시면 됩니다. 자세한 조건은 <a href="../terms/" style="text-decoration:underline">이용약관</a>을 따릅니다.</p>
+    </div>
+  </section>
+
+  <section class="sect" id="res">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Free guide &amp; next step</span>
+        <h2>함께 보면 좋은<br>무료 자료 &amp; 상품</h2>
+        <p class="lead">진단 결과를 더 구체적으로 써먹을 무료 자료와, 오늘 바로 이어서 맡길 수 있는 서비스입니다.</p>
+      </div>
+      <div class="res-grid">
+        <article class="res-card pdf">
+          <span class="res-tag">무료 PDF · 12쪽 · 2027년판</span>
+          <h3>「동네 가게 · 학원<br>인스타 1페이지 점검표 (2027년판)」</h3>
+          <p>10문항 자기점검 · 점수 진단 · 예약으로 이어지는 DM 답장 템플릿 3개 — 5분이면 끝납니다.</p>
+          <ul>
+            <li>프로필 이름·위치·링크·하이라이트 점검</li>
+            <li>최근 게시일·가격 표시·DM 흐름·예약 버튼 점검</li>
+            <li>점수대별 진단 + 복사해 쓰는 DM 답장 템플릿 3개</li>
+          </ul>
+          <a class="btn btn-accent" href="../assets/manage/hanjang_insta_checklist_2027.pdf" target="_blank" rel="noopener" download="hanjang_insta_checklist_2027.pdf">점검표 PDF 무료로 받기</a>
+        </article>
+        <article class="res-card">
+          <span class="res-tag">월간 운영 대행 · /manage/</span>
+          <h3>인스타·릴스·플레이스,<br>매달 대신 만들어 드립니다</h3>
+          <p>월 1회 사진과 소식만 보내주시면 카드뉴스·30초 릴스·네이버 플레이스 소식을 매달 만들어 드립니다. 계정 비밀번호는 묻지 않고 자동결제도 없습니다.</p>
+          <ul>
+            <li>첫 달 체험가 99,000원부터</li>
+            <li>자동결제 없음 · 비밀번호 요구 안 함</li>
+            <li>한 달만 써보고 결정</li>
+          </ul>
+          <a class="btn btn-ghost" href="../manage/">월간 운영 대행 보기 →</a>
+        </article>
+        <article class="res-card">
+          <span class="res-tag">초대장 한 장 · /invite/</span>
+          <h3>모바일 청첩장 · 돌잔치 ·<br>개업 초대장, 하루 만에</h3>
+          <p>D-day 카운트다운·갤러리·지도·계좌번호 복사·RSVP·방명록까지 링크 한 장으로 열어 드립니다. 베이직 29,000원부터, 1일 완성.</p>
+          <ul>
+            <li>베이직 29,000 · 스탠다드 39,000 · 프리미엄 59,000원</li>
+            <li>모든 금액 부가세 포함</li>
+            <li>첫 시안 무료 · 마음에 들 때만 결제</li>
+          </ul>
+          <a class="btn btn-ghost" href="../invite/">초대장 한 장 보기 →</a>
+        </article>
+      </div>
     </div>
   </section>
 
