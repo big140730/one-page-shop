@@ -25,7 +25,7 @@
 - 가격: US$19 1회 결제 — https://bigdreamer52.gumroad.com/l/local-shop-invite-html-kit (Gumroad, 즉시 ZIP 다운로드 약 2.1MB)
 - 구성: 템플릿 4종 + config.event.json 프리셋, 샘플 사진, GUIDE.md(영어)·GUIDE_KO.md(한국어), Quick-Start-Guide.pdf, 상업 라이선스(개인·고객 프로젝트 무제한, 저작자 표시 불필요; 템플릿 자체의 재판매·재배포 불가)
 - 호스팅: GitHub Pages 또는 Netlify Drop으로 월 0원
-- 무료 GitHub 스타터 3종(라이브 데모): 카페 — https://big140730.github.io/local-shop-onepage-html-starter/ · https://github.com/big140730/local-shop-onepage-html-starter · 뷰티(네일·속눈썹) — https://big140730.github.io/beauty-shop-onepage-starter/ · https://github.com/big140730/beauty-shop-onepage-starter · 피트니스(필라테스·스트렝스: 주간 시간표·멤버십·무료 체험 폼) — https://big140730.github.io/fitness-studio-onepage-starter/ · https://github.com/big140730/fitness-studio-onepage-starter
+- 무료 GitHub 스타터 4종(라이브 데모): 카페 — https://big140730.github.io/local-shop-onepage-html-starter/ · https://github.com/big140730/local-shop-onepage-html-starter · 뷰티(네일·속눈썹) — https://big140730.github.io/beauty-shop-onepage-starter/ · https://github.com/big140730/beauty-shop-onepage-starter · 피트니스(필라테스·스트렝스: 주간 시간표·멤버십·무료 체험 폼) — https://big140730.github.io/fitness-studio-onepage-starter/ · https://github.com/big140730/fitness-studio-onepage-starter · 모바일 초대장(D-day 카운트다운·RSVP 폼·주소/계좌 원터치 복사·타임라인·갤러리) — https://big140730.github.io/mobile-invite-onepage-starter/ · https://github.com/big140730/mobile-invite-onepage-starter
 - 제작 노트(Dev.to): https://dev.to/hanjangpage
 
 ## 초대장 한 장 (모바일 청첩장·돌잔치·개업 초대장)
