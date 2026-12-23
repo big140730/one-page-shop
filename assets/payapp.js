@@ -1,9 +1,10 @@
 /*!
  * 한장 — 페이앱(PayApp) 직접결제 스위치
  * ---------------------------------------------------------------
- * 고칠 곳은 아래 두 군데뿐입니다. 페이앱 가입·심사가 끝나면
- *   1) PAYAPP_LIVE: false → true
- *   2) PAYAPP_LINKS 의 세 칸에 페이앱에서 받은 결제 링크를 붙여넣기
+ * 2026-12-23 임시 비활성화: 페이앱 SGI 보증보험 심사 통과 확인 전까지
+ * PAYAPP_LIVE = false 로 꺼 둡니다(링크·코드는 그대로 보존).
+ * 다시 켤 때는 PAYAPP_LIVE: false → true 로 바꾸고, index.html 안의
+ * 주석 처리된 PAYAPP 블록·직접결제 버튼을 되살리면 됩니다.
  *
  * - PAYAPP_LIVE 가 false 이거나 링크가 비어 있으면 사이트에 결제 버튼이
  *   전혀 나오지 않습니다(깨진 버튼·빈 링크 없음).
@@ -11,7 +12,7 @@
  * - https 주소만 결제 링크로 인정합니다.
  */
 window.HANJANG_PAYAPP = {
-  PAYAPP_LIVE: true,
+  PAYAPP_LIVE: false, /* 2026-12-23 임시 비활성화 · 재개 시 true */
   PAYAPP_LINKS: {
     bundle: "https://www.payapp.kr/L/z4qjs9",     /* 홈페이지 + 홍보 릴스 1편 묶음 89,000원 — 페이앱 결제 링크 */
     basic: "https://www.payapp.kr/L/z4qeR9",      /* 베이직 39,000원 — 페이앱 결제 링크 */

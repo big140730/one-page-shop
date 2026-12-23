@@ -229,6 +229,7 @@ header.scrolled{border-bottom-color:var(--line)}
 @media(max-width:900px){.pricing{grid-template-columns:1fr;gap:24px;max-width:540px;margin:0 auto}.plan.featured{box-shadow:none}.plan .pdesc{min-height:0}}
 /* payapp + kmong boxes */
 .payapp{margin-top:20px;background:var(--bg-2);border:1px solid var(--line);border-radius:20px;padding:24px 26px}
+.payapp[hidden]{display:none}
 .payapp .ph{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 18px;margin-bottom:6px}
 .payapp h3{font-size:18px;letter-spacing:-.03em}
 .payapp .pl{font-size:12.5px;color:var(--muted)}
@@ -238,6 +239,9 @@ header.scrolled{border-bottom-color:var(--line)}
 .pay-btn{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:10px;background:#fff;color:var(--ink);font-weight:600;font-size:14px;text-decoration:none;border:1px solid #d1d6db;transition:background .16s ease,border-color .16s ease}
 .pay-btn:hover{background:var(--blue-tint);border-color:var(--blue)}
 .pay-btn[hidden]{display:none}
+.pay-grid-2{grid-template-columns:repeat(2,1fr)}
+.pay-btn-kakao{background:#fee500;border-color:#fee500;color:#191600}
+.pay-btn-kakao:hover{background:#ffe93d;border-color:#ffe93d}
 .payapp.kmong{background:var(--blue-tint);border-color:var(--blue-line)}
 .payapp.kmong .pl{color:var(--blue-h);font-weight:600}
 .payapp.kmong .pay-btn{background:var(--blue);color:#fff;border-color:var(--blue)}
@@ -382,7 +386,7 @@ footer{padding:40px 0 56px;border-top:1px solid var(--line);font-size:12.5px;col
         <li><a href="#samples">샘플 3종</a></li>
         <li><a href="#features">담기는 것</a></li>
         <li><a href="#pricing">요금제</a></li>
-        <li><a href="#payapp">바로 결제</a></li>
+        <li><a href="#pay-guide">바로 결제</a></li>
         <li><a href="#process">제작 과정</a></li>
         <li><a href="../check/">무료 가게 진단 (1분)</a></li>
         <li><a href="../partner/">소개 파트너 (건당 20~30%)</a></li>
@@ -593,21 +597,33 @@ footer{padding:40px 0 56px;border-top:1px solid var(--line);font-size:12.5px;col
         </article>
       </div>
 
-      <p class="price-note"><span><i></i>모든 금액 부가세 포함</span><span><i></i>카카오톡 상담 · 페이앱 · 크몽(#948204) 바로 결제</span><span><i></i>결제·환불 조건은 <a href="../terms/" style="text-decoration:underline">이용약관</a>을 따릅니다</span></p>
+      <p class="price-note"><span><i></i>모든 금액 부가세 포함</span><span><i></i>카카오톡 상담 · 크몽(#948204) 안전결제</span><span><i></i>결제·환불 조건은 <a href="../terms/" style="text-decoration:underline">이용약관</a>을 따릅니다</span></p>
 
-      <!-- PAYAPP PLACEHOLDER -->
-      <div class="payapp" id="payapp">
+      <!-- PAYAPP 임시 비활성화 (2026-12-23 · hidden + assets/invite/invite-payapp.js PAYAPP_LIVE = false · 재개 시 hidden 제거 + PAYAPP_LIVE = true) -->
+      <div class="payapp" id="payapp" hidden>
         <div class="ph">
           <h3>바로 결제하기 · 페이앱(PayApp)</h3>
           <span class="pl">결제 후 카카오톡으로 행사 정보를 보내 주세요</span>
         </div>
         <p class="pd">페이앱(PayApp)으로 안전하게 바로 결제하실 수 있습니다. 결제 후 <a href="https://open.kakao.com/o/sCN37U1i" target="_blank" rel="noopener" style="color:var(--accent);font-weight:800;text-decoration:underline;text-underline-offset:2px">카카오톡 1:1 오픈채팅</a>으로 성함·연락처·행사 정보를 보내 주시면 1일 안에 초대장 시안을 열어 드립니다.</p>
         <div class="pay-grid">
-          <a class="pay-btn" id="payapp-basic" data-payapp="basic" href="https://www.payapp.kr/L/z4qjw1" target="_blank" rel="noopener noreferrer">베이직 29,000원 결제</a>
-          <a class="pay-btn" id="payapp-standard" data-payapp="standard" href="https://www.payapp.kr/L/z4qjxE" target="_blank" rel="noopener noreferrer">스탠다드 39,000원 결제</a>
-          <a class="pay-btn" id="payapp-premium" data-payapp="premium" href="https://www.payapp.kr/L/z4qjyB" target="_blank" rel="noopener noreferrer">프리미엄 59,000원 결제</a>
+          <a class="pay-btn" id="payapp-basic" data-payapp="basic" data-payapp-href="https://www.payapp.kr/L/z4qjw1">베이직 29,000원 결제</a>
+          <a class="pay-btn" id="payapp-standard" data-payapp="standard" data-payapp-href="https://www.payapp.kr/L/z4qjxE">스탠다드 39,000원 결제</a>
+          <a class="pay-btn" id="payapp-premium" data-payapp="premium" data-payapp-href="https://www.payapp.kr/L/z4qjyB">프리미엄 59,000원 결제</a>
         </div>
         <p class="pay-note" id="payapp-placeholder" hidden>페이앱 결제 버튼을 준비 중입니다. <a href="https://open.kakao.com/o/sCN37U1i" target="_blank" rel="noopener">카카오톡 1:1 오픈채팅</a>으로 신청해 주시면 구성을 확인한 뒤 결제 링크를 보내드립니다.</p>
+      </div>
+
+      <div class="payapp" id="pay-guide">
+        <div class="ph">
+          <h3>결제는 크몽 안전결제 또는 카카오톡 상담 후 진행됩니다.</h3>
+          <span class="pl">무료 시안 먼저 · 마음에 드실 때만 결제</span>
+        </div>
+        <p class="pd">크몽에서 안전하게 결제하시거나, 카카오톡으로 무료 시안·상담을 신청해 주세요. 결제 후 카카오톡으로 성함·연락처·행사 정보를 보내 주시면 1일 안에 초대장 시안을 열어 드립니다.</p>
+        <div class="pay-grid pay-grid-2">
+          <a class="pay-btn" href="https://kmong.com/gig/948204" target="_blank" rel="noopener noreferrer">크몽으로 안전결제하기</a>
+          <a class="pay-btn pay-btn-kakao" href="https://open.kakao.com/o/sCN37U1i" target="_blank" rel="noopener">카카오톡으로 무료 시안·상담 신청</a>
+        </div>
       </div>
 
       <div class="payapp kmong" id="kmong">

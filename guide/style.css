@@ -123,3 +123,17 @@ figure.shot figcaption{margin-top:8px;font-size:12.5px;color:var(--muted)}
 .bundle-strip .btn{min-height:46px;font-size:13.5px}
 .bundle-strip .btn-accent{background:var(--blue);color:#fff}
 @media(max-width:560px){.bundle-strip .btn{width:100%}}
+
+/* paynote — 페이앱 직접결제 임시 비활성화(2026-12-23) 후 크몽 안전결제·카카오톡 상담 안내 */
+.paynote{margin:16px 0 0;padding:18px 20px;border:1px solid var(--line);border-radius:14px;background:#fff}
+.paynote b{display:block;font-size:15.5px;line-height:1.45;letter-spacing:-.02em;color:var(--ink);font-weight:700}
+.paynote p{margin:6px 0 0;font-size:13px;line-height:1.7;color:var(--sub)}
+.paynote .paynote-acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.paynote .paynote-acts .btn{min-height:46px;font-size:14px}
+.paynote .btn-kakao{background:#fee500;color:#191600}
+.paynote .btn-kakao:hover{background:#ffe93d}
+.paynote p.paynote-fine{margin-top:10px;font-size:12px;color:var(--muted)}
+.paynote p a{color:var(--blue);text-decoration:underline;text-underline-offset:2px}
+.paynote .btn-accent{color:#fff}
+.paynote .btn-kakao{color:#191600}
+@media(max-width:560px){.paynote{padding:16px}.paynote .paynote-acts{display:grid;grid-template-columns:1fr}.paynote .paynote-acts .btn{width:100%}}

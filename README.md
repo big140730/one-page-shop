@@ -49,12 +49,17 @@ SHOT_DIR=qa/shots python3 qa/verify.py
 
 `verify.py`는 메인·예시 3종·가이드·맞춤 시안을 390px/1280px로 열어 가로 스크롤·콘솔 오류·깨진 이미지를 확인하고, 업종 전환·검색 시뮬레이터·견적 계산·메뉴 필터·예약 시트·맞춤 시안 문의 시트/필터/주소 복사를 실제로 클릭해 검증합니다. 결과는 `qa/live_report.json`에 남습니다. 시안 3차 4곳은 `qa/verify_previews4.py`(결과 `qa/preview4_report.json`), 5차 3곳(칠링네일·네일무다·꼼꼼하개)은 `qa/verify_previews5.py`(결과 `qa/preview5_report.json`)로 따로 검증합니다.
 
-## 페이앱(PayApp) 직접결제 — 라이브 켜짐 (2026-12-18 기준)
+## 페이앱(PayApp) 직접결제 — 임시 비활성화 (2026-12-23)
 
-`assets/payapp.js` 맨 위 두 곳으로 켜고 끕니다.
+페이앱 SGI 보증보험 심사 통과 여부 확인 전까지 사이트의 페이앱 직접결제 버튼을 닫아 두었습니다. 결제 동선은 **크몽 안전결제 또는 카카오톡 상담**으로만 연결됩니다.
 
-1. `PAYAPP_LIVE` — **현재 `true`**, 라이브에 켜져 있음
-2. `PAYAPP_LINKS` — 베이직·스탠다드·프리미엄 3종 링크 연결 완료
+- `assets/payapp.js` · `assets/invite/invite-payapp.js` 의 `PAYAPP_LIVE` — **현재 `false`** (링크·코드는 그대로 보존)
+- `index.html`: `#payapp` 블록·`#bundle` 결제 버튼·FAQ·최종 CTA의 페이앱 링크를 HTML 주석으로 비활성화하고, `#pay-guide` 블록에 「결제는 크몽 안전결제 또는 카카오톡 상담 후 진행됩니다.」 안내 + 크몽(`#913871`)·카카오톡 버튼을 넣었습니다.
+- `invite/index.html`: `#payapp` 블록에 `hidden` 추가 + `#pay-guide` 안내 블록(크몽 `#948204` · 카카오톡) 추가.
+- `check/index.html` 요금 카드·결과 카드·묶음 막대, `note/`·`guide/` 글 24편의 결제 CTA, `preview/` 20페이지의 199,000원 결제 링크, `partner/` 결제 수단 표기도 크몽·카카오톡으로 교체했습니다.
+- `manage/`, `jp/`, `kit/` 은 원래 페이앱 직접결제가 없어 그대로입니다.
+- 다시 켜는 방법: `PAYAPP_LIVE: true` 로 되돌리고, `index.html`·`invite/index.html` 의 `PAYAPP` 주석을 해제한 뒤 각 결제 안내 블록(`#pay-guide`, `.paynote`)을 원래 페이앱 버튼으로 되돌립니다.
+- `PAYAPP_LINKS` (보존된 페이앱 결제 링크)
 
 | 상품 | 금액 | 페이앱 결제 링크 |
 | --- | --- | --- |
@@ -62,14 +67,6 @@ SHOT_DIR=qa/shots python3 qa/verify.py
 | 베이직 | 39,000원 | https://www.payapp.kr/L/z4qeR9 |
 | 스탠다드 | 69,000원 | https://www.payapp.kr/L/z4qeSF |
 | 프리미엄 | 119,000원 | https://www.payapp.kr/L/z4qeTD |
-
-- 묶음 89,000원 = 한장 스탠다드 원페이지(69,000원) + 30초 홍보 릴스 1편(29,000원) → 단품 합계 98,000원에서 9,000원 절약(부가세 포함). 대표 상품이라 가격 섹션 맨 위 `#bundle` 카드·페이앱 블록 첫 버튼(`data-payapp="bundle"`)·히어로·상단 바·최종 CTA에 연결했습니다. 크몽에는 묶음 상품이 없어 한장 `#913871`·릴스 `#923003`을 따로 주문합니다(각각 주문 시 98,000원 + 결제 수수료 4.5% 부가세 포함).
-- 해외 시안 20페이지(preview/*/index.html · en/index.html)의 `#offer` 배너는 해외 발급 카드에게 **PayPal 비즈니스 인보이스 즉시 발송**(US$149, 메일 big140730@gmail.com 또는 카톡 open.kakao.com/o/sCN37U1i)을 안내합니다. PayPal 계정은 2026-12-18 개설(컴퍼니(jun), big140730@gmail.com)했고 paypal.me 링크는 만들지 않았습니다. 상세: `docs/overseas-payment-2026-12-18.md`
-
-- 지금 라이브(`https://hanjangpage.kr/`)에는 결제 버튼이 나옵니다. 가격 섹션에 「카드·간편결제로 바로 주문」 블록과 묶음 89,000원 · 베이직 39,000원 · 스탠다드 69,000원 · 프리미엄 119,000원 버튼, 이용약관(`terms/`)·개인정보처리방침(`privacy/`) 동의 체크가 나옵니다. 동의 전에는 버튼을 눌러도 결제 페이지로 넘어가지 않습니다. `#bundle` 카드의 직접 결제 버튼은 같은 페이앱 링크(`z4qjs9`)로 바로 연결됩니다.
-- 링크가 비어 있는 상품만 버튼에서 빠지고, 셋 다 비면 블록 전체가 숨습니다. 크몽 동선(가격 카드 CTA · `kpay` 블록)은 그대로 유지됩니다.
-- 끄려면 `PAYAPP_LIVE: false` 로 바꿉니다. 블록이 `hidden` 이 되어 결제 버튼이 전혀 나오지 않고, 링크는 그대로 둬도 됩니다.
-- 검증: `tmp/payapp_test/payapp_test.py` 패턴(꺼짐·켜짐 두 상태를 각각 렌더링)으로 콘솔 오류 0 · 가로 스크롤 0 · 동의 게이트 동작을 확인했습니다(2026-12-18).
 
 ## 원칙
 

@@ -479,6 +479,12 @@ header.scrolled{box-shadow:none;border-bottom-color:var(--line);background:rgba(
 .invite-strip{border-radius:16px;background:var(--bg-2);border-color:var(--line)}
 .invite-strip span{color:var(--sub)}
 .price-note{color:var(--muted)}
+.payguide{margin-top:18px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 24px;padding:20px 24px;border:1px solid var(--line);border-radius:20px;background:#fff}
+.payguide b{display:block;font-size:16px;letter-spacing:-.025em;color:var(--ink)}
+.payguide p{font-size:12.5px;color:var(--sub);line-height:1.7;margin-top:5px;max-width:52em}
+.payguide-acts{display:flex;flex-wrap:wrap;gap:8px}
+.payguide-acts .btn{min-height:46px;font-size:13.5px}
+@media(max-width:640px){.payguide{padding:18px}.payguide-acts{display:grid;grid-template-columns:1fr;width:100%}.payguide-acts .btn{width:100%}}
 .faq{gap:12px}
 .faq details{border-radius:12px;border-color:var(--line)}
 .faq summary{font-weight:600;font-size:16px}
@@ -825,7 +831,7 @@ body::after{display:none}
             <li>무료 호스팅 연결 (월 이용료 0원)</li>
             <li>수정 1회 · 첫 시안 3시간</li>
           </ul>
-          <a class="btn btn-ghost" href="https://www.payapp.kr/L/z4qeR9" target="_blank" rel="noopener">베이직 39,000원 결제</a>
+          <a class="btn btn-ghost" href="https://kmong.com/gig/913871" target="_blank" rel="noopener">크몽으로 안전결제하기</a>
         </article>
         <article class="p-card hot">
           <div class="pt"><h3>스탠다드</h3><span class="pbadge">가장 많이 고르는 구성</span></div>
@@ -838,7 +844,7 @@ body::after{display:none}
             <li>구글 · 네이버 검색 등록 대행</li>
             <li>QR 코드 이미지 · 수정 2회 · 하루 완성</li>
           </ul>
-          <a class="btn btn-accent" href="https://www.payapp.kr/L/z4qeSF" target="_blank" rel="noopener">스탠다드 69,000원 결제</a>
+          <a class="btn btn-accent" href="https://kmong.com/gig/913871" target="_blank" rel="noopener">크몽으로 안전결제하기</a>
         </article>
         <article class="p-card">
           <div class="pt"><h3>프리미엄</h3></div>
@@ -851,7 +857,7 @@ body::after{display:none}
             <li>도메인 연결 대행 · 사진 보정 10장</li>
             <li>1년간 수정 3회</li>
           </ul>
-          <a class="btn btn-ghost" href="https://www.payapp.kr/L/z4qeTD" target="_blank" rel="noopener">프리미엄 119,000원 결제</a>
+          <a class="btn btn-ghost" href="https://kmong.com/gig/913871" target="_blank" rel="noopener">크몽으로 안전결제하기</a>
         </article>
       </div>
       <div class="bundle-bar">
@@ -861,7 +867,7 @@ body::after{display:none}
           <p>한장 스탠다드 원페이지(69,000원)와 30초 세로 릴스 1편(29,000원), 단품 합계 98,000원에서 <b class="hl">9,000원을 뺀</b> 가격입니다. 촬영 없이 사진만으로 제작합니다.</p>
         </div>
         <div class="bacts">
-          <a class="btn btn-accent" href="https://www.payapp.kr/L/z4qjs9" target="_blank" rel="noopener">묶음 89,000원 결제</a>
+          <a class="btn btn-accent" href="https://open.kakao.com/o/sCN37U1i" target="_blank" rel="noopener">카카오톡으로 무료 시안·상담 신청</a>
           <a class="btn btn-line-light" href="../#bundle">묶음 구성 보기</a>
         </div>
       </div>
@@ -869,7 +875,17 @@ body::after{display:none}
         <div><b>초대장 한 장 — 모바일 청첩장 · 돌잔치 · 개업 초대장</b><span>D-day·갤러리·지도·계좌 복사·RSVP·방명록까지 링크 한 장으로, 29,000원부터 1일 완성.</span></div>
         <a class="btn btn-ghost btn-sm" href="../invite/">초대장 한 장 보기 →</a>
       </div>
-      <p class="price-note">※ 요금·구성은 2026년 12월 20일 기준입니다. 결제는 페이앱(PayApp) 직접결제 또는 크몽 안전결제를 이용하실 수 있으며, 무료 시안 신청 후 마음에 드실 때만 결제하시면 됩니다. 자세한 조건은 <a href="../terms/" style="text-decoration:underline">이용약관</a>을 따릅니다.</p>
+      <div class="payguide" id="pay-guide">
+        <div>
+          <b>결제는 크몽 안전결제 또는 카카오톡 상담 후 진행됩니다.</b>
+          <p>무료 시안 신청 후 마음에 드실 때만 결제하시면 됩니다. 크몽 결제는 구매 확정 전까지 대금이 크몽에 보관(에스크로)되고, 크몽 안내상 결제 시 수수료 4.5%(부가세 포함)가 더해집니다. 묶음 89,000원은 카카오톡 상담으로 안내해 드립니다.</p>
+        </div>
+        <div class="payguide-acts">
+          <a class="btn btn-accent" href="https://kmong.com/gig/913871" target="_blank" rel="noopener">크몽으로 안전결제하기 →</a>
+          <a class="btn btn-kakao" href="https://open.kakao.com/o/sCN37U1i" target="_blank" rel="noopener">카카오톡으로 무료 시안·상담 신청</a>
+        </div>
+      </div>
+      <p class="price-note">※ 요금·구성은 2026년 12월 20일 기준입니다. 무료 시안 신청 후 마음에 드실 때만 결제하시면 됩니다. 자세한 조건은 <a href="../terms/" style="text-decoration:underline">이용약관</a>을 따릅니다.</p>
     </div>
   </section>
 
@@ -1105,7 +1121,7 @@ body::after{display:none}
       sub:"부가세 포함 · 첫 시안 3시간 · 수정 1회",
       why:"끊긴 링크를 대신할 ‘가게 정보 페이지’부터 만드는 단계입니다. 검색 등록과 가격표·예약 연결은 다음 단계에서 붙이면 됩니다.",
       bullets:["한 페이지 · 섹션 6개","모바일 최적화","전화 · 지도 버튼","무료 호스팅 연결 (월 이용료 0원)","HTML 소스 전체 제공","첫 시안 무료 · 수정 1회"],
-      primary:{label:"베이직 39,000원 바로 결제", href:"https://www.payapp.kr/L/z4qeR9", ext:true},
+      primary:{label:"크몽으로 안전결제하기", href:"https://kmong.com/gig/913871", ext:true},
       secondary:{label:"무료 시안 먼저 신청", href:FORM_URL, ext:true},
       more:{label:"베이직 구성 보기", href:"../#price"}
     },
@@ -1116,7 +1132,7 @@ body::after{display:none}
       sub:"부가세 포함 · 하루 완성 · 수정 2회",
       why:"검색 등록·가격표·예약 연결까지 한 번에 채워, 검색과 프로필에서 손님을 받을 기본기를 다 갖추는 구성입니다.",
       bullets:["한 페이지 · 섹션 10개","메뉴 · 가격표 표","예약·문의 연결 (카카오·네이버 예약)","구글 · 네이버 검색 등록 대행","인쇄용 QR 코드 이미지","수정 2회 · 하루 완성"],
-      primary:{label:"스탠다드 69,000원 바로 결제", href:"https://www.payapp.kr/L/z4qeSF", ext:true},
+      primary:{label:"크몽으로 안전결제하기", href:"https://kmong.com/gig/913871", ext:true},
       secondary:{label:"무료 시안 먼저 신청", href:FORM_URL, ext:true},
       more:{label:"스탠다드 구성 보기", href:"../#price"}
     },
@@ -1127,7 +1143,7 @@ body::after{display:none}
       sub:"단품 합계 98,000원 → 9,000원 절약 · 부가세 포함",
       why:"페이지와 30초 릴스를 같이 만들면 링크를 받은 손님이 ‘보고 → 누르고 → 찾아오는’ 동선이 한 번에 갖춰집니다.",
       bullets:["한장 스탠다드 원페이지 전체","30초 세로 릴스 1편 (1080×1920 MP4)","인스타 릴스 · 유튜브 쇼츠 · 네이버 클립용","촬영 없이 사진 5~10장으로 제작","자막 · 게시 문구 · 해시태그 포함","릴스 수정 1회 · 2일"],
-      primary:{label:"묶음 89,000원 바로 결제", href:"https://www.payapp.kr/L/z4qjs9", ext:true},
+      primary:{label:"카카오톡으로 무료 시안·상담 신청", href:"https://open.kakao.com/o/sCN37U1i", ext:true},
       secondary:{label:"무료 시안 먼저 신청", href:FORM_URL, ext:true},
       more:{label:"묶음 구성 자세히", href:"../#bundle"}
     },
