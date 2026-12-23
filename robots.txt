@@ -1,7 +1,8 @@
 User-agent: *
 Allow: /
-# 검사용 화면(qa/)은 검색에 올리지 않습니다.
+# 검사용 화면(qa/)과 내부 문서(docs/)는 검색에 올리지 않습니다.
 Disallow: /qa/
+Disallow: /docs/
 
 # 생성형 AI 검색·답변 크롤러 허용 (GEO/AEO)
 # llms.txt: https://hanjangpage.kr/llms.txt
@@ -24,8 +25,9 @@ User-agent: cohere-ai
 User-agent: Amazonbot
 Allow: /
 
-# 실제 매장 맞춤 시안(preview/)은 해당 매장의 공개 정보로 만든 예시 페이지라 검색에 올리지 않습니다.
+# 실제 매장 맞춤 시안(preview/)과 내부 문서(docs/)는 검색에 올리지 않습니다.
 Disallow: /preview/
+Disallow: /docs/
 
 Sitemap: https://hanjangpage.kr/sitemap.xml
 
