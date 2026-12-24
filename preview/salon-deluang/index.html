@@ -92,6 +92,33 @@ footer .foot-brand{letter-spacing:.22em}
 .pvbar .row{font-size:12.5px;color:var(--ink2);line-height:1.7}
 .pvbar a{color:var(--accent);font-weight:800;text-decoration:underline;text-underline-offset:2px}
 .pvbar .fine{margin:8px auto 0;font-size:11.5px;color:var(--muted);max-width:600px}
+.pvbar-acts{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:12px}
+.pvbar-acts a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);background:var(--card);color:var(--accent);font-family:var(--sans);font-size:13px;font-weight:800;text-decoration:none}
+.pvbar-acts a:first-child{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+
+/* 2026-12-24 한장 시안 의견 바 (사장님용 · 닫기 가능) */
+.pvask{position:fixed;left:0;right:0;bottom:14px;z-index:90;display:flex;justify-content:center;padding:0 12px;pointer-events:none}
+.pvask[hidden]{display:none}
+.pvask-in{pointer-events:auto;position:relative;width:min(780px,100%);background:var(--deep);color:var(--on-deep);border:1px solid var(--deep-line);border-radius:14px;box-shadow:0 18px 44px -18px rgba(18,32,27,.6);padding:12px 46px 12px 16px;display:flex;align-items:center;gap:8px 14px;flex-wrap:wrap}
+.pvask-t{flex:1 1 200px;min-width:0;margin:0;font-family:var(--sans);font-size:12.5px;line-height:1.55;color:var(--deep-muted)}
+.pvask-t b{color:var(--on-deep);font-weight:800}
+.pvask-acts{display:flex;gap:6px;flex-wrap:wrap}
+.pvask-acts a{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:0 13px;border-radius:999px;font-family:var(--sans);font-size:12.5px;font-weight:800;letter-spacing:-.01em;text-decoration:none;white-space:nowrap;border:1px solid var(--deep-line);color:var(--on-deep);background:rgba(243,240,231,.06)}
+.pvask-acts a:hover{background:rgba(243,240,231,.14)}
+.pvask-acts a.primary{background:var(--accent2);border-color:var(--accent2);color:#1c211e}
+.pvask-acts a.primary:hover{background:#c9a568;border-color:#c9a568}
+.pvask-x{position:absolute;right:8px;top:8px;width:30px;height:30px;border-radius:50%;border:1px solid var(--deep-line);background:transparent;color:var(--deep-muted);font-size:14px;line-height:1;cursor:pointer}
+.pvask-x:hover{color:var(--on-deep);background:rgba(243,240,231,.1)}
+@media(max-width:780px){
+  .pvask{bottom:calc(70px + env(safe-area-inset-bottom));padding:0 8px}
+  .pvask-in{padding:10px 40px 10px 12px;border-radius:12px;gap:8px}
+  .pvask-t{flex:1 1 100%;font-size:11.5px}
+  .pvask-acts{width:100%}
+  .pvask-acts a{flex:1;padding:0 4px;min-height:36px;font-size:11.5px}
+  .pv-d{display:none}
+  body:not(.pvask-off) footer{padding-bottom:200px}
+}
+@media(min-width:781px){body:not(.pvask-off) footer{padding-bottom:114px}}
 </style>
 </head>
 <body>
@@ -99,7 +126,7 @@ footer .foot-brand{letter-spacing:.22em}
 <div class="progress" id="progress" aria-hidden="true"></div>
 
 <div class="draftbar">
-  <div class="wrap"><span><b>무료 시안</b> · 공개된 정보만으로 만든 예시 페이지입니다. 살롱드루앙의 공식 홈페이지가 아닙니다.</span></div>
+  <div class="wrap"><span><b>무료 시안</b> · 공개된 정보만으로 만든 예시 페이지입니다. 살롱드루앙의 공식 홈페이지가 아닙니다. 마음에 드시면 그대로 진행, 고칠 곳은 편하게 말씀해 주세요.</span></div>
 </div>
 
 <header>
@@ -383,7 +410,12 @@ footer .foot-brand{letter-spacing:.22em}
 
   <section class="pvbar" aria-label="무료 시안 안내">
     <div class="wrap">
-      <p class="row"><b>살롱드루앙 전용 무료 시안입니다</b> · 수정·삭제 요청은 <a href="https://www.instagram.com/hanjang.page/" target="_blank" rel="noopener">@hanjang.page</a> DM</p>
+      <p class="row"><b>살롱드루앙 전용 무료 시안입니다</b> · 좋아요·수정 요청·진행 모두 편하게 말씀해 주세요. 시안 확인과 수정 상담은 무료입니다.</p>
+      <div class="pvbar-acts">
+        <a href="https://open.kakao.com/o/sCN37U1i" target="_blank" rel="noopener">카카오톡 상담</a>
+        <a href="https://ig.me/m/hanjang.page" target="_blank" rel="noopener">인스타 DM @hanjang.page</a>
+        <a href="https://kmong.com/gig/913871" target="_blank" rel="noopener">크몽에서 진행 (#913871)</a>
+      </div>
       <p class="fine">이 페이지는 공개된 정보만으로 만든 예시 시안으로, 매장의 공식 홈페이지가 아닙니다. 사진은 분위기를 위해 직접 생성한 이미지이며 실제 매장·시술 사진이 아닙니다. 원하지 않으시면 바로 내리겠습니다.</p>
     </div>
   </section>
@@ -408,6 +440,18 @@ footer .foot-brand{letter-spacing:.22em}
   <a class="btn btn-ghost" href="#service">시술 안내</a>
   <a class="btn btn-primary" href="https://ig.me/m/salon_deluang" target="_blank" rel="noopener">인스타 DM 상담</a>
 </div>
+
+<aside class="pvask" id="pvask" aria-label="한장 무료 시안 의견 보내기">
+  <div class="pvask-in">
+    <p class="pvask-t"><b>이 시안, 어떠세요?</b> 좋아요·수정 요청 모두 환영합니다<span class="pv-d"> — 시안 확인과 수정 상담은 무료입니다.</span></p>
+    <div class="pvask-acts">
+      <a class="primary" href="https://open.kakao.com/o/sCN37U1i" target="_blank" rel="noopener">카카오톡 상담</a>
+      <a href="https://ig.me/m/hanjang.page" target="_blank" rel="noopener" aria-label="인스타 DM @hanjang.page">인스타 DM<span class="pv-d"> @hanjang.page</span></a>
+      <a href="https://kmong.com/gig/913871" target="_blank" rel="noopener">크몽에서 진행</a>
+    </div>
+    <button class="pvask-x" type="button" id="pvask-close" aria-label="시안 안내 닫기">✕</button>
+  </div>
+</aside>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
@@ -462,5 +506,19 @@ footer .foot-brand{letter-spacing:.22em}
 
 <script>window.__PV = {"name": "살롱드루앙", "msgTitle": "예약 문의", "tel": "+821076721166", "sms": "+821076721166", "hours": {"0": ["11:00", "20:30"], "2": ["11:00", "20:30"], "3": ["11:00", "20:30"], "4": ["11:00", "20:30"], "5": ["11:00", "20:30"], "6": ["11:00", "20:30"]}, "statusText": "화–일 11:00–20:30 · 월요일 정기휴무", "closedNote": "월요일 정기휴무", "slots": ["오전", "오후", "저녁"]};</script>
 <script src="../_assets/pv.js"></script>
+<script>
+(function () {
+  var bar = document.getElementById('pvask');
+  if (!bar) return;
+  var KEY = 'pvask_closed_salon_deluang';
+  try { if (sessionStorage.getItem(KEY) === '1') { bar.hidden = true; document.body.classList.add('pvask-off'); } } catch (e) {}
+  var btn = document.getElementById('pvask-close');
+  if (btn) btn.addEventListener('click', function () {
+    bar.hidden = true;
+    document.body.classList.add('pvask-off');
+    try { sessionStorage.setItem(KEY, '1'); } catch (e) {}
+  });
+})();
+</script>
 </body>
 </html>

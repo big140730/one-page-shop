@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>페이지를 찾을 수 없습니다 (404) | 한장</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2716%27%20fill%3D%27%233182F6%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2744%27%20font-family%3D%27sans-serif%27%20font-size%3D%2732%27%20font-weight%3D%27800%27%20fill%3D%27%23fff%27%20text-anchor%3D%27middle%27%3E%ED%95%9C%3C%2Ftext%3E%3C%2Fsvg%3E">
+<style>
+:root{--bg:#fff;--bg-2:#f7f8fa;--ink:#191f28;--ink-2:#333d4b;--sub:#4e5968;--muted:#8b95a1;--line:#e5e8eb;--blue:#3182f6;--blue-h:#1b64da;--blue-tint:#f0f6ff;--blue-line:#bcd7fe;--sans:"Pretendard Variable","Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.65;letter-spacing:-.01em;word-break:keep-all;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.mark{width:34px;height:34px;border-radius:10px;background:var(--blue);color:#fff;display:grid;place-items:center;font-weight:800;font-size:17px}
+.bt{font-weight:800;font-size:19px;letter-spacing:-.02em;line-height:1.1}
+.bt small{display:block;font-size:10px;letter-spacing:.18em;color:var(--muted);font-weight:700;margin-top:3px}
+main{padding:56px 0 40px}
+.code{display:inline-flex;align-items:center;gap:8px;background:var(--blue-tint);border:1px solid var(--blue-line);color:var(--blue-h);font-weight:800;font-size:13px;border-radius:999px;padding:7px 14px}
+h1{font-size:clamp(28px,6vw,42px);line-height:1.25;letter-spacing:-.03em;margin:18px 0 12px}
+.lead{color:var(--sub);font-size:16px;margin:0;max-width:600px}
+.path{margin:14px 0 0;font-size:13px;color:var(--muted)}
+.path code{background:var(--bg-2);border:1px solid var(--line);border-radius:8px;padding:2px 8px;font-size:12.5px;color:var(--ink-2);word-break:break-all}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 20px;border-radius:14px;font-weight:800;font-size:15px;text-decoration:none;border:1px solid var(--line);background:#fff;color:var(--ink)}
+.btn.primary{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn.primary:hover{background:var(--blue-h);border-color:var(--blue-h)}
+.btn:hover{background:var(--bg-2)}
+h2{font-size:15px;letter-spacing:-.01em;margin:44px 0 12px;color:var(--ink-2)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+.card{display:flex;flex-direction:column;gap:2px;padding:16px 18px;border:1px solid var(--line);border-radius:16px;text-decoration:none;background:#fff}
+.card:hover{border-color:var(--blue-line);background:var(--blue-tint)}
+.card b{font-size:15.5px;letter-spacing:-.01em}
+.card span{font-size:13px;color:var(--muted);line-height:1.55}
+footer{border-top:1px solid var(--line);background:var(--bg-2);padding:22px 0 30px;font-size:12.5px;color:var(--muted);line-height:1.8}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/" aria-label="한장 홈으로">
+      <span class="mark" aria-hidden="true">한</span>
+      <span class="bt">한장<small>HANJANG</small></span>
+    </a>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <span class="code">404 · 페이지를 찾을 수 없습니다</span>
+    <h1>찾으시는 주소가 없습니다</h1>
+    <p class="lead">주소가 바뀌었거나 잘못 입력되었을 수 있습니다. 찾으시던 페이지는 아래에서 바로 열 수 있습니다.</p>
+    <p class="path" id="path" hidden>요청하신 주소: <code id="path-code"></code></p>
+
+    <div class="actions">
+      <a class="btn primary" href="/">한장 홈으로 가기</a>
+      <a class="btn" href="https://open.kakao.com/o/sCN37U1i" target="_blank" rel="noopener">카카오톡으로 상담</a>
+      <a class="btn" href="https://kmong.com/gig/913871" target="_blank" rel="noopener">크몽 상품 보기</a>
+    </div>
+
+    <h2>자주 찾는 페이지</h2>
+    <div class="grid">
+      <a class="card" href="/"><b>한장 — 동네 가게 원페이지 홈페이지</b><span>가격표와 묶음 89,000원 안내</span></a>
+      <a class="card" href="/manage/"><b>월간 운영 대행</b><span>인스타·릴스·플레이스 매달 대행 · 첫 달 99,000원부터</span></a>
+      <a class="card" href="/invite/"><b>초대장 한 장</b><span>모바일 청첩장 · 돌잔치 · 개업 초대장 · 29,000원부터</span></a>
+      <a class="card" href="/check/"><b>1분 무료 가게 진단</b><span>5문항으로 점수와 1순위 처방</span></a>
+      <a class="card" href="/note/"><b>한장 노트</b><span>사장님이 읽는 가게 홍보·초대장 글</span></a>
+      <a class="card" href="/guide/"><b>가게 홍보 가이드</b><span>업종별 홈페이지·가격표·예약 정리</span></a>
+    </div>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <div>한장 · <a href="https://hanjangpage.kr/">hanjangpage.kr</a></div>
+    <div>문의: <a href="mailto:big140730@gmail.com">big140730@gmail.com</a> · <a href="https://open.kakao.com/o/sCN37U1i" target="_blank" rel="noopener">카카오톡 1:1 상담</a></div>
+  </div>
+</footer>
+<script>
+(function () {
+  try {
+    var p = document.getElementById('path'), c = document.getElementById('path-code');
+    if (p && c && location.pathname && location.pathname !== '/') {
+      c.textContent = location.pathname + location.search;
+      p.hidden = false;
+    }
+  } catch (e) {}
+})();
+</script>
+</body>
+</html>
