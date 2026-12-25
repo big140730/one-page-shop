@@ -1,0 +1,969 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>네이버·배달 리뷰 답글 3초 생성기 — 사장님 답글 무료 | 한장</title>
+<meta name="description" content="업종과 리뷰 유형만 탭하면 네이버 영수증·배달 앱 리뷰에 바로 붙여넣을 사장님 답글 3종(짧은 답글·표준 답글·재방문 유도 답글)을 3초 만에 만들어 드립니다. 무료, 회원가입 없음, 입력 내용 저장·전송 없음.">
+<link rel="canonical" href="https://hanjangpage.kr/reply/">
+<meta name="naver-site-verification" content="9664d21e94fe091ff1fa326abc683830d7af0074" />
+<meta property="og:type" content="website">
+<meta property="og:title" content="네이버·배달 리뷰 답글 3초 생성기 — 동네 가게 사장님용 | 한장">
+<meta property="og:description" content="업종과 리뷰 유형만 탭하면 사장님 답글 3종(짧은·표준·재방문 유도)이 바로 나옵니다. 무료 · 가입 없음 · 저장 없음.">
+<meta property="og:url" content="https://hanjangpage.kr/reply/">
+<meta property="og:image" content="https://hanjangpage.kr/assets/reply/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="한장 네이버·배달 리뷰 답글 3초 생성기">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="네이버·배달 리뷰 답글 3초 생성기 — 동네 가게 사장님용 | 한장">
+<meta name="twitter:description" content="리뷰 유형·핵심 포인트만 탭하면 사장님 답글 3종이 바로. 무료, 가입 없음, 저장 없음.">
+<meta name="twitter:image" content="https://hanjangpage.kr/assets/reply/og.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="../assets/og.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"한장 네이버·배달 리뷰 답글 3초 생성기","url":"https://hanjangpage.kr/reply/","applicationCategory":"BusinessApplication","operatingSystem":"All","inLanguage":"ko","description":"동네 가게 사장님이 업종·리뷰 유형·핵심 포인트·말투를 고르면 네이버 영수증 리뷰와 배달 앱 리뷰에 붙여넣을 사장님 답글 3종(짧은 답글, 표준 답글, 재방문 유도 답글)을 브라우저 안에서 바로 만들어 주는 무료 도구.","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"author":{"@type":"Organization","name":"한장","url":"https://hanjangpage.kr/"},"publisher":{"@type":"Organization","name":"컴퍼니(jun)","url":"https://hanjangpage.kr/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"리뷰 답글 생성기는 정말 무료인가요?","acceptedAnswer":{"@type":"Answer","text":"네. 회원가입·결제 없이 바로 쓸 수 있습니다. 답글을 붙이고 나서 가게 페이지나 인스타 프로필 정리가 필요하시면 한장에 맡기실 수 있고, 그때도 첫 시안은 무료로 먼저 보여 드립니다."}},
+{"@type":"Question","name":"입력한 가게 이름이나 리뷰 내용이 저장되거나 전송되나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 답글은 현재 브라우저 안에서만 조합하며 서버·쿠키·저장소에 아무것도 보내거나 저장하지 않습니다. 창을 닫으면 사라집니다."}},
+{"@type":"Question","name":"별점이 낮은 아쉬움·지연 리뷰에도 답글을 다는 게 좋을까요?","acceptedAnswer":{"@type":"Answer","text":"아쉬운 점은 숨기기보다 짧게라도 인정하고, 무엇을 바꿀지 한 줄로 알려 드리는 편이 다음 방문에 도움이 됩니다. ‘아쉬움·지연 사과’ 유형을 고르시면 사과 → 점검 → 재방문 약속 순서로 만들어 드립니다. 다만 환불·보상처럼 실제로 하지 않을 약속은 넣지 않았으니, 필요하면 직접 확인 후 추가해 주세요."}},
+{"@type":"Question","name":"네이버 영수증 리뷰와 배달 앱 리뷰를 구분해서 써야 하나요?","acceptedAnswer":{"@type":"Answer","text":"영수증 리뷰는 매장 방문 리뷰, 배달 리뷰는 배달 주문 리뷰라서 보는 사람이 기대하는 내용이 조금 다릅니다. 같은 답글을 써도 되지만, 배달 리뷰에는 음식·포장·배달 상태 말씀을, 영수증 리뷰에는 매장 분위기·응대 말씀을 덧붙이면 더 자연스럽습니다."}},
+{"@type":"Question","name":"리뷰 답글 글자 수 제한이 있나요?","acceptedAnswer":{"@type":"Answer","text":"플랫폼마다 답글 칸의 글자 수 기준이 조금씩 다를 수 있습니다. 이 도구는 짧은 답글 1~2줄, 표준 답글 3~4줄, 재방문 유도 답글 4~5줄로 짧게 만들며, 붙여넣는 칸의 글자 수 안내를 넘지 않는지 한 번만 확인해 주세요."}},
+{"@type":"Question","name":"만든 답글이 마음에 안 들면 어떻게 하나요?","acceptedAnswer":{"@type":"Answer","text":"결과 화면의 ‘다른 표현 보기’를 누르면 같은 조건으로 다른 문구가 나옵니다. 상호·가격·예약 채널처럼 실제와 다른 내용은 복사한 뒤 꼭 고쳐 주세요."}},
+{"@type":"Question","name":"어떤 업종까지 만들 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"카페·디저트, 음식점, 네일·속눈썹, 미용실·바버샵, 필라테스·PT, 태권도·학원, 공방·클래스, 반려동물·미용, 꽃집·소품, 기타 가게까지 10가지를 고를 수 있습니다. 목록에 없어도 ‘기타 가게’로 기본 답글을 만들 수 있습니다."}}
+]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"한장","item":"https://hanjangpage.kr/"},{"@type":"ListItem","position":2,"name":"리뷰 답글 3초 생성기","item":"https://hanjangpage.kr/reply/"}]}
+</script>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{
+  --bg:#ffffff; --bg-2:#f7f8fa; --bg-3:#f2f4f6; --bg-4:#e8ebee;
+  --ink:#191f28; --ink-2:#333d4b; --muted:#4e5968; --muted-2:#8b95a1;
+  --line:#e5e8eb; --line-2:#eef1f4; --line-3:#d1d6db;
+  --accent:#3182f6; --accent-2:#1b64da; --accent-soft:#f0f6ff; --accent-line:#bcd7fe;
+  --kakao:#fee500;
+  --sans:"Pretendard Variable","Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;
+  --shadow-2:0 12px 32px -16px rgba(25,31,40,.16);
+  --r-lg:20px; --r-md:14px; --r-sm:10px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+section[id]{scroll-margin-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.65;font-size:16px;letter-spacing:-.01em;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button{font:inherit;color:inherit}
+h1,h2,h3,h4{margin:0;line-height:1.25;letter-spacing:-.03em;font-weight:700}
+h2{font-size:clamp(26px,3.4vw,40px)}
+h3{font-size:20px}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+.wrap{width:min(1160px,calc(100% - 40px));margin:0 auto}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip{position:absolute;left:-9999px;top:8px;z-index:100;background:var(--ink);color:#fff;padding:10px 16px;border-radius:8px}
+.skip:focus{left:8px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.topbar{background:var(--bg-2);color:var(--muted);font-size:12.5px;padding:9px 16px;text-align:center;border-bottom:1px solid var(--line-2)}
+.topbar b{color:var(--accent-2)}
+.topbar .sep{color:#c9d0d6;margin:0 8px}
+.topbar-link{text-decoration:none;border-bottom:1px solid var(--line);color:var(--ink)}
+@media(max-width:560px){.topbar .hide-s{display:none}}
+header{position:sticky;top:0;z-index:55;background:rgba(255,255,255,.92);backdrop-filter:saturate(160%) blur(14px);-webkit-backdrop-filter:saturate(160%) blur(14px);border-bottom:1px solid var(--line-2)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo .mark{width:30px;height:30px;border-radius:8px;background:var(--accent);display:grid;place-items:center;color:#fff;font-size:15px;font-weight:700;line-height:1}
+.logo .txt{font-size:20px;font-weight:700;letter-spacing:-.03em;line-height:1}
+.logo .txt small{display:block;font-size:9.5px;letter-spacing:.16em;color:var(--muted-2);margin-top:4px;font-weight:600}
+.nav-links{display:flex;gap:clamp(12px,1.5vw,22px);font-size:14px;font-weight:500;color:var(--muted)}
+.nav-links a{text-decoration:none;padding:4px 0}
+.nav-links a:hover{color:var(--ink)}
+.nav-right{display:flex;align-items:center;gap:10px}
+.nav-toggle{display:none;width:42px;height:42px;border:1px solid var(--line);background:#fff;border-radius:8px;align-items:center;justify-content:center}
+.nav-toggle span{display:block;width:18px;height:1.5px;background:var(--ink);position:relative}
+.nav-toggle span::before,.nav-toggle span::after{content:"";position:absolute;left:0;width:18px;height:1.5px;background:var(--ink)}
+.nav-toggle span::before{top:-6px}.nav-toggle span::after{top:6px}
+@media(max-width:960px){.nav-links{display:none}.nav-toggle{display:inline-flex}.nav-right .btn{display:none}}
+.mnav{display:none;border-top:1px solid var(--line-2);background:#fff}
+.mnav.open{display:block}
+.mnav ul{padding:8px 0 16px}
+.mnav a{display:block;padding:13px 4px;text-decoration:none;font-weight:600;font-size:15.5px;border-bottom:1px solid var(--line-2)}
+.mnav .btn{margin-top:14px;width:100%}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:10px;text-decoration:none;font-weight:600;font-size:15.5px;letter-spacing:-.01em;border:1px solid transparent;cursor:pointer;transition:background .16s ease,border-color .16s ease;text-align:center;line-height:1.3}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--accent-2)}
+.btn-ghost{border-color:var(--line-3);background:#fff;color:var(--ink)}
+.btn-ghost:hover{border-color:#b0b8c1;background:var(--bg-2)}
+.btn-kakao{background:var(--kakao);color:#191600}
+.btn-kakao:hover{background:#ffe93d}
+.btn-soft{background:var(--accent-soft);color:var(--accent-2);border-color:var(--accent-line)}
+.btn-soft:hover{background:#e3efff}
+.btn-sm{min-height:40px;padding:0 16px;font-size:14px;border-radius:8px}
+.btn-lg{min-height:54px;padding:0 26px;font-size:16px}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.eyebrow{font-size:14px;font-weight:700;letter-spacing:-.01em;display:inline-block;color:var(--accent)}
+.lead{color:var(--muted);font-size:clamp(15.5px,1.5vw,17.5px);line-height:1.68}
+.lead b{color:var(--ink);font-weight:600}
+/* hero */
+.hero{padding:clamp(22px,3vw,44px) 0 clamp(26px,3vw,48px);background:linear-gradient(180deg,#fff 0%,var(--bg-2) 100%)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,.84fr) minmax(0,1.16fr);gap:clamp(22px,3.4vw,48px);align-items:start}
+.hero h1{font-size:clamp(30px,3.6vw,48px);line-height:1.16;letter-spacing:-.045em;margin:14px 0 16px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero .lead{max-width:31em}
+.hero-facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.hero-facts li{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:600;color:var(--ink-2);background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 12px;line-height:1.35}
+.hero-facts li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent);flex:none}
+.hero-mini{margin-top:22px;display:flex;gap:12px;align-items:flex-start;padding:15px 17px;border-radius:14px;background:#fff;border:1px solid var(--line);font-size:13.5px;color:var(--muted);line-height:1.66;max-width:31em}
+.hero-mini .mi{flex:none;width:30px;height:30px;border-radius:8px;background:var(--accent);color:#fff;display:grid;place-items:center;font-size:14px;font-weight:700;margin-top:1px}
+.hero-mini b{color:var(--ink)}
+.hero-links{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:16px;font-size:13.5px;font-weight:600}
+.hero-links a{color:var(--accent);text-decoration:none}
+.hero-links a:hover{color:var(--accent-2);text-decoration:underline}
+@media(max-width:980px){.hero-grid{grid-template-columns:1fr}.hero-copy{max-width:660px}}
+/* maker */
+.maker-card{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--shadow-2);overflow:hidden}
+.mk-head{padding:22px 24px 18px;border-bottom:1px solid var(--line-2)}
+.mk-badge{display:inline-block;font-size:12px;font-weight:700;color:var(--accent-2);background:var(--accent-soft);border:1px solid var(--accent-line);border-radius:999px;padding:3px 10px}
+.mk-head h2{font-size:clamp(20px,2vw,24px);margin-top:10px}
+.mk-head p{font-size:13.5px;color:var(--muted);margin-top:6px}
+.mk-body{padding:20px 24px 22px;display:grid;gap:18px}
+.fld{display:block;min-width:0}
+.fld-l{display:block;font-size:13px;font-weight:700;color:var(--ink-2);margin-bottom:8px}
+.fld-l em{font-style:normal;font-weight:500;color:var(--muted-2);font-size:12px;margin-left:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{appearance:none;border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:9px 14px;font-size:14px;font-weight:600;color:var(--ink-2);cursor:pointer;line-height:1.3;transition:border-color .14s ease,background .14s ease,color .14s ease}
+.chip:hover{border-color:var(--accent);background:var(--accent-soft)}
+.chip[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft);color:var(--accent-2)}
+.chip[aria-disabled="true"]{opacity:.4}
+.chip .ck{display:none;margin-left:5px;font-weight:800}
+.chip[aria-pressed="true"] .ck{display:inline}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+input[type="text"]{width:100%;min-height:48px;padding:0 14px;border:1.5px solid var(--line);border-radius:10px;font:inherit;font-size:16px;background:#fff;color:var(--ink)}
+input[type="text"]::placeholder{color:var(--muted-2)}
+input[type="text"]:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(49,130,246,.15)}
+.two-fld{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:end}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;background:var(--bg-3);padding:4px;border-radius:10px}
+.seg .chip{border:0;background:transparent;border-radius:8px;padding:10px 6px;font-size:13.5px;text-align:center;justify-content:center}
+.seg .chip[aria-pressed="true"]{background:#fff;color:var(--accent-2);box-shadow:0 1px 2px rgba(25,31,40,.08)}
+.mk-acts{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.mk-acts .btn{min-width:200px}
+.mk-reset{border:0;background:transparent;color:var(--muted);font-size:13.5px;font-weight:600;cursor:pointer;padding:8px 4px}
+.mk-reset:hover{color:var(--ink)}
+.mk-hint{font-size:12.5px;color:var(--muted-2);line-height:1.5}
+.mk-hint.on{color:var(--muted)}
+@media(max-width:560px){.mk-body{padding:16px 16px 18px}.mk-head{padding:18px 16px 14px}.two{grid-template-columns:1fr}.two-fld{grid-template-columns:1fr}.mk-acts .btn{flex:1;min-width:0}.chip{padding:9px 12px;font-size:13.5px}}
+/* result */
+.mk-out{border-top:1px solid var(--line-2);background:var(--bg-2);padding:22px 24px 26px}
+.mk-out[hidden]{display:none}
+.out-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.out-k{font-size:13px;font-weight:700;color:var(--accent-2)}
+.shuffle{border:1px solid var(--accent-line);background:#fff;color:var(--accent-2);border-radius:999px;padding:7px 14px;font-size:13.5px;font-weight:700;cursor:pointer}
+.shuffle:hover{background:var(--accent-soft)}
+.phone{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 16px 14px;max-width:440px}
+.ph-top{display:flex;align-items:center;gap:12px}
+.ph-av{flex:none;width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,#3182f6,#1b64da);color:#fff;display:grid;place-items:center;font-weight:700;font-size:20px}
+.ph-name{font-size:16px;font-weight:700;line-height:1.35;overflow-wrap:anywhere}
+.ph-sub{font-size:11.5px;color:var(--muted-2);margin-top:2px}
+.ph-bio{margin-top:12px;font-size:14.5px;line-height:1.62;white-space:pre-wrap;color:var(--ink);overflow-wrap:anywhere}
+.ph-link{margin-top:12px;display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;color:var(--muted);background:var(--bg-3);border-radius:999px;padding:5px 11px}
+.ph-meta{display:flex;gap:6px 12px;flex-wrap:wrap;margin-top:12px;padding-top:10px;border-top:1px solid var(--line-2);font-size:11.5px;color:var(--muted-2)}
+.ph-meta b{color:var(--ink-2);font-weight:600}
+.ph-meta .over{color:#d92d20}
+.out-tools{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.out-list{display:grid;gap:10px;margin-top:16px}
+.out-row{background:#fff;border:1px solid var(--line);border-radius:12px;padding:13px 14px;display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:start}
+.out-row .t{font-size:12px;font-weight:700;color:var(--muted);grid-column:1/-1;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.out-row .t em{font-style:normal;font-weight:500;color:var(--muted-2)}
+.out-row .v{margin:0;font-size:15px;line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere;align-self:center}
+.copy{border:1px solid var(--line-3);background:#fff;border-radius:8px;padding:8px 14px;font-size:13.5px;font-weight:700;cursor:pointer;white-space:nowrap}
+.copy:hover{border-color:var(--accent);color:var(--accent-2)}
+.copy.done{border-color:var(--accent);background:var(--accent-soft);color:var(--accent-2)}
+.toast{position:fixed;left:50%;bottom:86px;transform:translateX(-50%) translateY(10px);background:var(--ink);color:#fff;font-size:13.5px;font-weight:600;padding:10px 16px;border-radius:999px;opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s ease;z-index:90}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+.cta-card{margin-top:20px;background:var(--ink);color:#fff;border-radius:16px;padding:22px 22px 20px}
+.cta-card .eyebrow{color:#8ab4f8}
+.cta-card h3{font-size:clamp(19px,2.1vw,24px);margin-top:8px;line-height:1.35}
+.cta-card h3 em{font-style:normal;color:#8ab4f8}
+.cta-card p{font-size:14px;color:#cfd6dd;margin-top:9px;line-height:1.65}
+.cta-card p b{color:#fff;font-weight:600}
+.cta-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.cta-btns .btn{flex:1 1 220px}
+.cta-fine{font-size:12.5px;color:#9aa4ae !important;margin-top:12px !important}
+.cta-fine a{color:#cfd6dd;text-decoration:underline;text-underline-offset:3px}
+/* sections */
+.sect{padding:clamp(38px,5vw,72px) 0}
+.sect.alt{background:var(--bg-2)}
+.sec-head{max-width:760px;margin-bottom:clamp(20px,2.6vw,34px)}
+.sec-head h2{margin-top:8px}
+.sec-head .lead{margin-top:12px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 20px 22px}
+.step .n{width:32px;height:32px;border-radius:9px;background:var(--accent-soft);color:var(--accent-2);font-weight:700;display:grid;place-items:center;font-size:15px}
+.step h3{margin-top:12px;font-size:18px}
+.step p{margin-top:8px;font-size:14px;color:var(--muted);line-height:1.66}
+.steps-note{margin-top:14px;font-size:12.5px;color:var(--muted-2)}
+.ex-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.ex{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 18px 16px}
+.ex-l{font-size:12px;font-weight:700;color:var(--accent-2)}
+.ex-bio{margin-top:10px;font-size:14px;line-height:1.62;white-space:pre-wrap;color:var(--ink)}
+.ex-tag{margin-top:10px;font-size:11.5px;color:var(--muted-2)}
+.next-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:18px;align-items:stretch}
+.next-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px}
+.next-card h3{font-size:clamp(20px,2.1vw,26px);line-height:1.35}
+.next-card p{font-size:14.5px;color:var(--muted);margin-top:10px;line-height:1.68}
+.next-card p b{color:var(--ink);font-weight:600}
+.price-mini{margin-top:16px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.price-mini div{display:flex;justify-content:space-between;gap:12px;padding:11px 14px;font-size:14px;border-bottom:1px solid var(--line-2)}
+.price-mini div:last-child{border-bottom:0}
+.price-mini span{color:var(--muted)}
+.price-mini b{font-weight:700}
+.next-acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.next-acts .btn{flex:1 1 200px}
+.cta-side{display:flex;flex-direction:column;justify-content:space-between;gap:16px;background:var(--accent-soft);border:1px solid var(--accent-line);border-radius:18px;padding:24px}
+.cta-side h3{font-size:20px;line-height:1.4}
+.cta-side p{font-size:14px;color:var(--muted);margin-top:8px}
+.cta-side ul{display:grid;gap:8px;margin-top:12px;font-size:14px;color:var(--ink-2)}
+.cta-side li{display:flex;gap:8px;align-items:flex-start}
+.cta-side li::before{content:"✓";color:var(--accent);font-weight:800;flex:none}
+.faq-list{display:grid;gap:10px;max-width:860px}
+.faq-list details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 18px}
+.faq-list summary{cursor:pointer;list-style:none;padding:16px 0;font-weight:700;font-size:15.5px;line-height:1.5;display:flex;gap:10px;align-items:flex-start}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary::before{content:"Q";color:var(--accent);font-weight:800;flex:none}
+.faq-list details p{padding:0 0 16px;font-size:14.5px;color:var(--muted);line-height:1.7;border-top:1px solid var(--line-2);padding-top:12px}
+footer{padding:40px 0 52px;border-top:1px solid var(--line);font-size:13px;color:var(--muted);background:#fff}
+.foot-row{display:flex;flex-wrap:wrap;gap:14px 30px;align-items:center;justify-content:space-between}
+.foot-brand{display:flex;align-items:center;gap:10px;font-size:18px;font-weight:700;color:var(--ink)}
+.foot-brand .mark{width:28px;height:28px;border-radius:8px;background:var(--accent);display:grid;place-items:center;color:#fff;font-size:15px}
+footer a{text-decoration:none;border-bottom:1px solid var(--line)}
+footer a:hover{border-color:var(--ink)}
+footer a.kakao-link{background:var(--kakao);color:#191600;border:1px solid #e8d100;border-radius:999px;padding:4px 11px;font-weight:800;white-space:nowrap}
+.biz{margin-top:18px;padding-top:14px;border-top:1px solid var(--line-2);font-size:11.5px;line-height:1.85;color:var(--muted-2);max-width:860px}
+.biz p{margin:0}
+.biz b{color:var(--muted);font-weight:700}
+.biz a{color:var(--muted-2);border-bottom:1px solid var(--line-2)}
+.fine{margin-top:16px;font-size:11.5px;line-height:1.8;color:var(--muted-2);max-width:860px}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:58;display:none;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.95);backdrop-filter:blur(14px);border-top:1px solid var(--line)}
+.sticky .btn{flex:1;min-height:50px;font-size:14.5px;padding:0 10px}
+.sticky .btn-ghost{flex:.72}
+@media(max-width:760px){.sticky{display:flex}body{padding-bottom:76px}.steps,.ex-grid,.next-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* reply-specific */
+.tools-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.tool-card{display:block;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;transition:border-color .14s ease,background .14s ease}
+.tool-card:hover{border-color:var(--accent);background:var(--accent-soft)}
+.tool-card b{display:block;font-size:14.5px;color:var(--ink);line-height:1.35}
+.tool-card span{display:block;font-size:12px;color:var(--muted);margin-top:4px;line-height:1.5}
+.tool-card em{display:block;font-style:normal;font-size:12px;font-weight:700;color:var(--accent-2);margin-top:6px}
+.review-mock{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;max-width:560px}
+.review-mock .rm-top{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--muted-2)}
+.review-mock .rm-stars{color:#f5a623;letter-spacing:1px;font-size:13px}
+.review-mock .rm-bubble{margin-top:8px;background:var(--bg-3);border-radius:12px;padding:10px 12px;font-size:13.5px;color:var(--ink-2);line-height:1.55}
+.review-mock .rm-arrow{margin:6px 0 0 14px;font-size:11.5px;color:var(--muted-2)}
+.out-row .v[data-len]{padding-bottom:2px}
+.out-row .t .len{font-weight:500;color:var(--muted-2)}
+.note-strip{margin-top:14px;font-size:12.5px;color:var(--muted-2);line-height:1.65}
+.note-strip b{color:var(--muted);font-weight:600}
+@media(max-width:560px){.tools-row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로 가기</a>
+
+<div class="topbar"><b>한장 무료 도구</b> · 리뷰 답글 3초 생성기 · 가입 없음<span class="sep hide-s">|</span><span class="hide-s"><a class="topbar-link" href="../">한장 홈</a><span class="sep">|</span><a class="topbar-link" href="../bio/">인스타 소개글 생성기</a><span class="sep">|</span><a class="topbar-link" href="../check/">무료 가게 진단</a></span></div>
+
+<header id="site-header">
+  <div class="wrap nav">
+    <a class="logo" href="../" aria-label="한장 홈으로">
+      <span class="mark" aria-hidden="true">한</span>
+      <span class="txt">한장<small>REPLY WRITER</small></span>
+    </a>
+    <nav class="nav-links" aria-label="주요 메뉴">
+      <a href="#maker">답글 만들기</a>
+      <a href="#how">쓰는 법</a>
+      <a href="#examples">예시</a>
+      <a href="#next">페이지 만들기</a>
+      <a href="#faq">질문</a>
+      <a href="../#price">요금</a>
+    </nav>
+    <div class="nav-right">
+      <a class="btn btn-primary btn-sm" href="#maker">답글 만들기</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mnav" aria-label="메뉴 열기"><span aria-hidden="true"></span></button>
+    </div>
+  </div>
+  <div class="mnav" id="mnav">
+    <div class="wrap">
+      <ul>
+        <li><a href="#maker">답글 만들기</a></li>
+        <li><a href="#how">쓰는 법</a></li>
+        <li><a href="#examples">예시</a></li>
+        <li><a href="#next">페이지 만들기</a></li>
+        <li><a href="#faq">자주 묻는 질문</a></li>
+        <li><a href="../#price">한장 요금</a></li>
+        <li><a href="../bio/">인스타 소개글 생성기</a></li>
+        <li><a href="../check/">무료 가게 진단</a></li>
+        <li><a href="../">한장 홈</a></li>
+      </ul>
+      <a class="btn btn-primary" href="#maker">답글 만들기</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">Free tool · 리뷰 답글 3초 생성기</span>
+        <h1>네이버·배달 리뷰 답글,<br><em>3초</em>면 끝납니다</h1>
+        <p class="lead">업종과 리뷰 유형만 <b>탭</b>하세요. 네이버 영수증 리뷰와 배달 앱 리뷰에 오늘 바로 붙여넣을 수 있는 <b>사장님 답글 3종</b>을 만들어 드립니다.</p>
+        <ul class="hero-facts" aria-label="이용 안내">
+          <li>탭 3번 · 약 3초</li>
+          <li>회원가입 없음</li>
+          <li>입력 내용 저장·전송 없음</li>
+          <li>복사해서 바로 붙여넣기</li>
+        </ul>
+        <div class="hero-mini">
+          <span class="mi" aria-hidden="true">i</span>
+          <p><b>리뷰 답글은 다음 손님이 읽습니다.</b> 칭찬에는 짧게 감사, 아쉬움에는 사과 → 점검 → 재방문 약속. 이 도구가 그 순서대로 답글 3종(짧은·표준·재방문 유도)을 만들어 드립니다.</p>
+        </div>
+        <div class="hero-links">
+          <a href="#examples">예시 먼저 보기</a>
+          <a href="#how">쓰는 법</a>
+          <a href="../bio/">인스타 소개글 3초 생성기</a>
+          <a href="../check/">1분 무료 가게 진단</a>
+        </div>
+      </div>
+
+      <section class="maker-card" id="maker" aria-label="리뷰 답글 생성기">
+        <div class="mk-head">
+          <span class="mk-badge">무료 · 가입 없음 · 저장 없음</span>
+          <h2>우리 가게 리뷰 답글 만들기</h2>
+          <p>아래 5가지만 고르고 입력하세요. 답은 서버로 보내지 않고 이 화면 안에서만 계산합니다.</p>
+        </div>
+        <div class="mk-body">
+          <div class="fld">
+            <span class="fld-l" id="lb-ind">1. 업종 <em>하나 선택</em></span>
+            <div class="chips" id="c-ind" role="group" aria-labelledby="lb-ind"></div>
+          </div>
+          <div class="fld">
+            <span class="fld-l" id="lb-type">2. 리뷰 유형 <em>하나 선택</em></span>
+            <div class="chips" id="c-type" role="group" aria-labelledby="lb-type"></div>
+          </div>
+          <div class="fld">
+            <span class="fld-l" id="lb-tags">3. 리뷰에서 칭찬한 점 <em>최대 3개 · 안 골라도 됩니다</em></span>
+            <div class="chips" id="c-tags" role="group" aria-labelledby="lb-tags"></div>
+          </div>
+          <div class="two-fld">
+            <label class="fld" for="in-name">
+              <span class="fld-l">4. 가게 이름 <em>선택 · 비워도 됩니다</em></span>
+              <input id="in-name" type="text" maxlength="20" placeholder="예: 한장커피 (비우면 업종 이름)" autocomplete="off">
+            </label>
+            <div class="fld">
+              <span class="fld-l" id="lb-tone">5. 말투</span>
+              <div class="seg" id="c-tone" role="group" aria-labelledby="lb-tone"></div>
+            </div>
+          </div>
+          <div class="mk-acts">
+            <button type="button" class="btn btn-primary btn-lg" id="btn-go" disabled>답글 3종 만들기</button>
+            <button type="button" class="mk-reset" id="btn-reset">처음부터 지우기</button>
+          </div>
+          <p class="mk-hint" id="mk-hint" role="status">업종과 리뷰 유형을 고르면 버튼이 켜집니다.</p>
+        </div>
+
+        <div class="mk-out" id="mk-out" hidden aria-live="polite" aria-label="리뷰 답글 결과">
+          <div class="out-head">
+            <span class="out-k">완성된 답글 3종</span>
+            <button type="button" class="shuffle" id="btn-shuffle">↻ 다른 표현 보기</button>
+          </div>
+
+          <div class="review-mock" aria-hidden="true">
+            <div class="rm-top"><span class="rm-stars" id="o-stars">★★★★★</span><span>손님이 남긴 리뷰</span></div>
+            <div class="rm-bubble" id="o-mock">리뷰 유형을 고르면 여기에 어떤 리뷰에 대한 답글인지 보여 드려요.</div>
+            <div class="rm-arrow">↓ 사장님 답글</div>
+          </div>
+
+          <div class="out-tools">
+            <button type="button" class="btn btn-soft btn-sm" id="btn-copy-all">3종 한 번에 복사</button>
+            <button type="button" class="btn btn-ghost btn-sm" id="btn-again">다른 표현 보기</button>
+          </div>
+
+          <div class="out-list">
+            <div class="out-row">
+              <span class="t">① 짧은 답글 <em>1~2줄 · 부담 없이 <span class="len" id="len-short"></span></em></span>
+              <p class="v" id="o-short">—</p>
+              <button type="button" class="copy" data-copy="o-short">복사</button>
+            </div>
+            <div class="out-row">
+              <span class="t">② 표준 답글 <em>3~4줄 · 가장 무난 <span class="len" id="len-std"></span></em></span>
+              <p class="v" id="o-std">—</p>
+              <button type="button" class="copy" data-copy="o-std">복사</button>
+            </div>
+            <div class="out-row">
+              <span class="t">③ 재방문 유도 답글 <em>4~5줄 · 다음 방문까지 <span class="len" id="len-ret"></span></em></span>
+              <p class="v" id="o-ret">—</p>
+              <button type="button" class="copy" data-copy="o-ret">복사</button>
+            </div>
+          </div>
+          <p class="note-strip"><b>복사 전 한 번만 확인하세요.</b> 가격·예약 채널·영업시간처럼 실제와 다른 부분은 고쳐 주시고, ‘네이버 예약·전화·카카오톡 채널’ 중 쓰지 않는 채널은 이름만 지워 주세요. 환불·할인처럼 매장이 하지 않을 약속은 넣지 않았습니다.</p>
+
+          <div class="tools-row">
+            <a class="tool-card" href="../bio/"><b>무료 도구 ① 인스타 소개글 3초 생성기</b><span>프로필 소개글 150자·이름 칸 30자·예약 문구</span><em>무료로 써 보기 →</em></a>
+            <a class="tool-card" href="../check/"><b>무료 도구 ② 1분 무료 가게 진단</b><span>5문항으로 100점 만점 점검 + 1순위 처방</span><em>무료로 진단하기 →</em></a>
+          </div>
+
+          <div class="cta-card">
+            <span class="eyebrow">다음 단계</span>
+            <h3>답글을 챙겼으면, 손님이 눌러 볼 <em>가게 한 장</em>이 남았어요</h3>
+            <p>사진 몇 장과 가게 정보만 보내 주시면 <b>3시간 안에 첫 시안을 무료로</b> 보여 드립니다. 마음에 드실 때만 <b>베이직 39,000원부터</b> 결제 · 월 이용료 0원.</p>
+            <div class="cta-btns">
+              <a class="btn btn-primary" href="https://kmong.com/gig/913871" target="_blank" rel="noopener">크몽에서 안전결제하기 · 39,000원부터</a>
+              <a class="btn btn-kakao" href="https://open.kakao.com/o/sCN37U1i" target="_blank" rel="noopener">카카오톡으로 무료 시안·상담</a>
+            </div>
+            <p class="cta-fine">홈페이지 + 30초 홍보 릴스 1편 <a href="../#bundle">묶음 89,000원</a> · <a href="../assets/manage/hanjang_insta_checklist_2027.pdf" target="_blank" rel="noopener">인스타 1페이지 점검표 PDF(12쪽)</a> · <a href="../#price">요금 보기</a></p>
+          </div>
+        </div>
+        <noscript><p style="padding:18px 24px;font-size:13px;color:var(--muted)">리뷰 답글 생성기는 자바스크립트를 켜야 동작합니다. 아래 예시와 <a href="../#price" style="text-decoration:underline">한장 요금</a>을 참고해 주세요.</p></noscript>
+      </section>
+    </div>
+  </section>
+
+  <section class="sect" id="how">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">How it works</span>
+        <h2>3초 만에 쓰는 법</h2>
+        <p class="lead">리뷰를 읽고 답글을 고민하지 마세요. 리뷰의 종류만 고르면 순서대로 문장이 나옵니다.</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <span class="n">1</span>
+          <h3>업종과 리뷰 유형을 고르세요</h3>
+          <p>카페·음식점·네일·미용실 등 10가지 업종 중 하나와, 다섯 가지 리뷰 유형(5점 칭찬·사진·단골·사과·문의) 중 하나를 탭합니다.</p>
+        </article>
+        <article class="step">
+          <span class="n">2</span>
+          <h3>리뷰에서 칭찬한 점을 탭하세요</h3>
+          <p>“친절”, “분위기”, “가성비”처럼 손님이 좋다고 한 점을 3개까지 고릅니다. 말투는 다정함·담백함·격식 중 하나를 고르면 됩니다.</p>
+        </article>
+        <article class="step">
+          <span class="n">3</span>
+          <h3>복사해서 리뷰 칸에 붙여넣으세요</h3>
+          <p>짧은 답글·표준 답글·재방문 유도 답글 3종이 나옵니다. 리뷰에 맞는 길이 하나를 골라 복사하고, 실제 정보만 확인해 다듬으세요.</p>
+        </article>
+      </div>
+      <p class="steps-note">※ 만든 답글은 고른 조건을 조합한 초안입니다. 실제 가격·예약 채널·영업시간과 다른 부분은 복사 후 꼭 고쳐 주시고, 환불·할인처럼 매장이 하지 않을 약속은 넣지 않았습니다.</p>
+    </div>
+  </section>
+
+  <section class="sect alt" id="examples">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Examples</span>
+        <h2>이렇게 나옵니다</h2>
+        <p class="lead">아래는 지어낸 예시 문구입니다. 실제 가게가 아니며, 같은 조건으로 만들면 이런 모양이 나옵니다.</p>
+      </div>
+      <div class="ex-grid">
+        <article class="ex">
+          <span class="ex-l">예시 · 카페 · 별점 5점 칭찬 · 다정함</span>
+          <p class="ex-bio">안녕하세요, 장유 한장커피입니다 ☕
+별점 5점에 정성스러운 리뷰까지, 정말 감사해요 😊
+커피와 디저트를 기분 좋게 즐겨 주셨다니 저희도 기쁘네요. 특히 친절하다고 해 주셔서 정말 힘이 나요 😊
+다음에도 편하게 들러 주세요. 오늘 하루도 좋은 일만 가득하시길 바랄게요!</p>
+          <p class="ex-tag">표준 답글 예시</p>
+        </article>
+        <article class="ex">
+          <span class="ex-l">예시 · 음식점 · 아쉬움·지연 사과 · 담백함</span>
+          <p class="ex-bio">안녕하세요, 한장식당입니다
+불편을 드려 죄송합니다.
+그날의 응대와 준비가 부족했던 점 돌아보고 있습니다. 같은 일이 반복되지 않도록 다시 점검하겠습니다.
+다음에는 더 나은 모습으로 모시겠습니다. 다시 한번 죄송합니다.</p>
+          <p class="ex-tag">표준 답글 예시</p>
+        </article>
+        <article class="ex">
+          <span class="ex-l">예시 · 네일샵 · 단골 재방문 · 격식</span>
+          <p class="ex-bio">안녕하세요, 한장네일입니다
+다시 찾아 주셔서 감사합니다.
+늘 같은 마음으로 시술을 준비하겠습니다. 특히 시술이 마음에 드셨다고 해 주셔서 큰 힘이 됩니다.
+다음에도 시술 퀄리티 그대로 이어 가겠습니다.
+다음에 오실 때도 좋아하시는 시술 기억하고 준비하겠습니다.</p>
+          <p class="ex-tag">재방문 유도 답글 예시</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sect" id="next">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Next step</span>
+        <h2>리뷰 답글 다음은, 손님이 누를 주소 한 장</h2>
+        <p class="lead">리뷰 답글이 손님의 신뢰를 챙겼다면, 프로필 링크에 걸 주소가 손님을 예약까지 데려갑니다.</p>
+      </div>
+      <div class="next-grid">
+        <article class="next-card">
+          <h3>한장 원페이지 — 사진 몇 장으로 3시간 안에 첫 시안</h3>
+          <p>가게 소개, 메뉴·가격표, 영업시간, 오시는 길, 전화·카카오톡·예약 버튼까지 <b>한 페이지</b>에 담습니다. 웹빌더 구독이 아니라 코드로 만들어 <b>월 이용료 0원</b>입니다. <b>첫 시안은 무료로 먼저</b> 보여 드리고, 마음에 드실 때만 결제하시면 됩니다.</p>
+          <div class="price-mini" aria-label="한장 요금 요약">
+            <div><span>베이직 · 6섹션·전화·지도 버튼</span><b>39,000원</b></div>
+            <div><span>스탠다드 · 메뉴·가격표·검색 등록·QR</span><b>69,000원</b></div>
+            <div><span>프리미엄 · 다국어·도메인 연결·사진 보정</span><b>119,000원</b></div>
+            <div><span>홈페이지 + 30초 홍보 릴스 1편 묶음</span><b>89,000원</b></div>
+          </div>
+          <div class="next-acts">
+            <a class="btn btn-primary" href="https://kmong.com/gig/913871" target="_blank" rel="noopener">크몽에서 안전결제하기</a>
+            <a class="btn btn-kakao" href="https://open.kakao.com/o/sCN37U1i" target="_blank" rel="noopener">카카오톡으로 무료 시안·상담</a>
+          </div>
+          <p style="font-size:12.5px;color:var(--muted-2);margin-top:12px">※ 표시 금액은 부가세 포함이며, 묶음 89,000원은 카카오톡 상담으로 신청해 주시면 결제 방법을 안내해 드립니다.</p>
+        </article>
+        <aside class="cta-side">
+          <div>
+            <h3>먼저 무료로 점검해 보세요</h3>
+            <p>페이지를 만들기 전에 우리 가게가 어디서 새고 있는지부터 확인하면 좋습니다.</p>
+            <ul>
+              <li><a href="../check/" style="text-decoration:underline">1분 무료 가게 진단 — 5문항, 100점 만점</a></li>
+              <li><a href="../bio/" style="text-decoration:underline">인스타 프로필 소개글 3초 생성기</a></li>
+              <li><a href="../assets/manage/hanjang_insta_checklist_2027.pdf" target="_blank" rel="noopener" style="text-decoration:underline">인스타 1페이지 점검표 PDF (12쪽 · 2027년판)</a></li>
+              <li><a href="../mggym/" target="_blank" rel="noopener" style="text-decoration:underline">실제 납품 사례 — 미래가그려짐 PT&amp;헬스</a></li>
+            </ul>
+          </div>
+          <p style="font-size:12.5px;color:var(--muted-2)">한장은 동네 가게·학원·스튜디오를 위한 원페이지 홈페이지 제작 서비스입니다.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="sect alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>자주 묻는 질문</h2>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>리뷰 답글 생성기는 정말 무료인가요?</summary>
+          <p>네. 회원가입·결제 없이 바로 쓸 수 있습니다. 답글을 붙이고 나서 가게 페이지나 인스타 프로필 정리가 필요하시면 한장에 맡기실 수 있고, 그때도 첫 시안은 무료로 먼저 보여 드립니다.</p>
+        </details>
+        <details>
+          <summary>입력한 가게 이름이나 리뷰 내용이 저장되거나 전송되나요?</summary>
+          <p>아니요. 답글은 현재 브라우저 안에서만 조합하며 서버·쿠키·저장소에 아무것도 보내거나 저장하지 않습니다. 창을 닫으면 사라집니다.</p>
+        </details>
+        <details>
+          <summary>별점이 낮은 아쉬움·지연 리뷰에도 답글을 다는 게 좋을까요?</summary>
+          <p>아쉬운 점은 숨기기보다 짧게라도 인정하고, 무엇을 바꿀지 한 줄로 알려 드리는 편이 다음 방문에 도움이 됩니다. ‘아쉬움·지연 사과’ 유형을 고르시면 사과 → 점검 → 재방문 약속 순서로 만들어 드립니다. 다만 환불·보상처럼 실제로 하지 않을 약속은 넣지 않았으니, 필요하면 직접 확인 후 추가해 주세요.</p>
+        </details>
+        <details>
+          <summary>네이버 영수증 리뷰와 배달 앱 리뷰를 구분해서 써야 하나요?</summary>
+          <p>영수증 리뷰는 매장 방문 리뷰, 배달 리뷰는 배달 주문 리뷰라서 보는 사람이 기대하는 내용이 조금 다릅니다. 같은 답글을 써도 되지만, 배달 리뷰에는 음식·포장·배달 상태 말씀을, 영수증 리뷰에는 매장 분위기·응대 말씀을 덧붙이면 더 자연스럽습니다.</p>
+        </details>
+        <details>
+          <summary>리뷰 답글 글자 수 제한이 있나요?</summary>
+          <p>플랫폼마다 답글 칸의 글자 수 기준이 조금씩 다를 수 있습니다. 이 도구는 짧은 답글 1~2줄, 표준 답글 3~4줄, 재방문 유도 답글 4~5줄로 짧게 만들며, 붙여넣는 칸의 글자 수 안내를 넘지 않는지 한 번만 확인해 주세요.</p>
+        </details>
+        <details>
+          <summary>만든 답글이 마음에 안 들면 어떻게 하나요?</summary>
+          <p>결과 화면의 ‘다른 표현 보기’를 누르면 같은 조건으로 다른 문구가 나옵니다. 상호·가격·예약 채널처럼 실제와 다른 내용은 복사한 뒤 꼭 고쳐 주세요.</p>
+        </details>
+        <details>
+          <summary>어떤 업종까지 만들 수 있나요?</summary>
+          <p>카페·디저트, 음식점, 네일·속눈썹, 미용실·바버샵, 필라테스·PT, 태권도·학원, 공방·클래스, 반려동물·미용, 꽃집·소품, 기타 가게까지 10가지를 고를 수 있습니다. 목록에 없어도 ‘기타 가게’로 기본 답글을 만들 수 있습니다.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-row">
+      <div class="foot-brand"><span class="mark" aria-hidden="true">한</span>한장 <span style="font-size:12.5px;color:var(--muted);margin-left:2px;font-weight:400">리뷰 답글 3초 생성기</span></div>
+      <div><a href="../">한장 홈</a> · <a href="../check/">무료 가게 진단</a> · <a href="../bio/">인스타 소개글 생성기</a> · <a href="../manage/">월간 운영 대행</a> · <a href="../invite/">초대장 한 장</a> · <a href="../partner/">소개 파트너</a> · <a href="../guide/">가게 홍보 가이드</a> · <a href="../note/">한장 노트</a> · <a href="mailto:big140730@gmail.com">big140730@gmail.com</a> · <a class="kakao-link" href="https://open.kakao.com/o/sCN37U1i" target="_blank" rel="noopener">카카오톡 1:1 상담</a></div>
+    </div>
+    <div class="biz">
+      <p><b>컴퍼니(jun)</b> · 대표 김민준 · 사업자등록번호 106-40-74733</p>
+      <p>통신판매업 신고 제2026-김해장유-0162호 (신고기관: 경상남도 김해시)</p>
+      <p>경상남도 김해시 율하5로 11, 114동 1701호 (장유동, 김해율하 시티프라디움)</p>
+      <p>전화 <a href="tel:+821087051232">010-8705-1232</a> · 이메일 <a href="mailto:big140730@gmail.com">big140730@gmail.com</a></p>
+      <p>호스팅 제공: GitHub, Inc. (GitHub Pages)</p>
+      <p><a href="https://www.ftc.go.kr/www/selectBizCommList.do?key=254" target="_blank" rel="noopener">사업자정보 확인</a> · <a href="../terms/">이용약관</a> · <a href="../privacy/">개인정보처리방침</a></p>
+    </div>
+    <p class="fine">이 도구는 입력한 내용을 서버로 보내지 않고 브라우저 안에서만 조합합니다. 만든 답글은 고른 조건으로 만든 초안이며, 실제 가격·예약 채널·영업시간은 복사 후 꼭 확인해 주세요. 리뷰 답글 예시는 지어낸 문구입니다.</p>
+  </div>
+</footer>
+
+<div class="sticky">
+  <a class="btn btn-ghost" href="#maker">답글 만들기</a>
+  <a class="btn btn-kakao" href="https://open.kakao.com/o/sCN37U1i" target="_blank" rel="noopener">무료 시안 상담</a>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var IND = {
+    cafe:{label:'카페·디저트', word:'카페', emoji:'☕', thing:'커피와 디저트', thingObj:'커피와 디저트를',
+      quality:'맛있다고', qualityKeep:'커피와 디저트 맛', qLabel:'맛·퀄리티',
+      mock:'커피가 진하고 디저트도 맛있어요! 사장님도 친절하시고요.'},
+    food:{label:'음식점', word:'식당', emoji:'🍽️', thing:'음식', thingObj:'음식을',
+      quality:'맛있다고', qualityKeep:'음식 맛', qLabel:'맛·퀄리티',
+      mock:'음식이 정갈하고 가성비 좋아요. 다음에 또 올게요.'},
+    nail:{label:'네일·속눈썹', word:'네일샵', emoji:'💅', thing:'시술', thingObj:'시술을',
+      quality:'시술이 마음에 드셨다고', qualityKeep:'시술 퀄리티', qLabel:'결과·퀄리티',
+      mock:'원하는 대로 너무 예쁘게 해주셨어요! 꼼꼼하게 설명도 잘해 주세요.'},
+    hair:{label:'미용실·바버샵', word:'미용실', emoji:'✂️', thing:'시술', thingObj:'시술을',
+      quality:'시술이 마음에 드셨다고', qualityKeep:'시술 퀄리티', qLabel:'결과·퀄리티',
+      mock:'커트 마음에 들어요. 상담도 꼼꼼하게 해주셔서 좋았어요.'},
+    fitness:{label:'필라테스·PT', word:'필라테스 스튜디오', emoji:'🧘', thing:'수업', thingObj:'수업을',
+      quality:'수업이 도움이 되셨다고', qualityKeep:'수업 퀄리티', qLabel:'결과·퀄리티',
+      mock:'자세를 하나하나 봐 주셔서 좋았어요. 공간도 깔끔해요.'},
+    academy:{label:'태권도·학원', word:'학원', emoji:'🥋', thing:'수업', thingObj:'수업을',
+      quality:'수업이 도움이 되셨다고', qualityKeep:'수업 퀄리티', qLabel:'결과·퀄리티',
+      mock:'아이가 수업이 재밌다고 해요. 선생님 설명이 자세해서 좋았어요.'},
+    craft:{label:'공방·클래스', word:'공방', emoji:'🎨', thing:'작품', thingObj:'작품을',
+      quality:'작품이 마음에 드셨다고', qualityKeep:'작품 퀄리티', qLabel:'결과·퀄리티',
+      mock:'처음인데도 차근차근 알려주셔서 작품이 잘 나왔어요.'},
+    pet:{label:'반려동물·미용', word:'미용실', emoji:'🐾', thing:'미용', thingObj:'미용을',
+      quality:'미용이 마음에 드셨다고', qualityKeep:'미용 퀄리티', qLabel:'결과·퀄리티',
+      mock:'우리 강아지가 너무 예뻐졌어요. 상담도 자세히 해주세요.'},
+    flower:{label:'꽃집·소품', word:'꽃집', emoji:'💐', thing:'꽃과 소품', thingObj:'꽃과 소품을',
+      quality:'꽃과 소품이 마음에 드셨다고', qualityKeep:'꽃과 소품 퀄리티', qLabel:'꽃·소품 퀄리티',
+      mock:'포장이 너무 예쁘고 선물 받은 분이 좋아하셨어요!'},
+    etc:{label:'기타 가게', word:'가게', emoji:'🏪', thing:'매장', thingObj:'매장을',
+      quality:'만족하셨다고', qualityKeep:'매장 퀄리티', qLabel:'퀄리티',
+      mock:'방문했는데 분위기도 좋고 응대도 친절하셨어요.'}
+  };
+  var TYPES = [
+    {id:'praise', label:'별점 5점 칭찬'},
+    {id:'photo', label:'사진 리뷰'},
+    {id:'regular', label:'단골 재방문'},
+    {id:'sorry', label:'아쉬움·지연 사과'},
+    {id:'ask', label:'가격·예약 문의'}
+  ];
+  var TAGS = ['quality','kind','mood','clean','value','explain','speed','parking'];
+  var TONES = [['warm','다정함'],['plain','담백함'],['formal','격식']];
+
+  var st = { ind:'', type:'', tags:[], tone:'warm', name:'', vi:0, shown:false };
+
+  var $ = function(id){ return document.getElementById(id); };
+  var cInd = $('c-ind'), cType = $('c-type'), cTags = $('c-tags'), cTone = $('c-tone');
+  var inName = $('in-name'), btnGo = $('btn-go'), btnReset = $('btn-reset'), hint = $('mk-hint');
+  var out = $('mk-out'), toastEl = $('toast');
+  var toastT = null;
+
+  function el(tag, cls, text){ var e=document.createElement(tag); if(cls) e.className=cls; if(text!=null) e.textContent=text; return e; }
+  function clean(s){ return (s||'').replace(/\s+/g,' ').trim(); }
+  function len(s){ return Array.from(s).length; }
+
+  function tagLabel(id){
+    if(id === 'quality'){ var ind = IND[st.ind]; return ind ? ind.qLabel : '맛·퀄리티'; }
+    if(id === 'kind') return '친절';
+    if(id === 'mood') return '분위기';
+    if(id === 'clean') return '깔끔·위생';
+    if(id === 'value') return '가성비';
+    if(id === 'explain') return '자세한 설명';
+    if(id === 'speed') return '빠른 응대';
+    if(id === 'parking') return '주차 편함';
+    return '';
+  }
+  function tagPhrase(id){
+    var ind = IND[st.ind] || IND.etc;
+    switch(id){
+      case 'quality': return ind.quality;
+      case 'kind': return '친절하다고';
+      case 'mood': return '분위기가 좋았다고';
+      case 'clean': return '깔끔하다고';
+      case 'value': return '가성비가 좋다고';
+      case 'explain': return '설명이 자세하다고';
+      case 'speed': return '응대가 빨랐다고';
+      case 'parking': return '주차가 편하다고';
+    }
+    return '';
+  }
+  function tagKeep(id){
+    var ind = IND[st.ind] || IND.etc;
+    switch(id){
+      case 'quality': return ind.qualityKeep;
+      case 'kind': return '친절한 응대';
+      case 'mood': return '좋은 분위기';
+      case 'clean': return '깔끔한 매장';
+      case 'value': return '가성비';
+      case 'explain': return '자세한 설명';
+      case 'speed': return '빠른 응대';
+      case 'parking': return '편한 주차';
+    }
+    return '';
+  }
+
+  function buildChips(){
+    Object.keys(IND).forEach(function(k){
+      var b = el('button','chip'); b.type='button'; b.dataset.ind=k; b.setAttribute('aria-pressed','false');
+      b.appendChild(document.createTextNode(IND[k].label));
+      var ck = el('span','ck','✓'); ck.setAttribute('aria-hidden','true'); b.appendChild(ck);
+      b.addEventListener('click', function(){ st.ind=k; st.vi=0; refreshTagLabels(); syncChips(); afterChange(); });
+      cInd.appendChild(b);
+    });
+    TYPES.forEach(function(tp){
+      var b = el('button','chip'); b.type='button'; b.dataset.type=tp.id; b.setAttribute('aria-pressed','false');
+      b.appendChild(document.createTextNode(tp.label));
+      var ck = el('span','ck','✓'); ck.setAttribute('aria-hidden','true'); b.appendChild(ck);
+      b.addEventListener('click', function(){ st.type=tp.id; st.vi=0; syncChips(); afterChange(); });
+      cType.appendChild(b);
+    });
+    TAGS.forEach(function(id){
+      var b = el('button','chip'); b.type='button'; b.dataset.tag=id; b.setAttribute('aria-pressed','false');
+      b.appendChild(document.createTextNode(tagLabel(id)));
+      var ck = el('span','ck','✓'); ck.setAttribute('aria-hidden','true'); b.appendChild(ck);
+      b.addEventListener('click', function(){ toggleTag(id); });
+      cTags.appendChild(b);
+    });
+    TONES.forEach(function(tn){
+      var b = el('button','chip'); b.type='button'; b.dataset.tone=tn[0]; b.setAttribute('aria-pressed','false');
+      b.textContent = tn[1];
+      b.addEventListener('click', function(){ st.tone=tn[0]; st.vi=0; syncChips(); afterChange(); });
+      cTone.appendChild(b);
+    });
+  }
+  function refreshTagLabels(){
+    [].forEach.call(cTags.children, function(b){
+      var lab = tagLabel(b.dataset.tag);
+      b.firstChild.nodeValue = lab;
+    });
+  }
+  function toggleTag(id){
+    var i = st.tags.indexOf(id);
+    if(i >= 0){ st.tags.splice(i,1); }
+    else { if(st.tags.length >= 3) return; st.tags.push(id); }
+    st.vi = 0; syncChips(); afterChange();
+  }
+  function syncChips(){
+    [].forEach.call(cInd.children, function(b){ b.setAttribute('aria-pressed', b.dataset.ind===st.ind ? 'true':'false'); });
+    [].forEach.call(cType.children, function(b){ b.setAttribute('aria-pressed', b.dataset.type===st.type ? 'true':'false'); });
+    [].forEach.call(cTone.children, function(b){ b.setAttribute('aria-pressed', b.dataset.tone===st.tone ? 'true':'false'); });
+    [].forEach.call(cTags.children, function(b){
+      var on = st.tags.indexOf(b.dataset.tag) >= 0;
+      b.setAttribute('aria-pressed', on ? 'true':'false');
+      b.setAttribute('aria-disabled', (!on && st.tags.length>=3) ? 'true':'false');
+    });
+    btnGo.disabled = !(st.ind && st.type);
+    if(st.ind && st.type){ hint.textContent = '버튼을 누르면 바로 아래에 답글 3종이 나옵니다. 가게 이름·칭찬 포인트는 비워도 됩니다.'; hint.classList.add('on'); }
+    else { hint.textContent = '업종과 리뷰 유형을 고르면 버튼이 켜집니다.'; hint.classList.remove('on'); }
+  }
+  function afterChange(){ if(st.shown) render(); }
+
+  /* ---------- 문장 조립 ---------- */
+  function who(){ var n = clean(st.name); return n || IND[st.ind].word; }
+  function greet(tone){
+    var e = (tone === 'warm') ? ' ' + IND[st.ind].emoji : '';
+    return '안녕하세요, ' + who() + '입니다' + e;
+  }
+  function tagPhrases(){ return st.tags.map(tagPhrase); }
+  function tagLine(tone, type){
+    if(!st.tags.length) return '';
+    var p = tagPhrases().join(', ');
+    if(type === 'sorry'){
+      if(tone === 'warm') return '그런데도 ' + p + ' 해 주셔서 감사해요.';
+      if(tone === 'formal') return '그럼에도 ' + p + ' 해 주셔서 감사합니다.';
+      return '그래도 ' + p + ' 해 주셔서 감사합니다.';
+    }
+    if(tone === 'warm') return '특히 ' + p + ' 해 주셔서 정말 힘이 나요 😊';
+    return '특히 ' + p + ' 해 주셔서 큰 힘이 됩니다.';
+  }
+  function keepLine(tone){
+    if(!st.tags.length) return '';
+    var k = st.tags.map(tagKeep).join('·');
+    if(tone === 'warm') return '다음에도 ' + k + ' 그대로 이어 가겠습니다.';
+    if(tone === 'formal') return '다음에도 ' + k + ' 그대로 이어 가겠습니다.';
+    return '다음에도 ' + k + ' 그대로 이어 가겠습니다.';
+  }
+
+  function parts(type, tone, vi){
+    var ind = IND[st.ind];
+    var alt = vi % 2;
+    var o = {};
+    if(type === 'praise'){
+      o.mock = ind.mock;
+      o.opener = tone === 'warm'
+        ? (alt ? '별점 5점에 정성스러운 리뷰, 정말 큰 힘이 돼요 😊' : '별점 5점에 정성스러운 리뷰까지, 정말 감사해요 😊')
+        : (tone === 'formal'
+            ? (alt ? '별점 5점과 후기 남겨 주셔서 감사합니다.' : '별점 5점과 정성스러운 리뷰 남겨 주셔서 감사합니다.')
+            : (alt ? '별점 5점 후기 남겨 주셔서 감사합니다.' : '별점 5점과 리뷰 남겨 주셔서 감사합니다.'));
+      o.body = tone === 'warm'
+        ? (alt ? ind.thingObj + ' 기분 좋게 즐겨 주셨다니 정말 다행이에요.' : ind.thingObj + ' 기분 좋게 즐겨 주셨다니 저희도 기쁘네요.')
+        : (alt ? ind.thingObj + ' 즐겨 주셨다니 다행입니다.' : ind.thingObj + ' 기분 좋게 즐겨 주셨다니 다행입니다.');
+      o.closer = tone === 'warm'
+        ? (alt ? '다음에도 기분 좋은 시간 보내실 수 있게 준비할게요. 오늘 하루도 좋은 일만 가득하시길요!' : '다음에도 편하게 들러 주세요. 오늘 하루도 좋은 일만 가득하시길 바랄게요!')
+        : (tone === 'formal' ? '다음에도 정성껏 모시겠습니다.' : '다음에도 편하게 방문해 주세요.');
+      o.short = tone === 'warm'
+        ? '별점 5점 리뷰 감사해요! 다음에도 편하게 들러 주세요 😊'
+        : (tone === 'formal' ? '별점 5점 리뷰 감사합니다. 다음에도 정성껏 모시겠습니다.' : '별점 5점 리뷰 감사합니다. 다음에도 편하게 방문해 주세요.');
+      o.invite = tone === 'warm'
+        ? '다음에 오실 때도 ' + ind.thing + ' 정성껏 준비해 두고 기다릴게요. 편하게 들러 주세요!'
+        : (tone === 'formal' ? '다음에 오실 때도 ' + ind.thing + ' 정성껏 준비하겠습니다. 편히 방문해 주시길 바랍니다.' : '다음에 오실 때도 ' + ind.thing + ' 준비해 두고 기다리겠습니다. 편하게 방문해 주세요.');
+    } else if(type === 'photo'){
+      o.mock = '[사진] ' + ind.mock;
+      o.opener = tone === 'warm'
+        ? (alt ? '사진까지 찍어서 남겨 주신 리뷰, 정말 감사해요 📸' : '사진까지 찍어서 리뷰 남겨 주셔서 정말 감사해요 📸')
+        : (tone === 'formal' ? '사진까지 첨부해 주셔서 감사합니다.' : '사진 리뷰 남겨 주셔서 감사합니다.');
+      o.body = tone === 'warm'
+        ? (alt ? '사진으로 ' + ind.thingObj + ' 보니 저희도 다시 뿌듯해지네요.' : '사진으로 ' + ind.thingObj + ' 보니 저희도 뿌듯해지네요.')
+        : (alt ? '사진으로 ' + ind.thingObj + ' 보니 큰 도움이 됩니다.' : '사진으로 ' + ind.thingObj + ' 보니 도움이 많이 됩니다.');
+      o.closer = tone === 'warm'
+        ? (alt ? '남겨 주신 사진은 다른 손님께도 큰 힘이 돼요. 다음에도 예쁘게 남겨 주세요 😊' : '남겨 주신 사진은 다른 손님께도 큰 도움이 돼요. 다음에도 예쁘게 남겨 주세요 😊')
+        : (tone === 'formal' ? '남겨 주신 사진은 매장 안내에 참고하겠습니다. 감사합니다.' : '남겨 주신 사진은 다른 손님께도 도움이 됩니다. 감사합니다.');
+      o.short = tone === 'warm'
+        ? '사진까지 남겨 주셔서 감사해요! 다음에도 예쁘게 남겨 주세요 😊'
+        : (tone === 'formal' ? '사진까지 남겨 주셔서 감사합니다. 다음에도 편히 방문해 주시길 바랍니다.' : '사진까지 남겨 주셔서 감사합니다. 다음에도 편하게 방문해 주세요.');
+      o.invite = tone === 'warm'
+        ? '다음에 오실 때도 사진 남기기 좋은 모습으로 준비해 둘게요. 또 뵙고 싶어요!'
+        : (tone === 'formal' ? '다음에 오실 때도 사진 남기기 좋은 모습으로 준비하겠습니다.' : '다음에 오실 때도 사진 남기기 좋은 모습으로 준비해 두겠습니다.');
+    } else if(type === 'regular'){
+      o.mock = '[재방문] ' + ind.mock;
+      o.opener = tone === 'warm'
+        ? (alt ? '또 찾아 주셔서 정말 반가워요 😊' : '다시 찾아 주셔서 정말 반가워요 😊')
+        : (tone === 'formal' ? '다시 찾아 주셔서 감사합니다.' : '다시 방문해 주셔서 감사합니다.');
+      o.body = tone === 'warm'
+        ? (alt ? '늘 같은 자리에서 ' + ind.thingObj + ' 준비하고 있으니 편하게 들러 주세요.' : ind.thingObj + ' 늘 정성껏 준비하고 있으니 생각날 때 편하게 오세요.')
+        : (alt ? '변함없이 ' + ind.thingObj + ' 준비하고 있겠습니다.' : '늘 같은 마음으로 ' + ind.thingObj + ' 준비하겠습니다.');
+      o.closer = tone === 'warm'
+        ? (alt ? '단골이 되어 주셔서 진심으로 감사해요. 다음에 오실 때도 반갑게 맞이할게요!' : '단골이 되어 주셔서 정말 감사해요. 다음에 오실 때도 반갑게 맞이할게요!')
+        : (tone === 'formal' ? '다음 방문에도 만족하실 수 있도록 최선을 다하겠습니다.' : '다음에도 만족스럽게 모시겠습니다.');
+      o.short = tone === 'warm'
+        ? '또 찾아 주셔서 감사해요! 다음에도 편하게 들러 주세요 😊'
+        : (tone === 'formal' ? '다시 찾아 주셔서 감사합니다. 다음에도 정성껏 모시겠습니다.' : '다시 찾아 주셔서 감사합니다. 다음에도 편하게 방문해 주세요.');
+      o.invite = tone === 'warm'
+        ? '다음에 오실 때도 좋아하시는 ' + ind.thing + ' 기억하고 준비해 둘게요. 언제든 편하게 와 주세요!'
+        : (tone === 'formal' ? '다음에 오실 때도 좋아하시는 ' + ind.thing + ' 기억하고 준비하겠습니다.' : '다음에 오실 때도 좋아하시는 ' + ind.thing + ' 기억하고 준비해 두겠습니다.');
+    } else if(type === 'sorry'){
+      o.mock = ind.mock.split('.')[0] + '. 그런데 기다리느라 좀 아쉬웠어요.';
+      o.opener = tone === 'warm'
+        ? (alt ? '기다리시게 해 드려 정말 죄송해요.' : '불편을 드려 정말 죄송해요.')
+        : (tone === 'formal' ? '이용에 불편을 드려 깊이 사과드립니다.' : '불편을 드려 죄송합니다.');
+      o.body = tone === 'warm'
+        ? (alt ? '그날 응대와 준비가 부족했던 점 마음에 걸려 돌아보고 있어요. 같은 일이 생기지 않도록 다시 점검하겠습니다.' : '그날의 응대와 준비가 부족했던 점 돌아보고 있어요. 같은 일이 생기지 않도록 다시 점검하겠습니다.')
+        : (tone === 'formal' ? '당시 응대와 준비가 원활하지 못했던 점 확인하고 있으며, 같은 일이 반복되지 않도록 다시 점검하겠습니다.' : '그날의 응대와 준비가 부족했던 점 돌아보고 있습니다. 같은 일이 반복되지 않도록 다시 점검하겠습니다.');
+      o.closer = tone === 'warm'
+        ? (alt ? '다음에 오시면 더 나은 모습으로 꼭 모셔 드릴게요. 다시 한번 죄송해요 🙏' : '다음에 오시면 더 나은 모습으로 모시겠습니다. 다시 한번 죄송해요 🙏')
+        : (tone === 'formal' ? '다음에는 더 나은 모습으로 모시겠습니다. 다시 한번 사과드립니다.' : '다음에는 더 나은 모습으로 모시겠습니다. 다시 한번 죄송합니다.');
+      o.short = tone === 'warm'
+        ? '불편을 드려 죄송해요. 같은 일이 생기지 않도록 다시 점검하겠습니다 🙏'
+        : (tone === 'formal' ? '불편을 드려 사과드립니다. 같은 일이 생기지 않도록 다시 점검하겠습니다.' : '불편을 드려 죄송합니다. 같은 일이 반복되지 않도록 다시 점검하겠습니다.');
+      o.invite = tone === 'warm'
+        ? '다음에 다시 찾아 주시면 더 나은 모습으로 꼭 모시겠습니다. 찾아 주실 수 있게 준비 잘 하겠습니다.'
+        : (tone === 'formal' ? '다음에 다시 찾아 주시면 더 나은 모습으로 모시겠습니다.' : '다음에 다시 찾아 주시면 더 나은 모습으로 모시겠습니다.');
+    } else {
+      o.mock = ind.mock + ' 예약은 어떻게 하나요? 가격도 궁금해요.';
+      o.opener = tone === 'warm'
+        ? (alt ? '문의 남겨 주셔서 정말 감사해요 😊' : '문의 남겨 주셔서 감사해요 😊')
+        : (tone === 'formal' ? '문의해 주셔서 감사합니다.' : '문의 남겨 주셔서 감사합니다.');
+      o.body = tone === 'warm'
+        ? (alt ? '가격과 예약은 네이버 예약·전화·카카오톡 채널로 안내하고 있어요. 원하시는 날짜와 시간을 알려 주시면 가능한 시간을 바로 확인해 드릴게요.' : '가격과 예약 가능한 시간은 네이버 예약·전화·카카오톡 채널로 안내하고 있어요. 원하시는 날짜와 시간을 알려 주시면 바로 확인해 드릴게요.')
+        : (tone === 'formal' ? '가격과 예약 가능 시간은 네이버 예약·전화·카카오톡 채널로 안내드리고 있습니다. 원하시는 날짜와 시간을 알려 주시면 확인해 드리겠습니다.' : '가격과 예약은 네이버 예약·전화·카카오톡 채널로 안내합니다. 원하시는 날짜와 시간을 알려 주시면 가능한 시간을 확인해 드리겠습니다.');
+      o.closer = tone === 'warm'
+        ? (alt ? '궁금한 점 있으시면 편하게 다시 문의해 주세요. 감사합니다!' : '궁금한 점이 있으면 편하게 다시 문의해 주세요. 감사합니다!')
+        : (tone === 'formal' ? '추가로 궁금하신 점이 있으시면 편하게 문의해 주시기 바랍니다.' : '궁금한 점이 있으면 편하게 문의해 주세요.');
+      o.short = tone === 'warm'
+        ? '문의 감사합니다! 가격·예약은 네이버 예약·전화·카카오톡 채널로 안내드리고 있어요.'
+        : (tone === 'formal' ? '문의해 주셔서 감사합니다. 가격과 예약은 네이버 예약·전화·카카오톡 채널로 안내드리고 있습니다.' : '문의 감사합니다. 가격과 예약은 네이버 예약·전화·카카오톡 채널로 안내합니다.');
+      o.invite = tone === 'warm'
+        ? '예약하시고 오시면 대기 없이 편하게 안내해 드릴게요. 편한 날짜에 들러 주세요!'
+        : (tone === 'formal' ? '예약하시고 방문해 주시면 대기 없이 안내해 드리겠습니다.' : '예약하시고 오시면 대기 없이 바로 안내해 드리겠습니다.');
+    }
+    o.stars = (type === 'sorry') ? '★★☆☆☆' : '★★★★★';
+    return o;
+  }
+
+  function build(){
+    var tone = st.tone, type = st.type, vi = st.vi;
+    var p = parts(type, tone, vi);
+    var g = greet(tone);
+    var tl = tagLine(tone, type);
+    var kl = (type === 'sorry') ? '' : keepLine(tone);
+
+    // ① 짧은 답글
+    var shortTxt = g + '\n' + p.short;
+
+    // ② 표준 답글
+    var stdLine3 = p.body + (tl ? ' ' + tl : '');
+    var stdTxt = g + '\n' + p.opener + '\n' + stdLine3 + '\n' + p.closer;
+
+    // ③ 재방문 유도 답글
+    var retLines = [g, p.opener, stdLine3];
+    if(kl) retLines.push(kl);
+    retLines.push(p.invite);
+    var retTxt = retLines.join('\n');
+
+    return { mock: p.mock, stars: p.stars, shortTxt: shortTxt, stdTxt: stdTxt, retTxt: retTxt };
+  }
+
+  function render(){
+    if(!(st.ind && st.type)) return;
+    var r = build();
+    $('o-stars').textContent = r.stars;
+    $('o-mock').textContent = r.mock;
+    $('o-short').textContent = r.shortTxt;
+    $('o-std').textContent = r.stdTxt;
+    $('o-ret').textContent = r.retTxt;
+    $('len-short').textContent = '· ' + len(r.shortTxt) + '자';
+    $('len-std').textContent = '· ' + len(r.stdTxt) + '자';
+    $('len-ret').textContent = '· ' + len(r.retTxt) + '자';
+    out.hidden = false;
+    st.shown = true;
+  }
+
+  function toast(msg){
+    toastEl.textContent = msg; toastEl.classList.add('on');
+    clearTimeout(toastT); toastT = setTimeout(function(){ toastEl.classList.remove('on'); }, 1700);
+  }
+  function copyText(text, btn){
+    function ok(){ toast('복사했어요. 리뷰 답글 칸에 붙여넣어 보세요.'); if(btn){ var old=btn.textContent; btn.classList.add('done'); btn.textContent='복사됨'; setTimeout(function(){ btn.classList.remove('done'); btn.textContent=old; }, 1400); } }
+    function legacy(){
+      var ta = document.createElement('textarea'); ta.value = text; ta.setAttribute('readonly','');
+      ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select();
+      var done=false; try{ done = document.execCommand('copy'); }catch(e){}
+      document.body.removeChild(ta);
+      if(done) ok(); else toast('복사가 안 되면 길게 눌러 직접 복사해 주세요.');
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(ok, legacy);
+    } else legacy();
+  }
+
+  btnGo.addEventListener('click', function(){
+    render();
+    if(out && !out.hidden){ out.scrollIntoView({behavior:'smooth', block:'nearest'}); }
+  });
+  $('btn-shuffle').addEventListener('click', function(){ if(!(st.ind && st.type)) return; st.vi++; render(); });
+  $('btn-again').addEventListener('click', function(){ if(!(st.ind && st.type)) return; st.vi++; render(); });
+  $('btn-copy-all').addEventListener('click', function(){
+    if(!(st.ind && st.type)) return;
+    var r = build();
+    var all = '① 짧은 답글\n' + r.shortTxt + '\n\n② 표준 답글\n' + r.stdTxt + '\n\n③ 재방문 유도 답글\n' + r.retTxt;
+    copyText(all, this);
+  });
+  [].forEach.call(document.querySelectorAll('.copy'), function(b){
+    b.addEventListener('click', function(){
+      var t = $(b.dataset.copy); if(!t) return; copyText(t.textContent, b);
+    });
+  });
+  inName.addEventListener('input', function(){ st.name = inName.value; st.vi = 0; afterChange(); });
+  btnReset.addEventListener('click', function(){
+    st = { ind:'', type:'', tags:[], tone:'warm', name:'', vi:0, shown:false };
+    inName.value=''; out.hidden = true; syncChips();
+  });
+
+  buildChips(); syncChips();
+
+  var hd = $('site-header');
+  window.addEventListener('scroll', function(){ if(hd) hd.classList.toggle('scrolled', window.scrollY > 8); }, {passive:true});
+  var tg = document.querySelector('.nav-toggle'), mn = $('mnav');
+  if(tg && mn){ tg.addEventListener('click', function(){ var open = mn.classList.toggle('open'); tg.setAttribute('aria-expanded', open ? 'true':'false'); }); }
+})();
+
+</script>
+</body>
+</html>
