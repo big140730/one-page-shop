@@ -255,12 +255,12 @@ footer a.kakao-link{background:var(--kakao);color:#191600;border:1px solid #e8d1
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
 /* reply-specific */
-.tools-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
-.tool-card{display:block;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;transition:border-color .14s ease,background .14s ease}
+.tools-row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.tool-card{display:block;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 13px;transition:border-color .14s ease,background .14s ease}
 .tool-card:hover{border-color:var(--accent);background:var(--accent-soft)}
-.tool-card b{display:block;font-size:14.5px;color:var(--ink);line-height:1.35}
-.tool-card span{display:block;font-size:12px;color:var(--muted);margin-top:4px;line-height:1.5}
-.tool-card em{display:block;font-style:normal;font-size:12px;font-weight:700;color:var(--accent-2);margin-top:6px}
+.tool-card b{display:block;font-size:13px;color:var(--ink);line-height:1.35}
+.tool-card span{display:block;font-size:11.5px;color:var(--muted);margin-top:4px;line-height:1.5}
+.tool-card em{display:block;font-style:normal;font-size:11.5px;font-weight:700;color:var(--accent-2);margin-top:6px}
 .review-mock{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;max-width:560px}
 .review-mock .rm-top{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--muted-2)}
 .review-mock .rm-stars{color:#f5a623;letter-spacing:1px;font-size:13px}
@@ -276,7 +276,7 @@ footer a.kakao-link{background:var(--kakao);color:#191600;border:1px solid #e8d1
 <body>
 <a class="skip" href="#main">본문으로 바로 가기</a>
 
-<div class="topbar"><b>한장 무료 도구</b> · 리뷰 답글 3초 생성기 · 가입 없음<span class="sep hide-s">|</span><span class="hide-s"><a class="topbar-link" href="../">한장 홈</a><span class="sep">|</span><a class="topbar-link" href="../bio/">인스타 소개글 생성기</a><span class="sep">|</span><a class="topbar-link" href="../check/">무료 가게 진단</a></span></div>
+<div class="topbar"><b>한장 무료 도구</b> · 리뷰 답글 3초 생성기 · 가입 없음<span class="sep hide-s">|</span><span class="hide-s"><a class="topbar-link" href="../">한장 홈</a><span class="sep">|</span><a class="topbar-link" href="../bio/">인스타 소개글 생성기</a><span class="sep">|</span><a class="topbar-link" href="../notice/">휴무·예약 문자</a><span class="sep">|</span><a class="topbar-link" href="../check/">무료 가게 진단</a></span></div>
 
 <header id="site-header">
   <div class="wrap nav">
@@ -307,6 +307,7 @@ footer a.kakao-link{background:var(--kakao);color:#191600;border:1px solid #e8d1
         <li><a href="#faq">자주 묻는 질문</a></li>
         <li><a href="../#price">한장 요금</a></li>
         <li><a href="../bio/">인스타 소개글 생성기</a></li>
+        <li><a href="../notice/">휴무·예약 안내 문자 3초 생성기</a></li>
         <li><a href="../check/">무료 가게 진단</a></li>
         <li><a href="../">한장 홈</a></li>
       </ul>
@@ -336,6 +337,7 @@ footer a.kakao-link{background:var(--kakao);color:#191600;border:1px solid #e8d1
           <a href="#examples">예시 먼저 보기</a>
           <a href="#how">쓰는 법</a>
           <a href="../bio/">인스타 소개글 3초 생성기</a>
+          <a href="../notice/">휴무·예약 안내 문자 3초 생성기</a>
           <a href="../check/">1분 무료 가게 진단</a>
         </div>
       </div>
@@ -414,7 +416,8 @@ footer a.kakao-link{background:var(--kakao);color:#191600;border:1px solid #e8d1
 
           <div class="tools-row">
             <a class="tool-card" href="../bio/"><b>무료 도구 ① 인스타 소개글 3초 생성기</b><span>프로필 소개글 150자·이름 칸 30자·예약 문구</span><em>무료로 써 보기 →</em></a>
-            <a class="tool-card" href="../check/"><b>무료 도구 ② 1분 무료 가게 진단</b><span>5문항으로 100점 만점 점검 + 1순위 처방</span><em>무료로 진단하기 →</em></a>
+            <a class="tool-card" href="../notice/"><b>무료 도구 ③ 휴무·예약 안내 문자 3초 생성기</b><span>휴무·예약 확정·노쇼 방지 안내를 3가지 형식으로</span><em>무료로 써 보기 →</em></a>
+            <a class="tool-card" href="../check/"><b>무료 진단 · 1분 무료 가게 진단</b><span>5문항으로 100점 만점 점검 + 1순위 처방</span><em>무료로 진단하기 →</em></a>
           </div>
 
           <div class="cta-card">
@@ -425,7 +428,7 @@ footer a.kakao-link{background:var(--kakao);color:#191600;border:1px solid #e8d1
               <a class="btn btn-primary" href="https://kmong.com/gig/913871" target="_blank" rel="noopener">크몽에서 안전결제하기 · 39,000원부터</a>
               <a class="btn btn-kakao" href="https://open.kakao.com/o/sCN37U1i" target="_blank" rel="noopener">카카오톡으로 무료 시안·상담</a>
             </div>
-            <p class="cta-fine">홈페이지 + 30초 홍보 릴스 1편 <a href="../#bundle">묶음 89,000원</a> · <a href="../assets/manage/hanjang_insta_checklist_2027.pdf" target="_blank" rel="noopener">인스타 1페이지 점검표 PDF(12쪽)</a> · <a href="../#price">요금 보기</a></p>
+            <p class="cta-fine">홈페이지 + 30초 홍보 릴스 1편 <a href="../#bundle">묶음 89,000원</a> · <a href="../notice/">휴무·예약 안내 문자 3초 생성기</a> · <a href="../assets/manage/hanjang_insta_checklist_2027.pdf" target="_blank" rel="noopener">인스타 1페이지 점검표 PDF(12쪽)</a> · <a href="../#price">요금 보기</a></p>
           </div>
         </div>
         <noscript><p style="padding:18px 24px;font-size:13px;color:var(--muted)">리뷰 답글 생성기는 자바스크립트를 켜야 동작합니다. 아래 예시와 <a href="../#price" style="text-decoration:underline">한장 요금</a>을 참고해 주세요.</p></noscript>
@@ -528,6 +531,7 @@ footer a.kakao-link{background:var(--kakao);color:#191600;border:1px solid #e8d1
             <ul>
               <li><a href="../check/" style="text-decoration:underline">1분 무료 가게 진단 — 5문항, 100점 만점</a></li>
               <li><a href="../bio/" style="text-decoration:underline">인스타 프로필 소개글 3초 생성기</a></li>
+              <li><a href="../notice/" style="text-decoration:underline">휴무·예약 안내 문자 3초 생성기 — 휴무·예약 확정·노쇼 방지</a></li>
               <li><a href="../assets/manage/hanjang_insta_checklist_2027.pdf" target="_blank" rel="noopener" style="text-decoration:underline">인스타 1페이지 점검표 PDF (12쪽 · 2027년판)</a></li>
               <li><a href="../mggym/" target="_blank" rel="noopener" style="text-decoration:underline">실제 납품 사례 — 미래가그려짐 PT&amp;헬스</a></li>
             </ul>
@@ -582,7 +586,7 @@ footer a.kakao-link{background:var(--kakao);color:#191600;border:1px solid #e8d1
   <div class="wrap">
     <div class="foot-row">
       <div class="foot-brand"><span class="mark" aria-hidden="true">한</span>한장 <span style="font-size:12.5px;color:var(--muted);margin-left:2px;font-weight:400">리뷰 답글 3초 생성기</span></div>
-      <div><a href="../">한장 홈</a> · <a href="../check/">무료 가게 진단</a> · <a href="../bio/">인스타 소개글 생성기</a> · <a href="../manage/">월간 운영 대행</a> · <a href="../invite/">초대장 한 장</a> · <a href="../partner/">소개 파트너</a> · <a href="../guide/">가게 홍보 가이드</a> · <a href="../note/">한장 노트</a> · <a href="mailto:big140730@gmail.com">big140730@gmail.com</a> · <a class="kakao-link" href="https://open.kakao.com/o/sCN37U1i" target="_blank" rel="noopener">카카오톡 1:1 상담</a></div>
+      <div><a href="../">한장 홈</a> · <a href="../check/">무료 가게 진단</a> · <a href="../bio/">인스타 소개글 생성기</a> · <a href="../notice/">휴무·예약 문자 생성기</a> · <a href="../manage/">월간 운영 대행</a> · <a href="../invite/">초대장 한 장</a> · <a href="../partner/">소개 파트너</a> · <a href="../guide/">가게 홍보 가이드</a> · <a href="../note/">한장 노트</a> · <a href="mailto:big140730@gmail.com">big140730@gmail.com</a> · <a class="kakao-link" href="https://open.kakao.com/o/sCN37U1i" target="_blank" rel="noopener">카카오톡 1:1 상담</a></div>
     </div>
     <div class="biz">
       <p><b>컴퍼니(jun)</b> · 대표 김민준 · 사업자등록번호 106-40-74733</p>
