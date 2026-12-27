@@ -351,7 +351,7 @@ footer a.kakao-link{background:var(--kakao);color:#191600;border:1px solid #e8d1
           </div>
           <label class="fld" for="in-when">
             <span class="fld-l">3. 날짜·시간 <em>필수 · 직접 입력</em></span>
-            <input id="in-when" type="text" maxlength="60" placeholder="예: 12/31(수)~1/1(목) 휴무, 1/2(금) 정상 영업" autocomplete="off">
+            <input id="in-when" type="text" maxlength="60" placeholder="예: 12/31(목)~1/1(금) 휴무, 1/2(토) 정상 영업" autocomplete="off">
             <span class="fld-help" id="when-help">상황을 고르면 어떤 날짜·시간을 적으면 되는지 알려 드립니다.</span>
           </label>
           <div class="two-fld">
@@ -467,7 +467,7 @@ footer a.kakao-link{background:var(--kakao);color:#191600;border:1px solid #e8d1
           <span class="ex-l">예시 · 카페 · 연말·신정 휴무 안내 · 다정함</span>
           <p class="ex-bio">안녕하세요, 한장커피입니다 ☕
 연말연시 휴무 안내드릴게요.
-휴무 일정: 12/31(수)~1/1(목) 휴무, 1/2(금) 정상 영업
+휴무 일정: 12/31(목)~1/1(금) 휴무, 1/2(토) 정상 영업
 올 한 해 찾아 주셔서 정말 감사했어요.
 새해에도 따뜻한 마음으로 맞이할게요. 새해 복 많이 받으세요! 😊</p>
           <p class="ex-tag">① 카톡·문자용 예시</p>
@@ -482,7 +482,7 @@ footer a.kakao-link{background:var(--kakao);color:#191600;border:1px solid #e8d1
         </article>
         <article class="ex">
           <span class="ex-l">예시 · 네일샵 · 예약 확정 안내 · 격식</span>
-          <p class="ex-bio">예약 확정 안내 — 12/27(토) 오후 2시 — 한장네일</p>
+          <p class="ex-bio">예약 확정 안내 — 12/27(일) 오후 2시 — 한장네일</p>
           <p class="ex-tag">③ 매장 출입문 A4 한 줄용 예시</p>
         </article>
       </div>
@@ -612,17 +612,17 @@ footer a.kakao-link{background:var(--kakao);color:#191600;border:1px solid #e8d1
   };
   var SITS = [
     {id:'holiday', label:'연말·신정 휴무 안내', short:'연말·신정 휴무 안내', a4:'연말·신정 휴무 안내',
-     ph:'예: 12/31(수)~1/1(목) 휴무, 1/2(금) 정상 영업',
-     help:'휴무 기간과 다시 여는 날짜를 함께 적으면 좋습니다. 예: 12/31(수)~1/1(목) 휴무, 1/2(금) 정상 영업'},
+     ph:'예: 12/31(목)~1/1(금) 휴무, 1/2(토) 정상 영업',
+     help:'휴무 기간과 다시 여는 날짜를 함께 적으면 좋습니다. 예: 12/31(목)~1/1(금) 휴무, 1/2(토) 정상 영업'},
     {id:'temp', label:'임시 휴무·단축 영업 안내', short:'임시 휴무·단축 영업 안내', a4:'임시 휴무·단축 영업 안내',
      ph:'예: 12/26(토) 오전 휴무, 14:00부터 정상 영업',
      help:'바뀐 날짜·시간을 적어 주세요. 예: 12/26(토) 오전 휴무, 14:00부터 정상 영업'},
     {id:'confirm', label:'예약 확정 안내', short:'예약 확정 안내', a4:'예약 확정 안내',
-     ph:'예: 12/27(토) 오후 2시 · 2명',
-     help:'예약 날짜·시간과 인원을 적어 주세요. 예: 12/27(토) 오후 2시 · 2명'},
+     ph:'예: 12/27(일) 오후 2시 · 2명',
+     help:'예약 날짜·시간과 인원을 적어 주세요. 예: 12/27(일) 오후 2시 · 2명'},
     {id:'remind', label:'예약 전날 리마인드(노쇼 방지)', short:'예약 전날 리마인드(노쇼 방지)', a4:'예약 리마인드',
-     ph:'예: 내일 12/27(토) 오후 2시',
-     help:'방문 날짜·시간을 적어 주세요. 예: 내일 12/27(토) 오후 2시'},
+     ph:'예: 내일 12/27(일) 오후 2시',
+     help:'방문 날짜·시간을 적어 주세요. 예: 내일 12/27(일) 오후 2시'},
     {id:'deposit', label:'예약금·변경·취소 규정 안내', short:'예약금·변경·취소 규정 안내', a4:'예약금·변경·취소 안내',
      ph:'예: 이용일 2일 전까지 무료 변경·취소 / 당일 취소 예약금 환불 불가',
      help:'예약금·변경·취소 규정을 그대로 적어 주세요. 예: 이용일 2일 전까지 무료 변경·취소 / 당일 취소 예약금 환불 불가'},
