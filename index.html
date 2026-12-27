@@ -683,6 +683,17 @@ footer a.kakao-link{background:#fee500;color:#191600;border:1px solid #e8d100;bo
   .trust b{font-size:22px}
   .trust span{font-size:12px}
 }
+/* partner referral bar (?ref=CODE) — ref 없으면 hidden이라 기존 화면과 1px도 다르지 않음 */
+.refbar{background:var(--blue-tint);border-bottom:1px solid var(--blue-line);color:var(--ink-2);font-size:12.5px;line-height:1.45;letter-spacing:-.01em}
+.refbar[hidden]{display:none}
+.refbar-in{display:flex;align-items:center;justify-content:center;gap:6px;min-height:34px;padding:5px 0;flex-wrap:wrap}
+.refbar-ico{display:inline-flex;align-items:center;justify-content:center;flex:none;width:16px;height:16px;border-radius:50%;background:var(--blue);color:#fff}
+.refbar-ico svg{width:10px;height:10px;stroke-width:3}
+.refbar-code{display:inline-block;margin:0 2px;padding:0 8px;border-radius:999px;background:#fff;border:1px solid var(--blue-line);color:var(--blue-h);font-weight:700;letter-spacing:.02em;line-height:20px}
+.refbar-sub{color:var(--sub)}
+.refbar-copy{flex:none;padding:4px 12px;border-radius:999px;border:1px solid var(--blue-line);background:#fff;color:var(--blue-h);font-size:11.5px;font-weight:600;line-height:18px;cursor:pointer}
+.refbar-copy:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+@media(max-width:560px){.refbar{font-size:11.5px}.refbar-in{gap:4px 5px;padding:6px 0}}
 </style>
 <script src="assets/payapp.js?v=20261218b" defer></script>
 </head>
@@ -690,6 +701,14 @@ footer a.kakao-link{background:#fee500;color:#191600;border:1px solid #e8d100;bo
 <a class="skip" href="#main">본문으로 바로 가기</a>
 
 <div class="topbar">첫 <b>유료 고객</b> 나왔습니다<span class="sep">|</span><a class="topbar-link" href="#bundle"><b>홈페이지+릴스 묶음 89,000원</b></a><span class="tb-extra"><span class="sep">|</span><b>무료 시안</b> 먼저, 마음에 들 때만 결제<span class="sep">|</span><b>베이직 39,000원</b>부터(부가세 포함)<span class="sep">|</span><a class="topbar-link" href="https://kmong.com/gig/913871" target="_blank" rel="noopener"><b>크몽</b> 안전결제</a></span></div>
+
+<div class="refbar" id="refbar" role="status" aria-live="polite" hidden>
+  <div class="wrap refbar-in">
+    <span class="refbar-ico" aria-hidden="true"><svg viewBox="0 0 24 24" class="ico"><path d="M20 6 9 17l-5-5"/></svg></span>
+    <span class="refbar-txt">파트너 추천 코드 <b class="refbar-code" id="refbar-code"></b>가 적용되었어요<span class="refbar-sub"> · 상담 시 자동 안내</span></span>
+    <button type="button" class="refbar-copy" id="refbar-copy" aria-label="추천 코드 복사">복사</button>
+  </div>
+</div>
 
 <header id="site-header">
   <div class="wrap nav">
@@ -1767,6 +1786,80 @@ footer a.kakao-link{background:#fee500;color:#191600;border:1px solid #e8d100;bo
   }
   bindMore('guide-toggle', 'guide-grid', '나머지 <span class="n">12편</span> 더 보기', '접기');
   bindMore('faq-toggle', 'faq-list', '자주 묻는 질문 <span class="n">9개</span> 더 보기', '접기');
+})();
+</script>
+<script>
+/* 파트너 추천 코드 (?ref=CODE) — URL에서 읽어 30일 유지, 카톡·무료 시안 신청 클릭 시 클립보드에 1회 복사 */
+(function(){
+  "use strict";
+  var KEY = 'hanjang_ref', TS = 'hanjang_ref_ts', TTL = 30 * 24 * 60 * 60 * 1000;
+  function clean(s){
+    s = String(s || '').replace(/[^A-Za-z0-9_-]/g, '').slice(0, 16);
+    return s.length >= 2 ? s.toUpperCase() : '';
+  }
+  var fromUrl = '';
+  try { fromUrl = clean(new URLSearchParams(window.location.search).get('ref')); } catch(e){}
+  var code = fromUrl;
+  var store = null;
+  try { store = window.localStorage; } catch(e){ store = null; }
+  if (code && store){
+    try { store.setItem(KEY, code); store.setItem(TS, String(Date.now())); } catch(e){}
+  }
+  if (!code && store){
+    try {
+      var saved = clean(store.getItem(KEY));
+      var ts = parseInt(store.getItem(TS) || '0', 10) || 0;
+      if (saved && ts && (Date.now() - ts) < TTL) { code = saved; }
+      else if (saved) { store.removeItem(KEY); store.removeItem(TS); }
+    } catch(e){}
+  }
+  if (!code) return;
+
+  document.documentElement.setAttribute('data-ref', code);
+  var bar = document.getElementById('refbar');
+  var codeEl = document.getElementById('refbar-code');
+  var copyBtn = document.getElementById('refbar-copy');
+  if (bar && codeEl){
+    codeEl.textContent = code;
+    bar.hidden = false;
+  }
+
+  var CTA = 'a[href*="open.kakao.com"], a[href*="docs.google.com/forms"]';
+  var links = document.querySelectorAll(CTA);
+  for (var i = 0; i < links.length; i++) links[i].setAttribute('data-ref', code);
+
+  var autoCopied = false, labelTimer = null;
+  function markCopied(){
+    if (!copyBtn) return;
+    copyBtn.textContent = '복사됨';
+    if (labelTimer) clearTimeout(labelTimer);
+    labelTimer = setTimeout(function(){ copyBtn.textContent = '복사'; }, 1800);
+  }
+  function fallbackCopy(){
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = code; ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed'; ta.style.left = '-9999px'; ta.style.top = '0';
+      document.body.appendChild(ta); ta.select();
+      var ok = document.execCommand && document.execCommand('copy');
+      document.body.removeChild(ta);
+      return !!ok;
+    } catch(e){ return false; }
+  }
+  function copyCode(){
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(code).then(function(){ markCopied(); return true; }, function(){ if (fallbackCopy()) markCopied(); return false; });
+    }
+    if (fallbackCopy()){ markCopied(); return Promise.resolve(true); }
+    return Promise.resolve(false);
+  }
+  if (copyBtn){ copyBtn.addEventListener('click', function(){ copyCode(); }); }
+  document.addEventListener('click', function(e){
+    var t = e.target && e.target.closest ? e.target.closest(CTA) : null;
+    if (!t) return;
+    t.setAttribute('data-ref', code);
+    if (!autoCopied){ autoCopied = true; t.setAttribute('data-ref-copied', '1'); copyCode(); }
+  }, false);
 })();
 </script>
 </body>
