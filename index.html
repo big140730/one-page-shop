@@ -87,10 +87,11 @@ ul,ol{margin:0;padding:0;list-style:none}
 .refbar-ico{display:inline-flex;align-items:center;justify-content:center;flex:none;width:16px;height:16px;border-radius:50%;background:var(--blue);color:#fff}
 .refbar-ico svg{width:10px;height:10px;stroke-width:3}
 .refbar-code{display:inline-block;margin:0 2px;padding:0 8px;border-radius:999px;background:#fff;border:1px solid var(--blue-line);color:var(--blue-h);font-weight:700;letter-spacing:.02em;line-height:20px}
+.refbar-deal{color:var(--blue-h);font-weight:700}
 .refbar-sub{color:var(--sub)}
 .refbar-copy{flex:none;padding:4px 12px;border-radius:999px;border:1px solid var(--blue-line);background:#fff;color:var(--blue-h);font-size:11.5px;font-weight:600;line-height:18px;cursor:pointer}
 .refbar-copy:hover{background:var(--blue);border-color:var(--blue);color:#fff}
-@media(max-width:560px){.refbar{font-size:11.5px}.refbar-in{gap:4px 5px;padding:6px 0}}
+@media(max-width:560px){.refbar{font-size:11.5px}.refbar-in{gap:4px 5px;padding:6px 0}.refbar[data-benefit] .refbar-sub{display:none}}
 
 /* header */
 header{position:sticky;top:0;z-index:55;background:rgba(255,255,255,.94);backdrop-filter:saturate(180%) blur(14px);-webkit-backdrop-filter:saturate(180%) blur(14px);border-bottom:1px solid var(--line-2)}
@@ -339,7 +340,7 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line);background:#fff;font
 <div class="refbar" id="refbar" role="status" aria-live="polite" hidden>
   <div class="wrap refbar-in">
     <span class="refbar-ico" aria-hidden="true"><svg viewBox="0 0 24 24" class="ico"><path d="M20 6 9 17l-5-5"/></svg></span>
-    <span class="refbar-txt">파트너 추천 코드 <b class="refbar-code" id="refbar-code"></b>가 적용되었어요<span class="refbar-sub"> · 상담 시 자동 안내</span></span>
+    <span class="refbar-txt" id="refbar-txt">파트너 추천 코드 <b class="refbar-code" id="refbar-code"></b>가 적용되었어요<span class="refbar-sub"> · 상담 시 자동 안내</span></span>
     <button type="button" class="refbar-copy" id="refbar-copy" aria-label="추천 코드 복사">복사</button>
   </div>
 </div>
@@ -732,30 +733,59 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line);background:#fff;font
   }
   if (!code) return;
 
+  /* 전용 혜택 코드(?ref=MANGO) — 일반 파트너 코드(LJJ 등)는 기존 배너·복사 동작 그대로 */
+  var BENEFITS = {
+    MANGO: { label:'검은망고 전용 혜택', deal:'첫 결제 10% 할인', sub:' · 무료 시안 신청 시 자동 안내', copyLabel:'혜택코드 복사', copyAria:'검은망고 혜택코드 복사', clip:'검은망고 혜택코드: MANGO', tag:'first-order-10' }
+  };
+  var ben = BENEFITS[code] || null;
+  var clipText = ben ? ben.clip : code;
+
   document.documentElement.setAttribute('data-ref', code);
+  if (ben) document.documentElement.setAttribute('data-ref-benefit', ben.tag);
   var bar = document.getElementById('refbar');
   var codeEl = document.getElementById('refbar-code');
   var copyBtn = document.getElementById('refbar-copy');
   if (bar && codeEl){
-    codeEl.textContent = code;
+    if (ben){
+      var txtEl = document.getElementById('refbar-txt');
+      if (txtEl){
+        while (txtEl.firstChild) txtEl.removeChild(txtEl.firstChild);
+        txtEl.appendChild(document.createTextNode(ben.label + ' '));
+        var codeChip = document.createElement('b'); codeChip.className = 'refbar-code'; codeChip.id = 'refbar-code'; codeChip.textContent = code;
+        txtEl.appendChild(codeChip);
+        txtEl.appendChild(document.createTextNode(' · '));
+        var dealB = document.createElement('b'); dealB.className = 'refbar-deal'; dealB.textContent = ben.deal;
+        txtEl.appendChild(dealB);
+        var subS = document.createElement('span'); subS.className = 'refbar-sub'; subS.textContent = ben.sub;
+        txtEl.appendChild(subS);
+      }
+      bar.setAttribute('data-benefit', ben.tag);
+      if (copyBtn){ copyBtn.textContent = ben.copyLabel; copyBtn.setAttribute('aria-label', ben.copyAria); }
+    } else {
+      codeEl.textContent = code;
+    }
     bar.hidden = false;
   }
 
   var CTA = 'a[href*="open.kakao.com"], a[href*="docs.google.com/forms"]';
   var links = document.querySelectorAll(CTA);
-  for (var i = 0; i < links.length; i++) links[i].setAttribute('data-ref', code);
+  for (var i = 0; i < links.length; i++){
+    links[i].setAttribute('data-ref', code);
+    if (ben) links[i].setAttribute('data-ref-benefit', ben.tag);
+  }
 
+  var copyIdle = (ben && copyBtn) ? ben.copyLabel : '복사';
   var autoCopied = false, labelTimer = null;
   function markCopied(){
     if (!copyBtn) return;
     copyBtn.textContent = '복사됨';
     if (labelTimer) clearTimeout(labelTimer);
-    labelTimer = setTimeout(function(){ copyBtn.textContent = '복사'; }, 1800);
+    labelTimer = setTimeout(function(){ copyBtn.textContent = copyIdle; }, 1800);
   }
   function fallbackCopy(){
     try {
       var ta = document.createElement('textarea');
-      ta.value = code; ta.setAttribute('readonly', '');
+      ta.value = clipText; ta.setAttribute('readonly', '');
       ta.style.position = 'fixed'; ta.style.left = '-9999px'; ta.style.top = '0';
       document.body.appendChild(ta); ta.select();
       var ok = document.execCommand && document.execCommand('copy');
@@ -765,7 +795,7 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line);background:#fff;font
   }
   function copyCode(){
     if (navigator.clipboard && navigator.clipboard.writeText){
-      return navigator.clipboard.writeText(code).then(function(){ markCopied(); return true; }, function(){ if (fallbackCopy()) markCopied(); return false; });
+      return navigator.clipboard.writeText(clipText).then(function(){ markCopied(); return true; }, function(){ if (fallbackCopy()) markCopied(); return false; });
     }
     if (fallbackCopy()){ markCopied(); return Promise.resolve(true); }
     return Promise.resolve(false);
