@@ -63,7 +63,7 @@ window.HANJANG_CF_TOKEN = window.HANJANG_CF_TOKEN || "";   /* ← (선택) Cloud
   var TOOL = PAGE_NAMES[PAGE] || "other";
 
   /* ---------- 3) 추천코드 링크 처리 (기능: 계측 아님) ---------- */
-  var CTA_SEL = 'a[data-hj-cta], a[href*="open.kakao.com"], a[href*="docs.google.com/forms"], a[href*="kmong.com"]';
+  var CTA_SEL = 'a[data-hj-cta], a[href*="open.kakao.com"], a[href*="docs.google.com/forms"], a[href*="kmong.com"], a[href*="ctee.kr"]';
   var hasOwnRefBar = !!document.getElementById("refbar");   /* 랜딩은 자체 스크립트가 복사·배너를 담당 */
   var refCopied = false, autoCopyTried = false;
 
@@ -128,6 +128,7 @@ window.HANJANG_CF_TOKEN = window.HANJANG_CF_TOKEN || "";   /* ← (선택) Cloud
     if (href.indexOf("open.kakao.com") !== -1) return "kakao";
     if (href.indexOf("docs.google.com/forms") !== -1) return "form";
     if (href.indexOf("kmong.com") !== -1) return "kmong";
+    if (href.indexOf("ctee.kr") !== -1) return "ctee";
     return "link";
   }
 

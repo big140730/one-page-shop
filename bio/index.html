@@ -195,6 +195,8 @@ input[type="text"]:focus{outline:none;border-color:var(--accent);box-shadow:0 0 
 .cta-btns .btn{flex:1 1 220px}
 .cta-fine{font-size:12.5px;color:#9aa4ae !important;margin-top:12px !important}
 .cta-fine a{color:#cfd6dd;text-decoration:underline;text-underline-offset:3px}
+.cta-alt{font-size:12.5px !important;color:#9aa4ae !important;margin-top:10px !important}
+.cta-alt a{color:#e8edf3;font-weight:700;text-decoration:underline;text-underline-offset:3px}
 /* sections */
 .sect{padding:clamp(38px,5vw,72px) 0}
 .sect.alt{background:var(--bg-2)}
@@ -259,6 +261,8 @@ footer a.kakao-link{background:var(--kakao);color:#191600;border:1px solid #e8d1
 .res-cta-acts{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .res-cta-acts .btn{min-height:40px;padding:0 15px;font-size:13.5px}
 .res-cta-ref{font-size:11.5px;font-weight:700;line-height:1.35;color:var(--accent-2);background:var(--accent-soft);border:1px solid var(--accent-line);border-radius:999px;padding:3px 9px;white-space:nowrap}
+.res-cta-alt{font-size:12.5px;font-weight:600;color:var(--muted);text-decoration:underline;text-underline-offset:2px;white-space:nowrap}
+.res-cta-alt:hover{color:var(--ink)}
 .res-cta-ref[hidden]{display:none}
 @media(max-width:560px){.res-cta{padding:12px}.res-cta-acts{width:100%}.res-cta-acts .btn{flex:1 1 auto}}
 </style>
@@ -411,6 +415,7 @@ footer a.kakao-link{background:var(--kakao);color:#191600;border:1px solid #e8d1
             <div class="res-cta-acts">
               <a class="btn btn-primary btn-sm" href="https://docs.google.com/forms/d/e/1FAIpQLSe8q9HvCglHQ_gXNljJ95USjIn0YFREj9d_k82PB6bi7VyWCw/viewform" target="_blank" rel="noopener" data-hj-cta="bio_result_form">3시간 무료 시안 받기</a>
               <a class="btn btn-ghost btn-sm" href="https://kmong.com/gig/913871" target="_blank" rel="noopener" data-hj-cta="bio_result_kmong">39,000원~ 안전결제(크몽)</a>
+              <a class="res-cta-alt" href="https://ctee.kr/place/hanjang" target="_blank" rel="noopener" data-hj-cta="bio_result_ctee">크티(카드결제)</a>
               <span class="res-cta-ref" data-hj-ref-chip hidden></span>
             </div>
           </div>
@@ -446,6 +451,7 @@ footer a.kakao-link{background:var(--kakao);color:#191600;border:1px solid #e8d1
               <a class="btn btn-primary" href="https://kmong.com/gig/913871" target="_blank" rel="noopener">크몽에서 안전결제하기 · 39,000원부터</a>
               <a class="btn btn-kakao" href="https://open.kakao.com/o/sCN37U1i" target="_blank" rel="noopener">카카오톡으로 무료 시안·상담</a>
             </div>
+            <p class="cta-alt">크몽 계정 없이 카드결제로 원하시면 <a href="https://ctee.kr/place/hanjang" target="_blank" rel="noopener" data-hj-cta="bio_cta_ctee">크티 한장 플레이스</a>에서 같은 가격으로 주문할 수 있어요.</p>
             <p class="cta-fine">먼저 무료로 둘러보기 — <a href="../check/">1분 무료 가게 진단</a> · <a href="../reply/">리뷰 답글 3초 생성기</a> · <a href="../notice/">휴무·예약 안내 문자 3초 생성기</a> · <a href="../menu/">메뉴판·가격표 3초 정리기</a> · <a href="../assets/manage/hanjang_insta_checklist_2027.pdf" target="_blank" rel="noopener">인스타 1페이지 점검표 PDF(12쪽)</a> · <a href="../#price">요금 보기</a></p>
           </div>
         </div>
@@ -542,7 +548,7 @@ footer a.kakao-link{background:var(--kakao);color:#191600;border:1px solid #e8d1
             <a class="btn btn-primary" href="https://kmong.com/gig/913871" target="_blank" rel="noopener">크몽에서 안전결제하기</a>
             <a class="btn btn-kakao" href="https://open.kakao.com/o/sCN37U1i" target="_blank" rel="noopener">카카오톡으로 무료 시안·상담</a>
           </div>
-          <p style="font-size:12.5px;color:var(--muted-2);margin-top:12px">※ 표시 금액은 부가세 포함이며, 묶음 89,000원은 카카오톡 상담으로 신청해 주시면 결제 방법을 안내해 드립니다.</p>
+          <p style="font-size:12.5px;color:var(--muted-2);margin-top:12px">※ 표시 금액은 부가세 포함이며, 묶음 89,000원은 카카오톡 상담으로 신청해 주시면 결제 방법을 안내해 드립니다. 카드결제는 <a href="https://ctee.kr/place/hanjang" target="_blank" rel="noopener" data-hj-cta="bio_next_ctee" style="text-decoration:underline">크티 한장 플레이스</a>에서도 같은 가격으로 주문할 수 있습니다.</p>
         </article>
         <aside class="cta-side">
           <div>
