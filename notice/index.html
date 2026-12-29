@@ -261,7 +261,16 @@ footer a.kakao-link{background:var(--kakao);color:#191600;border:1px solid #e8d1
 .note-strip{margin-top:14px;font-size:12.5px;color:var(--muted-2);line-height:1.65}
 .note-strip b{color:var(--muted);font-weight:600}
 @media(max-width:560px){.tools-row{grid-template-columns:1fr}}
+/* 결과 안 CTA 바 (2026-12-29) */
+.res-cta{margin-top:14px;padding:12px 14px 12px 16px;border:1px solid var(--accent-line);border-left:3px solid var(--accent);border-radius:12px;background:#fff;display:flex;align-items:center;justify-content:space-between;gap:8px 14px;flex-wrap:wrap}
+.res-cta-copy{margin:0;flex:1 1 240px;font-size:13.5px;font-weight:600;line-height:1.55;color:var(--ink)}
+.res-cta-acts{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.res-cta-acts .btn{min-height:40px;padding:0 15px;font-size:13.5px}
+.res-cta-ref{font-size:11.5px;font-weight:700;line-height:1.35;color:var(--accent-2);background:var(--accent-soft);border:1px solid var(--accent-line);border-radius:999px;padding:3px 9px;white-space:nowrap}
+.res-cta-ref[hidden]{display:none}
+@media(max-width:560px){.res-cta{padding:12px}.res-cta-acts{width:100%}.res-cta-acts .btn{flex:1 1 auto}}
 </style>
+<script src="../assets/track.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">본문으로 바로 가기</a>
@@ -388,6 +397,15 @@ footer a.kakao-link{background:var(--kakao);color:#191600;border:1px solid #e8d1
           <div class="out-tools">
             <button type="button" class="btn btn-soft btn-sm" id="btn-copy-all">3종 한 번에 복사</button>
             <button type="button" class="btn btn-ghost btn-sm" id="btn-again">다른 표현 보기</button>
+          </div>
+
+          <div class="res-cta" data-hj-cta-bar="notice" aria-label="한장 원페이지 안내">
+            <p class="res-cta-copy">방금 만든 휴무·배달 안내, 가게 전용 원페이지에 바로 올리고 싶으신가요?</p>
+            <div class="res-cta-acts">
+              <a class="btn btn-primary btn-sm" href="https://docs.google.com/forms/d/e/1FAIpQLSe8q9HvCglHQ_gXNljJ95USjIn0YFREj9d_k82PB6bi7VyWCw/viewform" target="_blank" rel="noopener" data-hj-cta="notice_result_form">3시간 무료 시안 받기</a>
+              <a class="btn btn-ghost btn-sm" href="https://kmong.com/gig/913871" target="_blank" rel="noopener" data-hj-cta="notice_result_kmong">39,000원~ 안전결제(크몽)</a>
+              <span class="res-cta-ref" data-hj-ref-chip hidden></span>
+            </div>
           </div>
 
           <div class="out-list">
@@ -1082,8 +1100,8 @@ footer a.kakao-link{background:var(--kakao);color:#191600;border:1px solid #e8d1
     toastEl.textContent = msg; toastEl.classList.add('on');
     clearTimeout(toastT); toastT = setTimeout(function(){ toastEl.classList.remove('on'); }, 1700);
   }
-  function copyText(text, btn){
-    function ok(){ toast('복사했어요. 보낼 곳에 붙여넣어 보세요.'); if(btn){ var old=btn.textContent; btn.classList.add('done'); btn.textContent='복사됨'; setTimeout(function(){ btn.classList.remove('done'); btn.textContent=old; }, 1400); } }
+  function copyText(text, btn, kind){
+    function ok(){ toast('복사했어요. 보낼 곳에 붙여넣어 보세요.'); if(window.hanjangTrack) window.hanjangTrack('tool_copy', {tool:'notice', copy_kind: kind || 'row'}); if(btn){ var old=btn.textContent; btn.classList.add('done'); btn.textContent='복사됨'; setTimeout(function(){ btn.classList.remove('done'); btn.textContent=old; }, 1400); } }
     function legacy(){
       var ta = document.createElement('textarea'); ta.value = text; ta.setAttribute('readonly','');
       ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select();
@@ -1098,6 +1116,7 @@ footer a.kakao-link{background:var(--kakao);color:#191600;border:1px solid #e8d1
 
   btnGo.addEventListener('click', function(){
     render();
+    if(window.hanjangTrack) window.hanjangTrack('tool_generate', {tool:'notice'});
     if(out && !out.hidden){ out.scrollIntoView({behavior:'smooth', block:'nearest'}); }
   });
   $('btn-shuffle').addEventListener('click', function(){ if(!ready()) return; st.vi++; render(); });
@@ -1106,11 +1125,11 @@ footer a.kakao-link{background:var(--kakao);color:#191600;border:1px solid #e8d1
     if(!ready()) return;
     var r = build();
     var all = '① 카톡·문자용\n' + r.kakao + '\n\n② 인스타·네이버 플레이스 공지용\n' + r.post + '\n\n③ 매장 출입문 A4 한 줄용\n' + r.a4;
-    copyText(all, this);
+    copyText(all, this, 'all');
   });
   [].forEach.call(document.querySelectorAll('.copy'), function(b){
     b.addEventListener('click', function(){
-      var t = $(b.dataset.copy); if(!t) return; copyText(t.textContent, b);
+      var t = $(b.dataset.copy); if(!t) return; copyText(t.textContent, b, 'row');
     });
   });
   inWhen.addEventListener('input', function(){ st.when = inWhen.value; st.vi = 0; syncChips(); afterChange(); });
