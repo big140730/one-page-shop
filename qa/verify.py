@@ -181,8 +181,15 @@ async def run():
             await salon.wait_for_timeout(250)
             cats = await salon.eval_on_selector_all('.mrow:not(.hide)', 'els => els.map(e => e.dataset.cat)')
             ok("살롱: 시술 카테고리 필터", cats == ['perm', 'perm'], cats)
-            await salon.locator('#date-chips .chip:not([disabled])').first.click()
-            await salon.wait_for_timeout(200)
+            # 시간대에 따라 '오늘' 칸은 30분 이내 시간이 비활성화되어 남은 시간이 1개 이하일 수 있다.
+            # 시간 칸이 2개 이상 남은 첫 날짜를 골라 잡는다(영업 종료 직전 저녁에도 같은 검증이 되도록).
+            date_chips = salon.locator('#date-chips .chip:not([disabled])')
+            n_dates = await date_chips.count()
+            for i in range(n_dates):
+                await date_chips.nth(i).click()
+                await salon.wait_for_timeout(200)
+                if await salon.locator('#time-chips .chip:not([disabled])').count() >= 2:
+                    break
             await salon.locator('#time-chips .chip:not([disabled])').nth(1).click()
             await salon.wait_for_timeout(200)
             await salon.click('#open-sheet')
@@ -233,6 +240,17 @@ async def run():
                     if await pv.is_visible("#sheet .sheet-panel"):
                         await pv.keyboard.press("Escape")
                         await pv.wait_for_timeout(250)
+                    # 날짜·시간을 먼저 골라야 문의 시트가 열리는 시안은 시간 칸이 있는 날짜를 골라 둔다(오늘은 영업 종료 뒤 전부 비활성).
+                    dchips = pv.locator("#date-chips .chip:not([disabled])")
+                    for di in range(await dchips.count()):
+                        await dchips.nth(di).click()
+                        await pv.wait_for_timeout(180)
+                        if await pv.locator("#time-chips .chip:not([disabled])").count() > 0:
+                            break
+                    tchips = pv.locator("#time-chips .chip:not([disabled])")
+                    if await tchips.count() > 0:
+                        await tchips.first.click()
+                        await pv.wait_for_timeout(180)
                     await pv.locator("#open-sheet").click()
                     await pv.wait_for_timeout(450)
                     sheet_open = await pv.is_visible("#sheet .sheet-panel")
