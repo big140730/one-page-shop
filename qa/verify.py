@@ -30,13 +30,14 @@ PAGES = [
     ("pilates", "/demo/pilates/", "demo/pilates/index.html"),
     ("cafe", "/demo/cafe/", "demo/cafe/index.html"),
     ("guide", "/guide/", "guide/index.html"),
+    ("qr", "/qr/", "qr/index.html"),
 ] + [(f"pv-{k}", f"/preview/{k}/", f"preview/{k}/index.html") for k in PREVIEWS]
 
 ASSETS = ["/assets/og.png", "/assets/img/salon-hero-800.webp", "/assets/img/pilates-hero-800.webp",
           "/assets/img/cafe-hero-800.webp", "/sitemap.xml", "/robots.txt",
           "/google1dc6e9bbed2558d9.html", "/salon.html", "/cafe.html", "/pilates.html",
           "/salon/", "/pilates/", "/cafe/",
-          "/notice/", "/menu/", "/reply/", "/bio/"] \
+          "/notice/", "/menu/", "/reply/", "/bio/", "/qr/", "/assets/qr/qrcode.min.js"] \
     + [f"/assets/img/pv-{k}-800.webp" for k in PREVIEWS] \
     + [f"/assets/img/pv-{k}-detail-900.webp" for k in PREVIEWS] \
     + ["/assets/img/pv-somad-collection-900.webp"]
@@ -120,8 +121,8 @@ async def run():
             land = pages["landing"]
             cta = await land.get_attribute('.hero-cta a.btn', 'href') or ''
             tools = await land.eval_on_selector_all('.hero-tools a', 'els => els.map(e => e.getAttribute("href"))')
-            ok("메인: 히어로 무료 시안 CTA·무료 도구 4종 링크",
-               'docs.google.com/forms' in cta and tools == ['notice/', 'menu/', 'reply/', 'bio/'],
+            ok("메인: 히어로 무료 시안 CTA·무료 도구 5종 링크",
+               'docs.google.com/forms' in cta and tools == ['notice/', 'menu/', 'reply/', 'bio/', 'qr/'],
                f"{cta[:70]} · {tools}")
 
             faq = land.locator('.faq-list details').first

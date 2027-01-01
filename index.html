@@ -139,9 +139,9 @@ header.scrolled{border-bottom-color:var(--line)}
 .hero-proof{display:flex;flex-wrap:wrap;gap:8px 8px;margin-top:14px}
 .hero-proof li{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;color:var(--ink-2);background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px;line-height:1.3;box-shadow:0 1px 2px rgba(25,31,40,.04)}
 .hero-proof .ico{width:14px;height:14px;color:var(--blue);stroke-width:2.1}
-/* 무료 도구 4종 바로가기 스트립 (2027-01-01) */
+/* 무료 도구 5종 바로가기 스트립 (2027-01-01) */
 .hero-tools{display:flex;align-items:center;flex-wrap:wrap;gap:6px;width:fit-content;max-width:100%;margin-top:16px;padding:8px 10px;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 1px 2px rgba(25,31,40,.04)}
-.hero-tools-l{display:inline-flex;align-items:center;gap:5px;margin-right:2px;font-size:12.5px;font-weight:800;color:var(--blue-h);white-space:nowrap}
+.hero-tools-l{display:inline-flex;align-items:center;gap:5px;flex:1 0 100%;margin-right:0;font-size:12.5px;font-weight:800;color:var(--blue-h);white-space:nowrap}
 .hero-tools-l .ico{width:13px;height:13px;stroke-width:2.2}
 .hero-tools a{display:inline-flex;align-items:center;min-height:32px;padding:0 11px;border-radius:999px;background:var(--bg-2);border:1px solid var(--line-2);font-size:12.5px;font-weight:700;color:var(--ink-2);text-decoration:none;white-space:nowrap;transition:background .15s ease,border-color .15s ease,color .15s ease}
 .hero-tools a:hover{background:var(--blue-tint);border-color:var(--blue-line);color:var(--blue-h)}
@@ -343,7 +343,7 @@ section{position:relative;padding:clamp(44px,4.6vw,68px) 0}
 
 /* free tools */
 .tools{background:var(--bg-2)}
-.tool-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.tool-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
 .tool{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 18px 16px;text-decoration:none;transition:border-color .18s ease,box-shadow .18s ease,transform .18s ease}
 .tool:hover{border-color:var(--blue-line);box-shadow:var(--shadow-2);transform:translateY(-2px)}
 .tool .ic{width:36px;height:36px;border-radius:10px;background:var(--blue-tint);color:var(--blue-h);display:grid;place-items:center}
@@ -492,12 +492,13 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line);background:#fff;font
           <a class="btn btn-primary btn-lg" href="https://docs.google.com/forms/d/e/1FAIpQLSe8q9HvCglHQ_gXNljJ95USjIn0YFREj9d_k82PB6bi7VyWCw/viewform" target="_blank" rel="noopener">무료 시안 받기 <svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           <a class="hero-link" href="#cases">사례 보기</a>
         </div>
-        <div class="hero-tools" role="navigation" aria-label="사장님 무료 도구 4종 바로가기">
-          <span class="hero-tools-l"><svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg>사장님 무료 도구 4종</span>
+        <div class="hero-tools" role="navigation" aria-label="사장님 무료 도구 5종 바로가기">
+          <span class="hero-tools-l"><svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg>사장님 무료 도구 5종</span>
           <a href="notice/">휴무·예약 문자</a>
           <a href="menu/">메뉴판 정리</a>
           <a href="reply/">리뷰 답글</a>
           <a href="bio/">인스타 소개글</a>
+          <a href="qr/">QR 안내판</a>
         </div>
         <ul class="hero-proof" aria-label="실제 납품과 후기">
           <li><svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><path d="M12 3l7 3v6c0 4.2-2.9 7.4-7 9-4.1-1.6-7-4.8-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>크몽 안전결제 거래 완료</li>
@@ -758,7 +759,7 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line);background:#fff;font
     <div class="wrap">
       <div class="sec-head" data-reveal>
         <span class="eyebrow"><i>05</i>무료 도구</span>
-        <h2>사장님 무료 도구 4종 <span style="color:var(--blue)">+ 1분 진단</span></h2>
+        <h2>사장님 무료 도구 5종 <span style="color:var(--blue)">+ 1분 진단</span></h2>
         <p class="lead">가입 없이 지금 바로 쓰는 무료 도구입니다.</p>
       </div>
       <div class="tool-grid">
@@ -784,6 +785,12 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line);background:#fff;font
           <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" class="ico"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-3.9 7.9"/></svg></span>
           <h3>인스타 소개글 생성기</h3>
           <p>업종·강조점만 탭하면 소개글 150자</p>
+          <span class="go">무료로 쓰기 →</span>
+        </a>
+        <a class="tool" href="qr/" data-reveal>
+          <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" class="ico"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><path d="M13.5 13.5h3v3h-3zM19.5 13.5v2M13.5 19.5h3M19.5 19.5h1"/></svg></span>
+          <h3>매장 QR 안내판 생성기</h3>
+          <p>와이파이·리뷰·예약 QR을 A4 안내판으로</p>
           <span class="go">무료로 쓰기 →</span>
         </a>
       </div>
@@ -856,7 +863,7 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line);background:#fff;font
   <div class="wrap">
     <div class="foot-brand"><span class="mark" aria-hidden="true">한</span>한장 <span class="ft-sub">동네 가게 원페이지 홈페이지</span></div>
     <div class="foot-links">
-      <a href="notice/">휴무·예약 문자</a><a href="menu/">메뉴판 정리</a><a href="reply/">리뷰 답글</a><a href="bio/">인스타 소개글</a><a href="check/">1분 진단</a><a href="invite/">초대장 한 장</a><a href="manage/">월간 운영 대행</a><a href="partner/">소개 파트너</a><a href="guide/">가게 홍보 가이드</a><a href="note/">한장 노트</a><a href="kit/">English Kit</a><a href="en/">English</a><a href="jp/" lang="ja">日本語</a><a href="terms/">이용약관</a><a href="privacy/">개인정보처리방침</a><a href="mailto:big140730@gmail.com">big140730@gmail.com</a><a class="kakao-link" href="https://open.kakao.com/o/sCN37U1i" target="_blank" rel="noopener">카카오톡 1:1 상담</a>
+      <a href="notice/">휴무·예약 문자</a><a href="menu/">메뉴판 정리</a><a href="reply/">리뷰 답글</a><a href="bio/">인스타 소개글</a><a href="qr/">QR 안내판</a><a href="check/">1분 진단</a><a href="invite/">초대장 한 장</a><a href="manage/">월간 운영 대행</a><a href="partner/">소개 파트너</a><a href="guide/">가게 홍보 가이드</a><a href="note/">한장 노트</a><a href="kit/">English Kit</a><a href="en/">English</a><a href="jp/" lang="ja">日本語</a><a href="terms/">이용약관</a><a href="privacy/">개인정보처리방침</a><a href="mailto:big140730@gmail.com">big140730@gmail.com</a><a class="kakao-link" href="https://open.kakao.com/o/sCN37U1i" target="_blank" rel="noopener">카카오톡 1:1 상담</a>
     </div>
     <div class="biz">
       <p><b>컴퍼니(jun)</b> · 대표 김민준 · 사업자등록번호 106-40-74733</p>
