@@ -58,7 +58,7 @@ window.HANJANG_CF_TOKEN = window.HANJANG_CF_TOKEN || "";   /* ← (선택) Cloud
     return p || "/";
   }
   var PAGE = normPath(window.location.pathname);
-  var PAGE_NAMES = { "/":"home", "/notice/":"notice", "/menu/":"menu", "/bio/":"bio", "/reply/":"reply", "/qr/":"qr",
+  var PAGE_NAMES = { "/":"home", "/notice/":"notice", "/menu/":"menu", "/bio/":"bio", "/reply/":"reply", "/qr/":"qr", "/links/":"links",
                      "/check/":"check", "/manage/":"manage", "/invite/":"invite" };
   var TOOL = PAGE_NAMES[PAGE] || "other";
 
