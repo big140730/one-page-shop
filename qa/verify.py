@@ -5,7 +5,7 @@ qa/check.py 가 HTML을 정적으로 검사하는 것과 별개로, 실제 브�
   · HTTP 200 / 필수 페이지·자산 응답
   · 390px · 1280px 가로 스크롤 없음
   · 콘솔 오류 · 페이지 오류 0
-  · 주요 인터랙션(업종 전환·검색 시뮬레이터·견적 계산·메뉴 필터·예약 시트) 동작
+  · 주요 인터랙션(랜딩 CTA·FAQ·모바일 메뉴·스티키 CTA·추천 코드, 업종 데모·맞춤 시안의 필터·문의 시트·주소 복사) 동작
 을 확인하고 qa/live_report.json 에 기록한다.
 
 사용법:
@@ -35,7 +35,8 @@ PAGES = [
 ASSETS = ["/assets/og.png", "/assets/img/salon-hero-800.webp", "/assets/img/pilates-hero-800.webp",
           "/assets/img/cafe-hero-800.webp", "/sitemap.xml", "/robots.txt",
           "/google1dc6e9bbed2558d9.html", "/salon.html", "/cafe.html", "/pilates.html",
-          "/salon/", "/pilates/", "/cafe/"] \
+          "/salon/", "/pilates/", "/cafe/",
+          "/notice/", "/menu/", "/reply/", "/bio/"] \
     + [f"/assets/img/pv-{k}-800.webp" for k in PREVIEWS] \
     + [f"/assets/img/pv-{k}-detail-900.webp" for k in PREVIEWS] \
     + ["/assets/img/pv-somad-collection-900.webp"]
@@ -113,34 +114,66 @@ async def run():
             report["interactions"].append({"check": label, "pass": bool(passed), "detail": str(detail)})
 
         try:
+            # 랜딩은 2026-12-28 '1초 명확성 다이어트' 리디자인(527996d)에서 업종 전환 미리보기
+            # (.preview-switch)·검색 시뮬레이터(.sim)·견적 시뮬레이터(#q-total)가 제거됐다.
+            # 낡은 셀렉터 대신 지금 랜딩의 실제 전환 요소를 검사한다.
             land = pages["landing"]
-            await land.click('.preview-switch button[data-industry="pilates"]')
-            await land.wait_for_timeout(350)
-            name_txt = await land.text_content('#mini-name')
-            href = await land.get_attribute('#mini-link', 'href')
-            ok("메인: 업종 전환 미리보기", name_txt.strip() == '밸런스 스튜디오' and 'pilates' in href, f"{name_txt} · {href}")
+            cta = await land.get_attribute('.hero-cta a.btn', 'href') or ''
+            tools = await land.eval_on_selector_all('.hero-tools a', 'els => els.map(e => e.getAttribute("href"))')
+            ok("메인: 히어로 무료 시안 CTA·무료 도구 4종 링크",
+               'docs.google.com/forms' in cta and tools == ['notice/', 'menu/', 'reply/', 'bio/'],
+               f"{cta[:70]} · {tools}")
 
-            await land.click('.sim .engine-switch button[data-engine="google"]')
-            await land.click('.sim .state-switch button[data-state="after"]')
-            await land.wait_for_timeout(350)
-            web = (await land.text_content('#place-web')).strip()
-            vis = await land.is_visible('#serp-organic')
-            ok("메인: 검색 시뮬레이터(구글·적용 후)", 'hanjangpage.kr/salon' in web and vis, web)
+            faq = land.locator('.faq-list details').first
+            await faq.locator('summary').click()
+            await land.wait_for_timeout(150)
+            faq_open = await faq.evaluate('e => e.open')
+            await faq.locator('summary').click()
+            await land.wait_for_timeout(100)
+            faq_closed = await faq.evaluate('e => !e.open')
+            ok("메인: FAQ 접기/펼치기", faq_open and faq_closed, f"open={faq_open} closed={faq_closed}")
 
-            for box in ['#opt-search', '#opt-booking', '#opt-global']:
-                if await land.is_checked(box):
-                    await land.uncheck(box)
-            await land.check('#opt-search')
-            await land.check('#opt-booking')
-            await land.wait_for_timeout(150)
-            total = (await land.text_content('#q-total')).strip()
-            plan = (await land.text_content('#q-plan')).strip()
-            ok("메인: 견적 시뮬레이터(검색+예약)", total == '69,000' and plan == '스탠다드', f"{total} · {plan}")
-            await land.check('#opt-global')
-            await land.wait_for_timeout(150)
-            total2 = (await land.text_content('#q-total')).strip()
-            plan2 = (await land.text_content('#q-plan')).strip()
-            ok("메인: 견적 시뮬레이터(전체)", total2 == '119,000' and plan2 == '프리미엄', f"{total2} · {plan2}")
+            # 모바일 390: 햄버거 메뉴·스티키 CTA
+            mob = await browser.new_page(viewport={"width": 390, "height": 844})
+            await mob.goto(url("/") if USE_HTTP else url("index.html"), wait_until="load")
+            await mob.wait_for_timeout(250)
+            await mob.click('.nav-toggle')
+            await mob.wait_for_timeout(150)
+            m_open = await mob.eval_on_selector('#mnav', 'e => e.classList.contains("open")')
+            m_aria = await mob.get_attribute('.nav-toggle', 'aria-expanded')
+            ok("메인(390): 햄버거 메뉴 열기", m_open and m_aria == 'true', f"open={m_open} aria={m_aria}")
+            await mob.click('#mnav a[href="#price"]')
+            await mob.wait_for_timeout(300)
+            m_closed = await mob.eval_on_selector('#mnav', 'e => !e.classList.contains("open")')
+            ok("메인(390): 메뉴 링크 클릭 시 닫힘", m_closed, f"closed={m_closed}")
+            await mob.evaluate("window.scrollTo(0, document.body.scrollHeight * 0.45)")
+            await mob.wait_for_timeout(500)
+            sticky_shown = await mob.eval_on_selector('#sticky-cta', 'e => !e.classList.contains("hide")')
+            await mob.evaluate("window.scrollTo(0, document.body.scrollHeight)")
+            await mob.wait_for_timeout(500)
+            sticky_hidden = await mob.eval_on_selector('#sticky-cta', 'e => e.classList.contains("hide")')
+            ok("메인(390): 스티키 CTA 표시→최종 CTA에서 숨김", sticky_shown and sticky_hidden,
+               f"mid_visible={sticky_shown} end_hidden={sticky_hidden}")
+            await mob.close()
+
+            # 추천 코드 ?ref=LJJ — 배너·코드·CTA 링크 전달·복사 버튼
+            ref = await browser.new_page(viewport={"width": 390, "height": 844})
+            ref_url = (BASE + "/?ref=LJJ") if USE_HTTP else (ROOT / "index.html").as_uri() + "?ref=LJJ"
+            await ref.goto(ref_url, wait_until="load")
+            await ref.wait_for_timeout(300)
+            ref_hidden = await ref.get_attribute('#refbar', 'hidden')
+            ref_code = (await ref.text_content('#refbar-code') or '').strip()
+            ref_cta = await ref.eval_on_selector_all(
+                'a[href*="open.kakao.com"], a[href*="docs.google.com/forms"]',
+                'els => els.length > 0 && els.every(e => e.getAttribute("data-ref") === "LJJ")')
+            ok("메인: 추천 코드 ?ref=LJJ 배너·코드·CTA 전달",
+               ref_hidden is None and ref_code == 'LJJ' and ref_cta,
+               f"hidden={ref_hidden} code={ref_code} cta={ref_cta}")
+            await ref.click('#refbar-copy')
+            await ref.wait_for_timeout(350)
+            copy_txt = (await ref.text_content('#refbar-copy') or '').strip()
+            ok("메인: 추천 코드 복사 버튼", '복사됨' in copy_txt, copy_txt)
+            await ref.close()
 
             salon = pages["salon"]
             await salon.click('.tab[data-filter="perm"]')

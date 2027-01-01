@@ -14,7 +14,7 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/repos/qa/shots/landing_mobile.png"
+      "screenshot": "/workspace/scratch/qa_verify_shots_live/landing_mobile.png"
     },
     {
       "name": "landing",
@@ -28,7 +28,7 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/repos/qa/shots/landing_desktop.png"
+      "screenshot": "/workspace/scratch/qa_verify_shots_live/landing_desktop.png"
     },
     {
       "name": "salon",
@@ -42,7 +42,7 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/repos/qa/shots/salon_mobile.png"
+      "screenshot": "/workspace/scratch/qa_verify_shots_live/salon_mobile.png"
     },
     {
       "name": "salon",
@@ -56,7 +56,7 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/repos/qa/shots/salon_desktop.png"
+      "screenshot": "/workspace/scratch/qa_verify_shots_live/salon_desktop.png"
     },
     {
       "name": "pilates",
@@ -70,7 +70,7 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/repos/qa/shots/pilates_mobile.png"
+      "screenshot": "/workspace/scratch/qa_verify_shots_live/pilates_mobile.png"
     },
     {
       "name": "pilates",
@@ -84,7 +84,7 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/repos/qa/shots/pilates_desktop.png"
+      "screenshot": "/workspace/scratch/qa_verify_shots_live/pilates_desktop.png"
     },
     {
       "name": "cafe",
@@ -98,7 +98,7 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/repos/qa/shots/cafe_mobile.png"
+      "screenshot": "/workspace/scratch/qa_verify_shots_live/cafe_mobile.png"
     },
     {
       "name": "cafe",
@@ -112,7 +112,7 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/repos/qa/shots/cafe_desktop.png"
+      "screenshot": "/workspace/scratch/qa_verify_shots_live/cafe_desktop.png"
     },
     {
       "name": "guide",
@@ -126,7 +126,7 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/repos/qa/shots/guide_mobile.png"
+      "screenshot": "/workspace/scratch/qa_verify_shots_live/guide_mobile.png"
     },
     {
       "name": "guide",
@@ -140,7 +140,7 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/repos/qa/shots/guide_desktop.png"
+      "screenshot": "/workspace/scratch/qa_verify_shots_live/guide_desktop.png"
     },
     {
       "name": "pv-soricha",
@@ -154,7 +154,7 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/repos/qa/shots/pv-soricha_mobile.png"
+      "screenshot": "/workspace/scratch/qa_verify_shots_live/pv-soricha_mobile.png"
     },
     {
       "name": "pv-soricha",
@@ -168,7 +168,7 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/repos/qa/shots/pv-soricha_desktop.png"
+      "screenshot": "/workspace/scratch/qa_verify_shots_live/pv-soricha_desktop.png"
     },
     {
       "name": "pv-obong",
@@ -182,7 +182,7 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/repos/qa/shots/pv-obong_mobile.png"
+      "screenshot": "/workspace/scratch/qa_verify_shots_live/pv-obong_mobile.png"
     },
     {
       "name": "pv-obong",
@@ -196,7 +196,7 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/repos/qa/shots/pv-obong_desktop.png"
+      "screenshot": "/workspace/scratch/qa_verify_shots_live/pv-obong_desktop.png"
     },
     {
       "name": "pv-hairkwang",
@@ -210,7 +210,7 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/repos/qa/shots/pv-hairkwang_mobile.png"
+      "screenshot": "/workspace/scratch/qa_verify_shots_live/pv-hairkwang_mobile.png"
     },
     {
       "name": "pv-hairkwang",
@@ -224,7 +224,7 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/repos/qa/shots/pv-hairkwang_desktop.png"
+      "screenshot": "/workspace/scratch/qa_verify_shots_live/pv-hairkwang_desktop.png"
     },
     {
       "name": "pv-muet",
@@ -238,7 +238,7 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/repos/qa/shots/pv-muet_mobile.png"
+      "screenshot": "/workspace/scratch/qa_verify_shots_live/pv-muet_mobile.png"
     },
     {
       "name": "pv-muet",
@@ -252,7 +252,7 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/repos/qa/shots/pv-muet_desktop.png"
+      "screenshot": "/workspace/scratch/qa_verify_shots_live/pv-muet_desktop.png"
     },
     {
       "name": "pv-jasanamu",
@@ -266,7 +266,7 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/repos/qa/shots/pv-jasanamu_mobile.png"
+      "screenshot": "/workspace/scratch/qa_verify_shots_live/pv-jasanamu_mobile.png"
     },
     {
       "name": "pv-jasanamu",
@@ -280,7 +280,7 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/repos/qa/shots/pv-jasanamu_desktop.png"
+      "screenshot": "/workspace/scratch/qa_verify_shots_live/pv-jasanamu_desktop.png"
     },
     {
       "name": "pv-dasal",
@@ -294,7 +294,7 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/repos/qa/shots/pv-dasal_mobile.png"
+      "screenshot": "/workspace/scratch/qa_verify_shots_live/pv-dasal_mobile.png"
     },
     {
       "name": "pv-dasal",
@@ -308,7 +308,7 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/repos/qa/shots/pv-dasal_desktop.png"
+      "screenshot": "/workspace/scratch/qa_verify_shots_live/pv-dasal_desktop.png"
     },
     {
       "name": "pv-somad",
@@ -322,7 +322,7 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/repos/qa/shots/pv-somad_mobile.png"
+      "screenshot": "/workspace/scratch/qa_verify_shots_live/pv-somad_mobile.png"
     },
     {
       "name": "pv-somad",
@@ -336,7 +336,7 @@
       "brokenImages": [],
       "consoleErrors": [],
       "failedRequests": [],
-      "screenshot": "/workspace/repos/qa/shots/pv-somad_desktop.png"
+      "screenshot": "/workspace/scratch/qa_verify_shots_live/pv-somad_desktop.png"
     }
   ],
   "assets": [
@@ -387,6 +387,41 @@
     },
     {
       "url": "https://hanjangpage.kr/pilates.html",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://hanjangpage.kr/salon/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://hanjangpage.kr/pilates/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://hanjangpage.kr/cafe/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://hanjangpage.kr/notice/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://hanjangpage.kr/menu/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://hanjangpage.kr/reply/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://hanjangpage.kr/bio/",
       "status": 200,
       "ok": true
     },
@@ -468,24 +503,39 @@
   ],
   "interactions": [
     {
-      "check": "메인: 업종 전환 미리보기",
+      "check": "메인: 히어로 무료 시안 CTA·무료 도구 4종 링크",
       "pass": true,
-      "detail": "밸런스 스튜디오 · demo/pilates/"
+      "detail": "https://docs.google.com/forms/d/e/1FAIpQLSe8q9HvCglHQ_gXNljJ95USjIn0YF · ['notice/', 'menu/', 'reply/', 'bio/']"
     },
     {
-      "check": "메인: 검색 시뮬레이터(구글·적용 후)",
+      "check": "메인: FAQ 접기/펼치기",
       "pass": true,
-      "detail": "salon-yuha.hanjang.site"
+      "detail": "open=True closed=True"
     },
     {
-      "check": "메인: 견적 시뮬레이터(검색+예약)",
+      "check": "메인(390): 햄버거 메뉴 열기",
       "pass": true,
-      "detail": "69,000 · 스탠다드"
+      "detail": "open=True aria=true"
     },
     {
-      "check": "메인: 견적 시뮬레이터(전체)",
+      "check": "메인(390): 메뉴 링크 클릭 시 닫힘",
       "pass": true,
-      "detail": "119,000 · 프리미엄"
+      "detail": "closed=True"
+    },
+    {
+      "check": "메인(390): 스티키 CTA 표시→최종 CTA에서 숨김",
+      "pass": true,
+      "detail": "mid_visible=True end_hidden=True"
+    },
+    {
+      "check": "메인: 추천 코드 ?ref=LJJ 배너·코드·CTA 전달",
+      "pass": true,
+      "detail": "hidden=None code=LJJ cta=True"
+    },
+    {
+      "check": "메인: 추천 코드 복사 버튼",
+      "pass": true,
+      "detail": "복사됨"
     },
     {
       "check": "살롱: 시술 카테고리 필터",
@@ -605,7 +655,7 @@
   ],
   "summary": {
     "pages": 24,
-    "interactions": 27,
+    "interactions": 30,
     "failed": 0,
     "pass": true
   }
