@@ -119,6 +119,13 @@ h1 .light{color:var(--muted);font-weight:600}
 .foot a{color:var(--muted-2);text-decoration:underline;text-underline-offset:2px}
 .foot a:hover{color:var(--ink-2)}
 
+/* 도구 요청 박스 — 이런 상황도 필요하신가요? */
+.req{margin-top:26px;padding:16px 16px 14px;background:var(--card);border:1px solid var(--line);border-radius:16px}
+.req h2{font-size:15.5px;font-weight:800;letter-spacing:-.02em;line-height:1.4}
+.req p{margin-top:5px;font-size:12.5px;font-weight:500;color:var(--muted);line-height:1.6}
+.req-mail{display:flex;align-items:center;justify-content:center;min-height:46px;margin-top:11px;padding:8px 12px;border-radius:12px;background:var(--accent);color:#fff;font-size:14.5px;font-weight:800;letter-spacing:-.02em;text-align:center;line-height:1.3}
+.req-mail:hover{background:var(--accent-2)}
+.req-addr{margin-top:8px;text-align:center;font-size:11.5px;color:var(--muted-2);overflow-wrap:anywhere}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 <script src="../assets/track.js" defer></script>
@@ -220,6 +227,14 @@ h1 .light{color:var(--muted);font-weight:600}
         <p><a href="../#price">한장 요금·포함 내용 자세히 보기 →</a></p>
       </div>
     </details>
+  </section>
+
+
+  <section class="req" id="request" aria-labelledby="request-title">
+    <h2 id="request-title">이런 상황도 필요하신가요?</h2>
+    <p>찾는 상황이나 기능이 빠졌으면 메일로 한 줄만 보내 주세요. 예: ‘새 도구 아이디어’, ‘고쳐야 할 점’. 반영되면 여기에 더합니다.</p>
+    <a class="req-mail" href="mailto:big140730@gmail.com?subject=%5B%ED%95%9C%EC%9E%A5%20%EB%AC%B4%EB%A3%8C%20%EB%8F%84%EA%B5%AC%20%EC%9A%94%EC%B2%AD%5D%20%ED%95%9C%EC%9E%A5%20%EB%AC%B4%EB%A3%8C%20%EB%8F%84%EA%B5%AC%206%EC%A2%85%20%EB%A7%81%ED%81%AC&body=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94.%20%ED%95%9C%EC%9E%A5%20%EB%AC%B4%EB%A3%8C%20%EB%8F%84%EA%B5%AC%20%ED%8E%98%EC%9D%B4%EC%A7%80%28https%3A%2F%2Fhanjangpage.kr%2Flinks%2F%29%EB%A5%BC%20%EC%93%B0%EB%8B%A4%EA%B0%80%20%EC%9A%94%EC%B2%AD%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4.%0D%0A%0D%0A%EC%9D%B4%EB%9F%B0%20%EC%83%81%ED%99%A9%EC%9D%B4%20%EB%B9%A0%EC%A0%B8%20%EC%9E%88%EC%96%B4%EC%9A%94%3A%0D%0A%0D%0A%0D%0A-%20%EC%93%B0%EB%8A%94%20%EC%97%85%EC%A2%85%28%EC%84%A0%ED%83%9D%29%3A%0D%0A" data-hj-cta="links_request_mailto">메일로 요청 보내기</a>
+    <p class="req-addr">메일 앱이 안 열리면 big140730@gmail.com</p>
   </section>
 
   <footer class="foot">

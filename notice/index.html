@@ -280,6 +280,15 @@ footer a.kakao-link{background:var(--kakao);color:#191600;border:1px solid #e8d1
 .pers-tg{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;color:var(--muted);cursor:pointer;padding:7px 4px;user-select:none}
 .pers-tg[hidden]{display:none}
 .pers-tg input{width:16px;height:16px;accent-color:var(--accent);margin:0}
+/* 도구 요청 박스 — 이런 상황도 필요하신가요? */
+.req-box{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 28px;padding:22px 24px;border:1px solid var(--line);border-radius:16px;background:var(--bg-2)}
+.req-copy{flex:1 1 340px;min-width:0}
+.req-copy h2{margin:6px 0 0;font-size:clamp(19px,2.2vw,24px);font-weight:800;letter-spacing:-.03em;line-height:1.35;color:var(--ink)}
+.req-copy p{margin:8px 0 0;font-size:14.5px;line-height:1.65;color:var(--muted);word-break:keep-all;overflow-wrap:anywhere}
+.req-act{flex:0 0 auto;display:flex;flex-direction:column;align-items:flex-start;gap:7px;max-width:100%}
+.req-act .btn{white-space:normal}
+.req-mail-addr{font-size:12.5px;line-height:1.4;color:var(--muted-2);overflow-wrap:anywhere}
+@media(max-width:640px){.req-box{padding:18px 16px}.req-act{width:100%}.req-act .btn{width:100%}}
 </style>
 <script src="../assets/track.js" defer></script>
 </head>
@@ -693,6 +702,22 @@ footer a.kakao-link{background:var(--kakao);color:#191600;border:1px solid #e8d1
           <summary>만든 안내문이 마음에 안 들면 어떻게 하나요?</summary>
           <p>결과 화면의 ‘다른 표현 보기’를 누르면 같은 조건으로 다른 문구가 나옵니다. 휴무일·예약 시간·주소·주차·예약금 규정처럼 실제와 다른 내용은 복사한 뒤 꼭 고쳐 주세요.</p>
         </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="sect" id="request" aria-labelledby="request-title">
+    <div class="wrap">
+      <div class="req-box">
+        <div class="req-copy">
+          <span class="eyebrow">도구 요청</span>
+          <h2 id="request-title">이런 상황도 필요하신가요?</h2>
+          <p>찾는 상황이나 기능이 빠졌으면 메일로 한 줄만 보내 주세요. 예: ‘단체 예약으로 조기 마감’, ‘배달만 잠시 중지’처럼 빠진 상황. 실제 가게에서 겪는 일일수록 먼저 살펴보고, 반영되면 이 페이지에 바로 더합니다.</p>
+        </div>
+        <div class="req-act">
+          <a class="btn btn-primary" href="mailto:big140730@gmail.com?subject=%5B%ED%95%9C%EC%9E%A5%20%EB%AC%B4%EB%A3%8C%20%EB%8F%84%EA%B5%AC%20%EC%9A%94%EC%B2%AD%5D%20%ED%9C%B4%EB%AC%B4%C2%B7%EC%98%88%EC%95%BD%20%EC%95%88%EB%82%B4%20%EB%AC%B8%EC%9E%90%20%EC%83%9D%EC%84%B1%EA%B8%B0&body=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94.%20%ED%95%9C%EC%9E%A5%20%EB%AC%B4%EB%A3%8C%20%EB%8F%84%EA%B5%AC%20%ED%8E%98%EC%9D%B4%EC%A7%80%28https%3A%2F%2Fhanjangpage.kr%2Fnotice%2F%29%EB%A5%BC%20%EC%93%B0%EB%8B%A4%EA%B0%80%20%EC%9A%94%EC%B2%AD%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4.%0D%0A%0D%0A%EC%9D%B4%EB%9F%B0%20%EC%83%81%ED%99%A9%EC%9D%B4%20%EB%B9%A0%EC%A0%B8%20%EC%9E%88%EC%96%B4%EC%9A%94%3A%0D%0A%0D%0A%0D%0A-%20%EC%93%B0%EB%8A%94%20%EC%97%85%EC%A2%85%28%EC%84%A0%ED%83%9D%29%3A%0D%0A" data-hj-cta="notice_request_mailto">메일로 요청 보내기</a>
+          <span class="req-mail-addr">메일 앱이 안 열리면 big140730@gmail.com 으로 보내 주세요</span>
+        </div>
       </div>
     </div>
   </section>
